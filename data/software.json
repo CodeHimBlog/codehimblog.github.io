@@ -331,6 +331,124 @@
         "verification_status": "verified"
     },
     {
+        "id": "adobe-avx2-patch",
+        "name": "Adobe AVX2 Patch",
+        "slug": "adobe-avx2-patch",
+        "summary": "A lightweight tool that modifies Adobe installer files so they can be installed on computers whose CPUs lack AVX2 support.",
+        "description": [
+            "Adobe AVX2 Patch changes the installer requirements of Adobe products, replacing the AVX2 check with AVX. This lets users install recent Adobe software on older processors that do not support the AVX2 instruction set.",
+            "The program opens Adobe standalone installer packages and edits the Application.json file, swapping the AVX2 requirement for AVX. It backs up the original files before making changes and can restore them with one click. The interface is built with WinUI 3 and offers light and dark themes. It supports a range of Adobe products including Photoshop, Illustrator, Audition, InDesign and others, up to 21 applications. No changes are made to the installed software itself, only the installer is patched. The tool is free, open‑source and runs as a self‑contained .NET 10 application."
+        ],
+        "icon": {
+            "text": "A",
+            "color": "#7C3AED",
+            "logo": "/assets/icons/adobe-avx2-patch.png?v=f97e9b13"
+        },
+        "category": "system-utilities",
+        "categories": [
+            "system-utilities"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "GNU General Public License v3.0",
+        "license_family": "copyleft",
+        "license_url": "https://github.com/FirstEverTech/Adobe-AVX2-Patch#license",
+        "official_website": null,
+        "download_page": "https://github.com/FirstEverTech/Adobe-AVX2-Patch/releases/tag/v1.0.1",
+        "repository_url": "https://github.com/FirstEverTech/Adobe-AVX2-Patch",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/FirstEverTech/Adobe-AVX2-Patch#readme",
+                "note": "Named in the README."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/FirstEverTech/Adobe-AVX2-Patch#readme",
+                "note": "Named in the README."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/FirstEverTech/Adobe-AVX2-Patch/blob/main/src/Package.appxmanifest",
+                "note": "The app manifest sets this as the minimum."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/FirstEverTech/Adobe-AVX2-Patch/blob/main/src/Package.appxmanifest",
+                "note": "The app manifest sets this as the minimum."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/FirstEverTech/Adobe-AVX2-Patch/blob/main/src/Package.appxmanifest",
+                "note": "The app manifest sets this as the minimum."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "1.0.1",
+        "release_date": "2026-04-14",
+        "release_url": "https://github.com/FirstEverTech/Adobe-AVX2-Patch/releases/tag/v1.0.1",
+        "primary_download": {
+            "url": "https://github.com/FirstEverTech/Adobe-AVX2-Patch/releases/download/v1.0.1/Adobe_AVX2_Patch_v1.0.1.exe",
+            "filename": "Adobe_AVX2_Patch_v1.0.1.exe",
+            "size": 37232000,
+            "architecture": null,
+            "format": "EXE (type not confirmed)"
+        },
+        "download_assets": [
+            {
+                "label": "Adobe_AVX2_Patch_v1.0.1.exe",
+                "format": "EXE (type not confirmed)",
+                "kind": "installer",
+                "architecture": null,
+                "url": "https://github.com/FirstEverTech/Adobe-AVX2-Patch/releases/download/v1.0.1/Adobe_AVX2_Patch_v1.0.1.exe",
+                "size": 37232000,
+                "sha256": "1a1cf33e9ba6661c1b215fcfdaec30084d420ba077e16df758e54c66c68af8b4"
+            }
+        ],
+        "features": [
+            "Replaces AVX2 requirement with AVX in Adobe installer files",
+            "Creates an automatic backup of original installer files",
+            "Allows one‑click restoration of the original files",
+            "Supports 21 Adobe products such as Photoshop, Illustrator and InDesign",
+            "Simple WinUI 3 interface with light and dark mode",
+            "No need to modify installed Adobe programs"
+        ],
+        "requirements": [
+            "Requires Windows and the .NET 10 runtime (included in the self‑contained package)."
+        ],
+        "installation_instructions": [
+            "Click the \"Download Adobe AVX2 Patch\" button on this page. Your browser saves Adobe_AVX2_Patch_v1.0.1.exe (35.5 MB), usually to your Downloads folder.",
+            "Double-click the downloaded file to start Adobe AVX2 Patch. It runs without installation; if Windows shows a security prompt, check that the file came from this page before you continue.",
+            "Optional: move the file to a folder of its own (for example Documents\\Adobe AVX2 Patch) so it is easy to find next time."
+        ],
+        "related_software": [
+            "xr-gate",
+            "winutil-cn",
+            "fluentcleaner",
+            "pmca-re-reloaded",
+            "kws-x1-standalone-rs",
+            "winrust",
+            "cleanpano",
+            "luciddesk",
+            "kiro",
+            "updainium",
+            "autorunmanager",
+            "mayfly-go"
+        ],
+        "seo_title": "Adobe AVX2 Patch Free Download for Windows 10/11",
+        "meta_description": "Download Adobe AVX2 Patch free for Windows 10/11. A lightweight tool that modifies Adobe installer files so they can be installed on computers whose CPUs lack…",
+        "canonical_url": "https://codehimblog.github.io/software/adobe-avx2-patch/",
+        "date_added": "2026-11-20",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
         "id": "aemc",
         "name": "AEM Compose",
         "slug": "aemc",
@@ -4481,7 +4599,7 @@
             "lastwallpaper",
             "imemodepersistence",
             "rust-hover-preview",
-            "pmca-re-reloaded"
+            "smoothscroll"
         ],
         "seo_title": "AutoRunManager Free Download for Windows",
         "meta_description": "Download AutoRunManager free for Windows. A utility that lets you view, add, remove, backup and restore programs that run automatically when Windows starts.",
@@ -6796,8 +6914,8 @@
             "imemodepersistence",
             "cuktech-ultra-tray",
             "diskshaper",
-            "cliptyper",
             "kws-x1-standalone-rs",
+            "cliptyper",
             "chameleonultragui",
             "winutil-cn",
             "mouse-point-viewer",
@@ -11212,8 +11330,8 @@
             "smoothscroll",
             "ampup",
             "dmm-tools",
-            "properdim",
             "cuktech-ultra-tray",
+            "properdim",
             "minidock"
         ],
         "seo_title": "DS5 Untethered Free Download for Windows 10/11",
@@ -12087,8 +12205,8 @@
         "related_software": [
             "condr",
             "deepseek-harness-desktop",
-            "sheprd",
             "pi-rust",
+            "sheprd",
             "openagentd",
             "gptme",
             "mcp-windows",
@@ -13273,8 +13391,8 @@
         "related_software": [
             "file-converter-pro",
             "libresvip",
-            "curio",
             "new-7z",
+            "curio",
             "shellbat",
             "ai-psd-thumbnails",
             "jvedionext",
@@ -15547,9 +15665,9 @@
             "papilot",
             "plannotator-tui",
             "yomitomo",
+            "spacewave",
             "markeron",
-            "pdf-manage",
-            "spacewave"
+            "pdf-manage"
         ],
         "seo_title": "Gamma PDF Annotator Free Download for Windows 10/11",
         "meta_description": "Download Gamma PDF Annotator free for Windows 10/11. Annotate PDFs and organize your knowledge in one place.",
@@ -21198,10 +21316,10 @@
             "picasapy",
             "rembrandt",
             "hycanvas",
+            "virtualpaper",
             "greycard",
             "patchy",
-            "photocraft",
-            "photosplice"
+            "photocraft"
         ],
         "seo_title": "Kooka Pictura Free Download for Windows 10/11",
         "meta_description": "Download Kooka Pictura free for Windows 10/11. Kooka Pictura is a layered photo editor that can open and save Photoshop PSD/PSB files and supports many common…",
@@ -21312,8 +21430,8 @@
             "dmm-tools",
             "chameleonultragui",
             "winrust",
-            "kiro",
             "astraeus",
+            "kiro",
             "mouse-point-viewer",
             "rust-hover-preview",
             "capsblock",
@@ -21845,8 +21963,8 @@
             "imemodepersistence",
             "azr",
             "islet",
-            "sucrose",
             "minidock",
+            "sucrose",
             "autorunmanager",
             "fly-island",
             "cleanpano"
@@ -23804,8 +23922,8 @@
             "shumai",
             "winshun",
             "meron",
-            "noobot",
-            "schreibzeug"
+            "schreibzeug",
+            "noobot"
         ],
         "seo_title": "Macro Free Download for Windows 10/11",
         "meta_description": "Download Macro free for Windows 10/11. Macro is an all‑in‑one workspace that combines email, chat, documents, tasks, calls, CRM and more into a single searchab…",
@@ -37514,12 +37632,12 @@
         "related_software": [
             "basemind",
             "condr",
+            "electerm",
             "gptme",
             "mcp-windows",
             "openagentd",
             "qwen-code",
             "sheprd",
-            "electerm",
             "axe",
             "hangar",
             "estella",
@@ -38047,8 +38165,8 @@
             "moonlight-qt",
             "foundation-sunshine",
             "optiscaler",
-            "rubylight",
             "moonward",
+            "rubylight",
             "smoovplay",
             "windows-game-mod-manager",
             "rtx-fg-manager",
@@ -38556,7 +38674,7 @@
             "tizumark-markdown-editor",
             "arara-voice",
             "beaver-notes",
-            "dart-pdf"
+            "cli"
         ],
         "seo_title": "Schreibzeug Free Download for Windows 10/11",
         "meta_description": "Download Schreibzeug free for Windows 10/11. Self‑hosted office suite that lets you edit Word, Excel, PowerPoint and PDF files locally, with real‑time collabor…",
@@ -39072,13 +39190,13 @@
             "docbank",
             "loudr",
             "youboard",
+            "aula",
             "markflowy",
             "murmure",
             "openworkbuddy",
             "quickdictate",
             "scribe",
             "typewhisper-win",
-            "aula",
             "shumai",
             "ailimits"
         ],
@@ -43012,7 +43130,7 @@
             "pi-rust",
             "qwen-code",
             "appcontrol-mcp-go",
-            "basemind"
+            "mcp-windows"
         ],
         "seo_title": "Token Tracker Free Download for Windows",
         "meta_description": "Download Token Tracker free for Windows. A local dashboard that tracks token usage and cost for many AI coding tools, with a system‑tray app, desktop pet, widg…",
@@ -44492,10 +44610,10 @@
             "When setup finishes, start VirtualPaper from the Start menu or the desktop shortcut."
         ],
         "related_software": [
+            "kookapictura",
             "ba-click-fx-desktop",
             "open-design",
             "snow-shot",
-            "kookapictura",
             "compositor-windows",
             "jxrconverter",
             "effectcraft",
@@ -44745,8 +44863,8 @@
             "skrin",
             "vlc-portable",
             "vlc-win10smtc",
-            "pianotolife",
-            "vlc-rpc"
+            "yue2-studio",
+            "pianotolife"
         ],
         "seo_title": "VLC Lyrics Finder Free Download for Windows 10/11",
         "meta_description": "Download VLC Lyrics Finder free for Windows 10/11. An extension for VLC Media Player that fetches song lyrics from multiple online sources and displays them wh…",
@@ -44899,8 +45017,8 @@
             "screenbox",
             "l-mpv",
             "onlym",
-            "lossless-cut",
             "vlc-rpc",
+            "lossless-cut",
             "meeting-media-manager",
             "iptvnator"
         ],
@@ -48756,13 +48874,13 @@
             "ds5-untethered",
             "win-top",
             "dmm-tools",
+            "adobe-avx2-patch",
             "pmca-re-reloaded",
             "deskx-wallpaper-engine",
             "oled-engine",
             "mouse-point-viewer",
             "universal-intel-wifi-bt-updater",
-            "winutil-cn",
-            "cuktech-ultra-tray"
+            "winutil-cn"
         ],
         "seo_title": "XR Gate Free Download for Windows 11",
         "meta_description": "Download XR Gate free for Windows 11. An open‑source runtime that lets Windows run VR/AR headsets and controllers that lack native support, providing 6DoF trac…",
@@ -48878,8 +48996,8 @@
             "dcc-mcp-core",
             "ignis",
             "hangar",
-            "hudo",
             "kintsugi-27b",
+            "hudo",
             "estella",
             "basalt",
             "notepad-plus-plus",
