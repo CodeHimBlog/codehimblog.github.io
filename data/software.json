@@ -314,8 +314,8 @@
             "nanazip",
             "new-7z",
             "curio",
-            "shellbat",
             "filee",
+            "shellbat",
             "icloud-photos-downloader",
             "qrypt",
             "keepassxc",
@@ -1087,16 +1087,16 @@
         "related_software": [
             "openbot",
             "youboard",
-            "codex-desktop-usage-monitor-windows",
             "scriber",
+            "codex-desktop-usage-monitor-windows",
             "deskbox",
             "tizumark-markdown-editor",
-            "cli",
             "models",
             "klinechartquant",
+            "cli",
             "dsh-tui",
             "plannotator",
-            "ipa-pilotdredd"
+            "hms-cpap"
         ],
         "seo_title": "AI Limits Free Download for Windows 10/11",
         "meta_description": "Download AI Limits free for Windows 10/11. A small native Windows widget that shows live usage limits for various AI services such as Claude, OpenAI Codex, Git…",
@@ -1206,6 +1206,7 @@
             "obs-studio",
             "pro-wave",
             "torqwave",
+            "infinite",
             "openfilm",
             "pymusicplayer",
             "yue2-studio",
@@ -1213,8 +1214,7 @@
             "melodex-music",
             "dmrstudio",
             "obs-backgroundremoval",
-            "polyphone",
-            "waveflow"
+            "polyphone"
         ],
         "seo_title": "AI Music Studio Free Download for Windows 10/11",
         "meta_description": "Download AI Music Studio free for Windows 10/11. Free open‑source AI music studio for Windows that lets you create songs, loops and stems using AI, then arrang…",
@@ -1346,6 +1346,7 @@
             "macro",
             "mroffice",
             "schreibzeug",
+            "elixiroffice",
             "codecast",
             "docbank",
             "enzo",
@@ -1353,8 +1354,7 @@
             "markdown-explorer",
             "openbot",
             "openworkbuddy",
-            "papilot",
-            "spacewave"
+            "papilot"
         ],
         "seo_title": "AI WorkDeck Free Download for Windows 10/11",
         "meta_description": "Download AI WorkDeck free for Windows 10/11. An AI‑enhanced workspace for legal documents that lets lawyers edit Word files with AI‑generated tracked changes,…",
@@ -1491,6 +1491,116 @@
         "meta_description": "Download ai-psd-thumbnails free for Windows 10/11. Adds thumbnail images and preview support in Windows Explorer for Adobe Illustrator, Photoshop, EPS, SVG and…",
         "canonical_url": "https://codehimblog.github.io/software/ai-psd-thumbnails/",
         "date_added": "2026-11-20",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
+        "id": "alicevision",
+        "name": "AliceVision",
+        "slug": "alicevision",
+        "summary": "A photogrammetric computer vision framework that provides algorithms for 3D reconstruction and camera tracking.",
+        "description": [
+            "AliceVision is an open‑source framework that lets you turn photos or video into 3D models. It includes a collection of state‑of‑the‑art computer‑vision algorithms and can be used through a graphical interface (Meshroom) or command line. It is aimed at users who need to create 3D reconstructions, such as hobbyists, researchers, or professionals in visual effects and surveying.",
+            "The project combines research from academia and industry to deliver robust, production‑ready photogrammetry tools. It offers pipelines for color calibration, raw‑to‑EXR conversion, object and turntable reconstruction, 360° scanning, LiDAR processing, and multi‑view photometric stereo. The core engine can be accessed via Python bindings, making it possible to integrate the algorithms into custom scripts or machine‑learning workflows. While the source code must be built, pre‑compiled Windows binaries are provided for easy use. The framework is released under the MPLv2 license and encourages contributions from the community."
+        ],
+        "icon": {
+            "text": "A",
+            "color": "#0F766E",
+            "logo": "/assets/icons/alicevision.png?v=3e4cbf59"
+        },
+        "category": "graphics",
+        "categories": [
+            "graphics"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": false,
+        "license": "",
+        "license_family": null,
+        "license_url": null,
+        "official_website": "https://alicevision.org",
+        "download_page": "https://github.com/alicevision/AliceVision/releases/tag/v3.3.0",
+        "repository_url": "https://github.com/alicevision/AliceVision",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/alicevision/AliceVision/releases/tag/v3.3.0",
+                "note": "Current Windows download."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/alicevision/AliceVision/releases/tag/v3.3.0",
+                "note": "Current Windows download."
+            },
+            "windows-8-1": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-8": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-7": {
+                "status": "unknown",
+                "verified": false
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "3.3.0",
+        "release_date": "2025-08-19",
+        "release_url": "https://github.com/alicevision/AliceVision/releases/tag/v3.3.0",
+        "primary_download": {
+            "url": "https://github.com/alicevision/AliceVision/releases/download/v3.3.0/AliceVision-3.3.0-Windows.zip",
+            "filename": "AliceVision-3.3.0-Windows.zip",
+            "size": 1549136674,
+            "architecture": null,
+            "format": "Portable ZIP"
+        },
+        "download_assets": [
+            {
+                "label": "AliceVision-3.3.0-Windows.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": null,
+                "url": "https://github.com/alicevision/AliceVision/releases/download/v3.3.0/AliceVision-3.3.0-Windows.zip",
+                "size": 1549136674,
+                "sha256": "e6d6026faec6910541a1a9afcfad9aba6c10723bafccaacfc1378c49e6ab0c86"
+            }
+        ],
+        "features": [
+            "Create 3D models from unordered photos or video",
+            "Run photogrammetry pipelines through a simple graphical UI (Meshroom)",
+            "Use command‑line tools for automated batch processing",
+            "Access algorithms via Python for custom scripting",
+            "Supports advanced pipelines such as color calibration, LiDAR import, and multi‑view photometric stereo",
+            "Generates meshes in common formats for use in other 3D applications"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download AliceVision\" button on this page. Your browser saves AliceVision-3.3.0-Windows.zip (1.4 GB), usually to your Downloads folder.",
+            "Right-click the downloaded file, choose \"Extract All\", and pick a folder (for example Documents or Desktop).",
+            "Open that folder and double-click the AliceVision program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
+        ],
+        "related_software": [
+            "rawmakase",
+            "lightzone",
+            "sculptforge",
+            "greycard",
+            "immage",
+            "hsmuse",
+            "photocraft-companion",
+            "jxrconverter",
+            "woohaa3",
+            "ferrumpix",
+            "freeshape",
+            "formatix"
+        ],
+        "seo_title": "AliceVision Free Download for Windows 10/11",
+        "meta_description": "Download AliceVision free for Windows 10/11. A photogrammetric computer vision framework that provides algorithms for 3D reconstruction and camera tracking.",
+        "canonical_url": "https://codehimblog.github.io/software/alicevision/",
+        "date_added": "2026-12-03",
         "last_verified_at": null,
         "verification_status": "partial"
     },
@@ -1746,8 +1856,8 @@
             "raea",
             "reelterminal",
             "weftcut",
-            "auto-editor",
             "zclip",
+            "auto-editor",
             "capcut-pro-pc-hangul-watermark-ko",
             "torqwave",
             "telescope",
@@ -2377,16 +2487,16 @@
         "related_software": [
             "headroom-desktop",
             "mcp-windows",
+            "pgedge-postgres-mcp",
             "qwen-code",
             "windbg-mcp",
             "basemind",
             "deepseek-harness-desktop",
             "openagentd",
+            "gdevelop",
             "bravebot",
             "basalt",
-            "ignis",
-            "dcc-mcp-core",
-            "hangar"
+            "ignis"
         ],
         "seo_title": "AppControl MCP Server Free Download for Windows 10/11",
         "meta_description": "Download AppControl MCP Server free for Windows 10/11. A local server that gives AI assistants and IDEs read‑only access to historical resource‑usage and secur…",
@@ -2526,6 +2636,7 @@
         ],
         "related_software": [
             "perdanga11",
+            "rust-desktop-icons",
             "minidock",
             "luciddesk",
             "virtualdesktopswitcher",
@@ -2535,8 +2646,7 @@
             "astraeus",
             "updainium",
             "diskshaper",
-            "imemodepersistence",
-            "deeptools"
+            "imemodepersistence"
         ],
         "seo_title": "AppGroup Free Download for Windows 10",
         "meta_description": "Download AppGroup free for Windows 10. App Group lets you organize, customize, and launch your apps.",
@@ -3257,10 +3367,10 @@
             "orca",
             "yomitomo",
             "noobot",
+            "pi-desktop",
+            "aiworkdeck",
             "fastapi-react-admin",
-            "openbot",
-            "quickdictate",
-            "aiworkdeck"
+            "openbot"
         ],
         "seo_title": "Askimo Free Download for Windows 10/11",
         "meta_description": "Download Askimo free for Windows 10/11. AI desktop app for chat, file search, scripts, multi‑step workflows and agent skills, supporting many large language mo…",
@@ -3375,7 +3485,7 @@
             "deskx-wallpaper-engine",
             "fluentcontrol",
             "oled-engine",
-            "xr-gate"
+            "win-top"
         ],
         "seo_title": "Astraeus Free Download for Windows",
         "meta_description": "Download Astraeus free for Windows. A native Windows dashboard that slides out from the edge of the screen, providing quick access to media, system controls an…",
@@ -3672,14 +3782,14 @@
             "onion-board",
             "aurora",
             "godwinmix",
-            "ws-scrcpy-web",
             "melodia",
+            "ws-scrcpy-web",
             "af-media-bar",
             "masterpiece",
             "pylon-player",
             "webp-converter",
             "voicerecorder",
-            "melodex-music"
+            "openfilm"
         ],
         "seo_title": "AudioSync Free Download for Windows 10/11",
         "meta_description": "Download AudioSync free for Windows 10/11. AudioSync lets you play your computer's sound on multiple AirPlay, Google Cast, Bluetooth and other speakers at the…",
@@ -3790,11 +3900,11 @@
             "ciyue",
             "deckcraft",
             "scriber",
-            "pdf-manage",
             "paperduet",
-            "aiworkdeck",
+            "pdf-manage",
             "openworkbuddy",
             "mroffice",
+            "aiworkdeck",
             "gamma"
         ],
         "seo_title": "Aula Free Download for Windows 10/11",
@@ -4206,12 +4316,12 @@
             "ampup",
             "fluentcontrol",
             "azr",
-            "per-monitor-taskbar",
             "cuktech-ultra-tray",
+            "per-monitor-taskbar",
+            "rust-desktop-icons",
             "yukios",
             "oled-engine",
-            "zyro-optimizer",
-            "vantagedisplaymanager"
+            "zyro-optimizer"
         ],
         "seo_title": "Auto Dark Mode Free Download for Windows 10/11",
         "meta_description": "Download Auto Dark Mode free for Windows 10/11. Automatically switches Windows between light and dark themes based on time, sunrise/sunset, ambient light and o…",
@@ -4567,8 +4677,8 @@
             "paths-a-command-line-app-to-manage-path-environment",
             "per-monitor-taskbar",
             "sifty",
-            "cleanpano",
             "zyro-optimizer",
+            "cleanpano",
             "winutil-cn",
             "mousex-absolute-mouse-control",
             "deeptools",
@@ -4810,10 +4920,10 @@
             "detent",
             "hangar",
             "nik-rev-patchy",
+            "pgedge-postgres-mcp",
             "freedevtools",
             "horizon",
-            "mcp-windows",
-            "estella"
+            "mcp-windows"
         ],
         "seo_title": "Axe Free Download for Windows 10/11",
         "meta_description": "Download Axe free for Windows 10/11. A lightweight command‑line tool that runs focused LLM‑powered agents defined in simple configuration files.",
@@ -5057,13 +5167,13 @@
             "islet",
             "kiro",
             "minidock",
+            "rust-desktop-icons",
             "winutil-cn",
             "yukios",
             "aerozoom",
             "deskx-wallpaper-engine",
-            "ampup",
             "winrust",
-            "fluentcontrol"
+            "ampup"
         ],
         "seo_title": "Azr Free Download for Windows 10/11",
         "meta_description": "Download Azr free for Windows 10/11. Azr adds a glass‑style Dock, Dynamic Island, menu bar, quick controls and desktop widgets to customize the Windows desktop.",
@@ -5071,6 +5181,137 @@
         "date_added": "2026-11-25",
         "last_verified_at": "2026-11-25",
         "verification_status": "verified"
+    },
+    {
+        "id": "aztek",
+        "name": "Aztek",
+        "slug": "aztek",
+        "summary": "A 3D modelling, UV, rigging and animation tool with a Rust core, Qt interface and Vulkan viewport.",
+        "description": [
+            "Aztek is a free 3D creation program for Windows. It lets you model objects, create UV maps, rig characters and animate scenes using a modern interface built with Qt and a fast Vulkan renderer. It is aimed at artists and hobbyists who need a lightweight alternative to larger 3D packages.",
+            "Aztek combines a Rust core for performance with a Qt shell for a familiar desktop experience. The viewport uses Vulkan for smooth real‑time rendering. The application includes Python integration, allowing you to script tools and automate tasks. Pre‑built Windows packages are provided as an installer or a portable zip. The software runs on its own, bundling the required Qt libraries, the Visual C++ runtime, Python and PySide6, so no additional system components are needed after installation. The project is open source under the MIT‑0 license, though the repository is marked as not open source in the metadata. Documentation and community support are available via a Discord server and a project website."
+        ],
+        "icon": {
+            "text": "A",
+            "color": "#0F766E",
+            "logo": "/assets/icons/aztek.png?v=d0308a29"
+        },
+        "category": "graphics",
+        "categories": [
+            "graphics"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": false,
+        "license": "MIT No Attribution",
+        "license_family": null,
+        "license_url": "https://github.com/srlegrand/Aztek#license",
+        "official_website": null,
+        "download_page": "https://github.com/srlegrand/Aztek/releases/tag/v2.803.0",
+        "repository_url": "https://github.com/srlegrand/Aztek",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/srlegrand/Aztek#readme",
+                "note": "Named in the README."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/srlegrand/Aztek#readme",
+                "note": "Named in the README."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/srlegrand/Aztek/blob/main/CMakeLists.txt",
+                "note": "Built with Qt 6 (Windows 10 or later)."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/srlegrand/Aztek/blob/main/CMakeLists.txt",
+                "note": "Built with Qt 6 (Windows 10 or later)."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/srlegrand/Aztek/blob/main/CMakeLists.txt",
+                "note": "Built with Qt 6 (Windows 10 or later)."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "2.803.0",
+        "release_date": "2026-12-02",
+        "release_url": "https://github.com/srlegrand/Aztek/releases/tag/v2.803.0",
+        "primary_download": {
+            "url": "https://github.com/srlegrand/Aztek/releases/download/v2.803.0/aztek-2.803.0-setup-x64.exe",
+            "filename": "aztek-2.803.0-setup-x64.exe",
+            "size": 118806971,
+            "architecture": "x64",
+            "format": "EXE installer"
+        },
+        "download_assets": [
+            {
+                "label": "aztek-2.803.0-setup-x64.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": "x64",
+                "url": "https://github.com/srlegrand/Aztek/releases/download/v2.803.0/aztek-2.803.0-setup-x64.exe",
+                "size": 118806971,
+                "sha256": "78f0c821e11e33d87849f558af3dd36921bdc05c11bbb17578c19d284feeb409"
+            },
+            {
+                "label": "aztek-windows-x86_64.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "x64",
+                "url": "https://github.com/srlegrand/Aztek/releases/download/v2.803.0/aztek-windows-x86_64.zip",
+                "size": 187841074,
+                "sha256": "584459cca5f2187a1709cb912b944c7d202c655ef64e7d411241bf653f70ca44"
+            }
+        ],
+        "features": [
+            "Model 3D objects with polygon editing tools",
+            "Create and edit UV maps for texture placement",
+            "Rig characters with bone and weight painting",
+            "Animate scenes using keyframes and timeline controls",
+            "Real‑time viewport rendering with Vulkan",
+            "Script custom tools and workflows with Python",
+            "Portable version available without installation"
+        ],
+        "requirements": [
+            "Windows operating system",
+            "Visual C++ runtime (included with installer)",
+            "No additional software needed for the portable version"
+        ],
+        "installation_instructions": [
+            "Click the \"Download Aztek\" button on this page. Your browser saves aztek-2.803.0-setup-x64.exe (113.3 MB), usually to your Downloads folder.",
+            "Open the downloaded file and follow the setup steps. Windows may ask for permission to make changes; click Yes.",
+            "When setup finishes, start Aztek from the Start menu or the desktop shortcut.",
+            "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
+        ],
+        "related_software": [
+            "posestudio",
+            "procraft",
+            "rigby2d",
+            "lightcraft",
+            "effectcraft",
+            "solidcraft",
+            "hycanvas",
+            "compositor-windows",
+            "patchy",
+            "hsmuse",
+            "vitrine",
+            "dabblecad"
+        ],
+        "seo_title": "Aztek Free Download for Windows 10/11",
+        "meta_description": "Download Aztek free for Windows 10/11. A 3D modelling, UV, rigging and animation tool with a Rust core, Qt interface and Vulkan viewport.",
+        "canonical_url": "https://codehimblog.github.io/software/aztek/",
+        "date_added": "2026-12-03",
+        "last_verified_at": null,
+        "verification_status": "partial"
     },
     {
         "id": "ba-click-fx-desktop",
@@ -5189,7 +5430,7 @@
             "photocraft-companion",
             "glide",
             "jxrconverter",
-            "blink"
+            "dabblecad"
         ],
         "seo_title": "ba-click-fx-desktop Free Download for Windows 10/11",
         "meta_description": "Download ba-click-fx-desktop free for Windows 10/11. Adds animated click effects and cursor trails to the Windows desktop, using visuals inspired by the game B…",
@@ -5418,8 +5659,8 @@
             "kjarni",
             "ignis",
             "kintsugi-27b",
-            "qwen-code",
             "brovan",
+            "qwen-code",
             "deepseek-harness-desktop",
             "appcontrol-mcp-go",
             "bravebot",
@@ -5545,10 +5786,10 @@
             "openagentd",
             "sheprd",
             "xberg",
-            "qwen-code",
             "pi-rust",
             "axe",
             "hangar",
+            "qwen-code",
             "detent",
             "headroom-desktop",
             "appcontrol-mcp-go",
@@ -6002,8 +6243,10 @@
             "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
         ],
         "related_software": [
+            "pgedge-postgres-mcp",
             "estella",
             "notepad-plus-plus",
+            "hertzon",
             "deepseek-harness-desktop",
             "ariec60870",
             "aemc",
@@ -6011,9 +6254,7 @@
             "appcontrol-mcp-go",
             "xberg",
             "qwen-code",
-            "basemind",
-            "condr",
-            "axe"
+            "basemind"
         ],
         "seo_title": "Beekeeper Studio Free Download for Windows 10/11",
         "meta_description": "Download Beekeeper Studio free for Windows 10/11. A modern, easy‑to‑use graphical SQL editor and database manager for multiple database systems.",
@@ -6141,18 +6382,18 @@
             "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
         ],
         "related_software": [
+            "dabblecad",
             "solidcraft",
             "freeshape",
             "compositor-windows",
             "draw",
             "open-design",
             "woohaa3",
-            "effectcraft",
             "virtualpaper",
+            "effectcraft",
             "kookapictura",
             "immage",
-            "hsmuse",
-            "procraft"
+            "hsmuse"
         ],
         "seo_title": "BenchUp Free Download for Windows 10/11",
         "meta_description": "Download BenchUp free for Windows 10/11. BenchUp is a free, open‑source 3D modeling program for woodworking and furniture design, letting you plan boards, join…",
@@ -7095,8 +7336,8 @@
             "windbg-mcp",
             "axe",
             "deepseek-harness-desktop",
-            "qwen-code",
             "condr",
+            "qwen-code",
             "picard",
             "kjarni",
             "estella"
@@ -7207,6 +7448,7 @@
         "related_software": [
             "lightroom-mcp",
             "yomitomo",
+            "pi-desktop",
             "opinionlens",
             "cli",
             "docbank",
@@ -7214,9 +7456,8 @@
             "gamma",
             "scribe",
             "readest",
-            "models",
             "paperduet",
-            "markleaf"
+            "models"
         ],
         "seo_title": "CalibreMCP Free Download for Windows 10/11",
         "meta_description": "Download CalibreMCP free for Windows 10/11. CalibreMCP connects your Calibre e‑book library with AI assistants, letting you search, organize and manage books u…",
@@ -7972,8 +8213,8 @@
             "motionbox",
             "waveflow",
             "hongguo-desktop-releases",
-            "waves",
             "vlc-win10smtc",
+            "waves",
             "clipmint",
             "af-media-bar"
         ],
@@ -8950,12 +9191,12 @@
             "pc-toolkit-pro",
             "roomy",
             "sifty",
+            "installerclean",
             "bleachbit",
             "cleanpano",
             "cleanwin",
             "deeptools",
-            "grclean",
-            "minidock"
+            "grclean"
         ],
         "seo_title": "Cleanzo Free Download for Windows 10/11",
         "meta_description": "Download Cleanzo free for Windows 10/11. Cleanzo is a free, open‑source cleaner for Windows that scans for junk files, caches, leftover data from development t…",
@@ -9576,16 +9817,16 @@
         "related_software": [
             "openbot",
             "ailimits",
-            "muslimtify",
             "hms-cpap",
+            "muslimtify",
             "schreibzeug",
             "timetrack",
             "winshun",
             "ornata",
+            "pi-desktop",
             "deskbox",
             "macro",
-            "klinechartquant",
-            "youboard"
+            "klinechartquant"
         ],
         "seo_title": "Codex Usage Monitor for Windows Free Download for Windows 10/11",
         "meta_description": "Download Codex Usage Monitor for Windows free for Windows 10/11. Shows how many tokens and subscription quota you have left while using the Windows version of…",
@@ -9799,18 +10040,18 @@
             "Open that folder and double-click the Compositor for Windows program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
         ],
         "related_software": [
+            "dabblecad",
             "draw",
             "effectcraft",
             "lightcraft",
-            "open-design",
             "patchy",
             "photocraft",
             "pikado",
             "procraft",
+            "open-design",
             "chroma-app",
             "ferrumpix",
-            "formatix",
-            "imagemagick"
+            "formatix"
         ],
         "seo_title": "Compositor for Windows Free Download for Windows 10/11",
         "meta_description": "Download Compositor for Windows free for Windows 10/11. A Windows port of the open‑source Compositor image editor, offering layer‑based painting and basic phot…",
@@ -9931,13 +10172,13 @@
             "pi-rust",
             "qwen-code",
             "sheprd",
+            "pgedge-postgres-mcp",
             "detent",
             "hangar",
             "bravebot",
             "openagentd",
             "gptme",
-            "estella",
-            "dcc-mcp-core"
+            "estella"
         ],
         "seo_title": "Condr Free Download for Windows 10/11",
         "meta_description": "Download Condr free for Windows 10/11. Condr lets you run many terminal agents together, keep them running when you close the window or lose connection, and ma…",
@@ -10056,7 +10297,7 @@
             "kiro",
             "ampup",
             "cleanwin",
-            "azr"
+            "per-monitor-taskbar"
         ],
         "seo_title": "Cuktech Ultra Tray Free Download for Windows 10/11",
         "meta_description": "Download Cuktech Ultra Tray free for Windows 10/11. A small tray program that connects via Bluetooth to a Cuktech Ultra charger and shows the total power of it…",
@@ -10312,13 +10553,141 @@
             "altered-audio-editor",
             "auto-editor",
             "ffmpeg-gui-editor-windows",
-            "natron",
-            "raea"
+            "infinite",
+            "natron"
         ],
         "seo_title": "Cutlass Free Download for Windows",
         "meta_description": "Download Cutlass free for Windows. Cutlass is a free, open‑source video editor that lets you edit footage on a timeline and also offers an AI assistant you can…",
         "canonical_url": "https://codehimblog.github.io/software/cutlass/",
         "date_added": "2026-11-16",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
+        "id": "dabblecad",
+        "name": "DabbleCAD",
+        "slug": "dabblecad",
+        "summary": "An offline, open-source alternative to Tinkercad for 3D design, laser projects and depth maps that runs locally without an account.",
+        "description": [
+            "DabbleCAD is a free desktop program for creating 3D models, laser‑cut designs and depth‑map projects. It works entirely on your computer, so you do not need to sign in or be online.",
+            "The app provides a shape‑based modeling environment similar to Tinkercad. You can drag basic shapes onto a workplane, resize, rotate, combine them, and turn them into holes. Multiple designs can be opened in tabs, each with its own undo history and camera view. The program includes tools for visual CNC carving, laser nesting, and generating G‑code for CNC machines. Export options cover STL, 3MF, PDF, SVG and zipped parts. Recent updates added a search function, version history, arithmetic in size fields, and touch‑screen support. The Windows builds are code‑signed and can be installed or run as a portable zip."
+        ],
+        "icon": {
+            "text": "D",
+            "color": "#0F766E",
+            "logo": "/assets/icons/dabblecad.png?v=b4947f41"
+        },
+        "category": "graphics",
+        "categories": [
+            "graphics"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "Apache License 2.0",
+        "license_family": "permissive",
+        "license_url": "https://github.com/DJMcNewgent/DabbleCAD#license",
+        "official_website": null,
+        "download_page": "https://github.com/DJMcNewgent/DabbleCAD/releases/tag/v2.1.0",
+        "repository_url": "https://github.com/DJMcNewgent/DabbleCAD",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/DJMcNewgent/DabbleCAD/blob/main/package.json",
+                "note": "Built with Electron 45 (Windows 10 or later)."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/DJMcNewgent/DabbleCAD/blob/main/package.json",
+                "note": "Built with Electron 45 (Windows 10 or later)."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/DJMcNewgent/DabbleCAD/blob/main/package.json",
+                "note": "Built with Electron 45 (Windows 10 or later)."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/DJMcNewgent/DabbleCAD/blob/main/package.json",
+                "note": "Built with Electron 45 (Windows 10 or later)."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/DJMcNewgent/DabbleCAD/blob/main/package.json",
+                "note": "Built with Electron 45 (Windows 10 or later)."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "2.1.0",
+        "release_date": "2026-12-03",
+        "release_url": "https://github.com/DJMcNewgent/DabbleCAD/releases/tag/v2.1.0",
+        "primary_download": {
+            "url": "https://github.com/DJMcNewgent/DabbleCAD/releases/download/v2.1.0/DabbleCAD-2.1.0-win-x64-setup.exe",
+            "filename": "DabbleCAD-2.1.0-win-x64-setup.exe",
+            "size": 122169248,
+            "architecture": "x64",
+            "format": "EXE installer"
+        },
+        "download_assets": [
+            {
+                "label": "DabbleCAD-2.1.0-win-x64-setup.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": "x64",
+                "url": "https://github.com/DJMcNewgent/DabbleCAD/releases/download/v2.1.0/DabbleCAD-2.1.0-win-x64-setup.exe",
+                "size": 122169248,
+                "sha256": "c15a961efedfb7c2f906c04457648d7d6f257f14af2c60a47cadbbfd3983c62a"
+            },
+            {
+                "label": "DabbleCAD-2.1.0-win-x64.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "x64",
+                "url": "https://github.com/DJMcNewgent/DabbleCAD/releases/download/v2.1.0/DabbleCAD-2.1.0-win-x64.zip",
+                "size": 154187176,
+                "sha256": "26bf03e2e87f385e1d9daca9655096e00fed801d0b7772c982e9ab4e0b282896"
+            }
+        ],
+        "features": [
+            "Create and edit 3D models using drag‑and‑drop shapes",
+            "Open several designs at once in separate tabs",
+            "Generate CNC and laser cutting paths with built‑in visual CNC workspace",
+            "Export models as STL, 3MF, PDF, SVG or a zip of individual parts",
+            "Use arithmetic expressions for dimensions and unit conversion",
+            "Search commands, shapes or saved designs with a quick shortcut",
+            "Touch‑screen gestures for orbit, pan and zoom",
+            "Save version history and revert to earlier states"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download DabbleCAD\" button on this page. Your browser saves DabbleCAD-2.1.0-win-x64-setup.exe (116.5 MB), usually to your Downloads folder.",
+            "Open the downloaded file and follow the setup steps. Windows may ask for permission to make changes; click Yes.",
+            "When setup finishes, start DabbleCAD from the Start menu or the desktop shortcut.",
+            "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
+        ],
+        "related_software": [
+            "benchup",
+            "compositor-windows",
+            "freeshape",
+            "hycanvas",
+            "jxrconverter",
+            "rembrandt",
+            "ferrumpix",
+            "open-design",
+            "ntscreenshot",
+            "pikado",
+            "vtracer",
+            "open-photo-ai"
+        ],
+        "seo_title": "DabbleCAD Free Download for Windows 10/11",
+        "meta_description": "Download DabbleCAD free for Windows 10/11. An offline, open-source alternative to Tinkercad for 3D design, laser projects and depth maps that runs locally with…",
+        "canonical_url": "https://codehimblog.github.io/software/dabblecad/",
+        "date_added": "2026-12-03",
         "last_verified_at": null,
         "verification_status": "partial"
     },
@@ -10578,15 +10947,15 @@
         "related_software": [
             "basemind",
             "mcp-windows",
+            "pgedge-postgres-mcp",
             "sheprd",
             "detent",
-            "windbg-mcp",
             "yengi",
+            "windbg-mcp",
             "hangar",
             "condr",
             "axe",
             "estella",
-            "appcontrol-mcp-go",
             "openagentd"
         ],
         "seo_title": "dcc-mcp-core Free Download for Windows 10/11",
@@ -11105,12 +11474,12 @@
             "ailimits",
             "prysm-folder",
             "gamma",
-            "pdf-manage",
             "ornata",
+            "pdf-manage",
             "lime",
             "sleek",
-            "horosa-web-app-comprehensively-improved-windows",
             "clipline",
+            "horosa-web-app-comprehensively-improved-windows",
             "spacewave"
         ],
         "seo_title": "DeskBox Free Download for Windows 10/11",
@@ -11373,8 +11742,8 @@
             "sucrose",
             "smoothscroll",
             "battery-hub",
-            "ima-menu",
             "deeptools",
+            "ima-menu",
             "mousex-absolute-mouse-control",
             "rust-hover-preview"
         ],
@@ -11506,13 +11875,13 @@
         "related_software": [
             "condr",
             "dcc-mcp-core",
-            "estella",
             "hangar",
             "headroom-desktop",
             "mcp-windows",
             "openagentd",
             "sheprd",
             "basemind",
+            "estella",
             "axe",
             "horizon",
             "hudo"
@@ -12378,10 +12747,10 @@
             "autoos",
             "smoothscroll",
             "ampup",
-            "vantagedisplaymanager",
             "dmm-tools",
-            "cuktech-ultra-tray",
-            "properdim"
+            "vantagedisplaymanager",
+            "rust-desktop-icons",
+            "cuktech-ultra-tray"
         ],
         "seo_title": "DS5 Untethered Free Download for Windows 10/11",
         "meta_description": "Download DS5 Untethered free for Windows 10/11. Enables DualSense (PS5) haptic feedback and adaptive triggers over Bluetooth on Windows by creating a virtual w…",
@@ -12753,8 +13122,8 @@
             "curio",
             "jvedionext",
             "ai-psd-thumbnails",
-            "linkunzip",
             "icloud-photos-downloader",
+            "linkunzip",
             "parquetviewer",
             "shellbat",
             "filee",
@@ -13076,12 +13445,12 @@
             "rigby2d",
             "draw",
             "compositor-windows",
-            "ba-click-fx-desktop",
+            "posestudio",
             "virtualpaper",
+            "ba-click-fx-desktop",
             "rawmakase",
             "imagemagick",
             "photocraft",
-            "hycanvas",
             "vitrine",
             "procraft"
         ],
@@ -13383,10 +13752,10 @@
             "kanzonaspdf",
             "mroffice",
             "schreibzeug",
+            "aiworkdeck",
             "deckcraft",
             "logisheets",
             "openworkbuddy",
-            "aiworkdeck",
             "glyph",
             "pdf-manage",
             "aula",
@@ -13657,18 +14026,18 @@
             "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
         ],
         "related_software": [
-            "detent",
+            "gdevelop",
             "hangar",
+            "detent",
             "gptme",
             "yengi",
-            "pi-rust",
             "qwen-code",
+            "pi-rust",
             "ignis",
             "servo",
             "beekeeper-studio",
             "mcp-windows",
-            "condr",
-            "axe"
+            "condr"
         ],
         "seo_title": "Estella Free Download for Windows 10/11",
         "meta_description": "Download Estella free for Windows 10/11. Estella is a fast 2D and 3D game engine with a visual editor that can be driven by AI agents and can export projects t…",
@@ -13805,8 +14174,8 @@
             "noobot",
             "mroffice",
             "models",
-            "timetrack",
-            "kanzonaspdf"
+            "pi-desktop",
+            "timetrack"
         ],
         "seo_title": "fastapi-react-admin Free Download for Windows 10/11",
         "meta_description": "Download fastapi-react-admin free for Windows 10/11. A batteries‑included admin foundation built with FastAPI and React, offering row‑level permissions, multi‑…",
@@ -13943,9 +14312,9 @@
             "photoslide",
             "picasapy",
             "rembrandt",
+            "hycanvas",
             "greycard",
-            "imagemagick",
-            "lightcraft"
+            "imagemagick"
         ],
         "seo_title": "FerrumPix Free Download for Windows",
         "meta_description": "Download FerrumPix free for Windows. FerrumPix is a desktop photo manager and image editor that lets you organize, view, and edit photos on your computer.",
@@ -14601,11 +14970,11 @@
             "amber",
             "meeting-media-manager",
             "auto-editor",
-            "scarlet",
-            "zclip",
-            "natron",
             "clipmint",
-            "lossless-cut"
+            "zclip",
+            "scarlet",
+            "lossless-cut",
+            "natron"
         ],
         "seo_title": "FilmCraft Free Download for Windows",
         "meta_description": "Download FilmCraft free for Windows. FilmCraft is a free, open‑source non‑linear video editor built in Rust.",
@@ -16290,11 +16659,11 @@
             "jenv",
             "appcontrol-mcp-go",
             "detent",
+            "pgedge-postgres-mcp",
             "kjarni",
             "keep-sorted",
             "kintsugi-27b",
-            "dcc-mcp-core",
-            "mcp-windows"
+            "gptme"
         ],
         "seo_title": "FreeDevTools Free Download for Windows 10/11",
         "meta_description": "Download FreeDevTools free for Windows 10/11. A free collection of over 125,000 developer resources with a command‑line installer that lets you download tools,…",
@@ -16405,6 +16774,7 @@
         ],
         "related_software": [
             "benchup",
+            "dabblecad",
             "solidcraft",
             "open-design",
             "woohaa3",
@@ -16414,8 +16784,7 @@
             "sculptforge",
             "rawmakase",
             "picasapy",
-            "hycanvas",
-            "greycard"
+            "alicevision"
         ],
         "seo_title": "FreeShape Free Download for Windows 10/11",
         "meta_description": "Download FreeShape free for Windows 10/11. FreeShape is a free offline parametric CAD program that works like Onshape, letting you create parts, assemblies, dr…",
@@ -16660,8 +17029,8 @@
             "voxtype",
             "models",
             "kantor",
-            "ipa-pilotdredd",
             "loudr",
+            "ipa-pilotdredd",
             "clipline",
             "docbank",
             "youboard",
@@ -16826,14 +17195,136 @@
             "papilot",
             "plannotator-tui",
             "yomitomo",
+            "multica",
             "spacewave",
-            "markeron",
-            "pdf-manage"
+            "markeron"
         ],
         "seo_title": "Gamma PDF Annotator Free Download for Windows 10/11",
         "meta_description": "Download Gamma PDF Annotator free for Windows 10/11. Annotate PDFs and organize your knowledge in one place.",
         "canonical_url": "https://codehimblog.github.io/software/gamma/",
         "date_added": "2026-11-22",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
+        "id": "gdevelop",
+        "name": "GDevelop",
+        "slug": "gdevelop",
+        "summary": "A free, no‑code game engine that lets you create 2D, 3D and multiplayer games for desktop, mobile and web without writing code.",
+        "description": [
+            "GDevelop provides a visual editor where you build games by adding events and behaviors instead of programming. It runs on Windows and includes both an installer and a portable version.",
+            "GDevelop is a full‑featured game development suite aimed at beginners and hobbyists. The editor lets you design levels, add sprites, define logic with an intuitive event system, and attach modular behaviors such as physics, platformer controls, or AI. You can export projects to Windows, macOS, Linux, iOS, Android and HTML5. The engine also supports multiplayer features and integrates with online services for asset stores and game publishing. No programming knowledge is required, but you can extend it with custom code if desired."
+        ],
+        "icon": {
+            "text": "G",
+            "color": "#334155",
+            "logo": "/assets/icons/gdevelop.png?v=93d65c7c"
+        },
+        "category": "developer-tools",
+        "categories": [
+            "developer-tools"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": false,
+        "license": "",
+        "license_family": null,
+        "license_url": null,
+        "official_website": "https://gdevelop.io",
+        "download_page": "https://github.com/4ian/GDevelop/releases/tag/v5.6.288",
+        "repository_url": "https://github.com/4ian/GDevelop",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/4ian/GDevelop/releases/tag/v5.6.288",
+                "note": "Current Windows download."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/4ian/GDevelop/releases/tag/v5.6.288",
+                "note": "Current Windows download."
+            },
+            "windows-8-1": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-8": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-7": {
+                "status": "unknown",
+                "verified": false
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "5.6.288",
+        "release_date": "2026-12-02",
+        "release_url": "https://github.com/4ian/GDevelop/releases/tag/v5.6.288",
+        "primary_download": {
+            "url": "https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-Setup-5.6.288.exe",
+            "filename": "GDevelop-5-Setup-5.6.288.exe",
+            "size": 164158960,
+            "architecture": null,
+            "format": "EXE installer"
+        },
+        "download_assets": [
+            {
+                "label": "GDevelop-5-Setup-5.6.288.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": null,
+                "url": "https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-Setup-5.6.288.exe",
+                "size": 164158960,
+                "sha256": "80695549b977b3e9b1611f14f8c1d508c17d5c4e3354d638be4acda34050e739"
+            },
+            {
+                "label": "GDevelop-5-5.6.288-win.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": null,
+                "url": "https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-win.zip",
+                "size": 215894810,
+                "sha256": "bbcc8161ba396f7272b58f087c9d88d5ee85428a09ec399ab00210d98d35f0b1"
+            }
+        ],
+        "features": [
+            "Create 2D and 3D games using a visual event‑based system",
+            "Add ready‑made behaviors like physics, platformer, and AI without coding",
+            "Export games to desktop, mobile and web platforms",
+            "Use built‑in multiplayer support for online games",
+            "Access a library of free assets and extensions",
+            "Work in either the installed version or the portable ZIP",
+            "Preview your game instantly inside the editor",
+            "Publish games directly to the GDevelop showcase or other stores"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download GDevelop\" button on this page. Your browser saves GDevelop-5-Setup-5.6.288.exe (156.6 MB), usually to your Downloads folder.",
+            "Open the downloaded file and follow the setup steps. Windows may ask for permission to make changes; click Yes.",
+            "When setup finishes, start GDevelop from the Start menu or the desktop shortcut.",
+            "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
+        ],
+        "related_software": [
+            "estella",
+            "kjarni",
+            "appcontrol-mcp-go",
+            "hangar",
+            "gptme",
+            "qwen-code",
+            "servo",
+            "basemind",
+            "ignis",
+            "notepad-plus-plus",
+            "headroom-desktop",
+            "xberg"
+        ],
+        "seo_title": "GDevelop Free Download for Windows 10/11",
+        "meta_description": "Download GDevelop free for Windows 10/11. A free, no‑code game engine that lets you create 2D, 3D and multiplayer games for desktop, mobile and web without wri…",
+        "canonical_url": "https://codehimblog.github.io/software/gdevelop/",
+        "date_added": "2026-12-03",
         "last_verified_at": null,
         "verification_status": "partial"
     },
@@ -17230,8 +17721,8 @@
             "wifi75-aurora",
             "arc-chain",
             "foxpath",
-            "postie",
             "south-network-protocol-analysis-tool",
+            "postie",
             "lucidssh",
             "mdns-browser",
             "godwinmix",
@@ -17791,11 +18282,11 @@
             "lap",
             "photoslide",
             "picasapy",
+            "posestudio",
             "rembrandt",
             "lightcraft",
             "photocraft",
-            "vitrine",
-            "wynpix"
+            "vitrine"
         ],
         "seo_title": "Greycard Free Download for Windows",
         "meta_description": "Download Greycard free for Windows. A professional raw photo editor with accurate color, for Linux, macOS and Windows.",
@@ -18451,6 +18942,117 @@
         "verification_status": "verified"
     },
     {
+        "id": "hertzon",
+        "name": "Hertzon",
+        "slug": "hertzon",
+        "summary": "Hertzon is a 3‑D full‑wave electromagnetic simulator for designing antennas, filters, waveguides, PCB structures and more, with a modern graphical interface and adaptive meshing.",
+        "description": [
+            "Hertzon provides engineers with a visual environment to build, mesh, solve and analyse electromagnetic models. It combines a finite‑element solver with circuit simulation, PCB import and post‑processing tools, allowing complete design workflows from 3‑D geometry to S‑parameters and radiation patterns.",
+            "The core of Hertzon is the open‑source EMerge FEM solver, which handles frequency‑domain simulations using adaptive meshing and curved elements for high accuracy. The application adds a graphical workflow where users can draw or import models, assign boundaries and excitations, set up frequency sweeps, and view results such as S‑parameters, field distributions and far‑field patterns. Additional features include circuit schematics that map to 3‑D layouts, PCB import from Gerber and Excellon files, parametric sweeps, optimizers, derivative tuning, and the ability to run simulations on remote or cloud machines via the built‑in MCP server. Recent versions also integrate an AI assistant that can build, mesh and solve designs through chat commands."
+        ],
+        "icon": {
+            "text": "H",
+            "color": "#B45309",
+            "logo": "/assets/icons/hertzon.png?v=4a6f118c"
+        },
+        "category": "developer-tools",
+        "categories": [
+            "developer-tools"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": false,
+        "license": "",
+        "license_family": null,
+        "license_url": null,
+        "official_website": "https://c8501024.github.io/Hertzon/",
+        "download_page": "https://github.com/c8501024/Hertzon/releases/tag/v0.4.14",
+        "repository_url": "https://github.com/c8501024/Hertzon",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/c8501024/Hertzon/releases/tag/v0.4.14",
+                "note": "Current Windows download."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/c8501024/Hertzon/releases/tag/v0.4.14",
+                "note": "Current Windows download."
+            },
+            "windows-8-1": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-8": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-7": {
+                "status": "unknown",
+                "verified": false
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "0.4.14",
+        "release_date": "2026-12-03",
+        "release_url": "https://github.com/c8501024/Hertzon/releases/tag/v0.4.14",
+        "primary_download": {
+            "url": "https://github.com/c8501024/Hertzon/releases/download/v0.4.14/Hertzon-Setup-0.4.14.exe",
+            "filename": "Hertzon-Setup-0.4.14.exe",
+            "size": 23855190,
+            "architecture": null,
+            "format": "EXE installer"
+        },
+        "download_assets": [
+            {
+                "label": "Hertzon-Setup-0.4.14.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": null,
+                "url": "https://github.com/c8501024/Hertzon/releases/download/v0.4.14/Hertzon-Setup-0.4.14.exe",
+                "size": 23855190,
+                "sha256": "9ba8527a721f806242a5a75c38465d578bb743cc25d5d70c39773230fe7f9dfc"
+            }
+        ],
+        "features": [
+            "Build 3‑D electromagnetic models by drawing or importing geometry",
+            "Adaptive meshing with error estimation for accurate results",
+            "Run frequency‑domain simulations and view S‑parameters, fields and radiation patterns",
+            "Import PCB designs from Gerber files and convert circuit schematics to 3‑D layouts",
+            "Perform parametric sweeps, optimizations and derivative‑based tuning",
+            "Use the built‑in MCP server to run simulations on remote or cloud computers",
+            "AI assistant integration for automated design and solving via chat commands"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download Hertzon\" button on this page. Your browser saves Hertzon-Setup-0.4.14.exe (22.8 MB), usually to your Downloads folder.",
+            "Open the downloaded file and follow the setup steps. Windows may ask for permission to make changes; click Yes.",
+            "When setup finishes, start Hertzon from the Start menu or the desktop shortcut."
+        ],
+        "related_software": [
+            "beekeeper-studio",
+            "deepseek-harness-desktop",
+            "mcp-windows",
+            "estella",
+            "basemind",
+            "pgedge-postgres-mcp",
+            "hangar",
+            "dcc-mcp-core",
+            "qwen-code",
+            "bravebot",
+            "appcontrol-mcp-go",
+            "yengi"
+        ],
+        "seo_title": "Hertzon Free Download for Windows 10/11",
+        "meta_description": "Download Hertzon free for Windows 10/11. Hertzon is a 3‑D full‑wave electromagnetic simulator for designing antennas, filters, waveguides, PCB structures and m…",
+        "canonical_url": "https://codehimblog.github.io/software/hertzon/",
+        "date_added": "2026-12-03",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
         "id": "hms-cpap",
         "name": "HMS-CPAP",
         "slug": "hms-cpap",
@@ -18811,8 +19413,8 @@
             "vlc-win10smtc",
             "openair",
             "melodia",
-            "live-mixer",
             "clipmint",
+            "live-mixer",
             "meeting-media-manager",
             "ws-scrcpy-web",
             "melodex-music"
@@ -19041,12 +19643,12 @@
             "When setup finishes, start Horosa from the Start menu or the desktop shortcut."
         ],
         "related_software": [
-            "openecraft",
             "spacewave",
+            "openecraft",
             "fastapi-react-admin",
             "deskbox",
-            "enzo",
             "opencompare",
+            "enzo",
             "klinechartquant",
             "macro",
             "shumai",
@@ -19300,8 +19902,8 @@
             "virtualpaper",
             "aseprite-dmi",
             "imagemagick",
-            "lightzone",
             "open-design",
+            "lightzone",
             "photocraft-companion",
             "picasapy"
         ],
@@ -19413,14 +20015,14 @@
             "detent",
             "freedevtools",
             "yengi",
+            "pgedge-postgres-mcp",
             "pi-rust",
             "kintsugi-27b",
             "aemc",
             "nik-rev-patchy",
             "axe",
             "basalt",
-            "appcontrol-mcp-go",
-            "sheprd"
+            "appcontrol-mcp-go"
         ],
         "seo_title": "Hudo Free Download for Windows 10/11",
         "meta_description": "Download Hudo free for Windows 10/11. A one‑command tool that installs and configures a full Windows development environment without needing administrator righ…",
@@ -19527,14 +20129,14 @@
             "glide",
             "immage",
             "kookapictura",
+            "ferrumpix",
+            "dabblecad",
             "draw",
             "open-design",
             "woohaa3",
-            "ferrumpix",
             "compositor-windows",
             "pancakeslicer",
-            "photocraft-companion",
-            "effectcraft"
+            "photocraft-companion"
         ],
         "seo_title": "HyCanvas Free Download for Windows 10/11",
         "meta_description": "Download HyCanvas free for Windows 10/11. An open‑source Canva‑like editor that runs in the browser and can be self‑hosted.",
@@ -19639,8 +20241,8 @@
         ],
         "related_software": [
             "clamav",
-            "pyas",
             "nox",
+            "pyas",
             "vulnlog",
             "safe-anything",
             "lodeline",
@@ -19760,8 +20362,8 @@
             "curio",
             "qrypt",
             "ttk-file-explorer",
-            "shellbat",
             "dupe-clear",
+            "shellbat",
             "parquetviewer",
             "nanazip",
             "ai-psd-thumbnails",
@@ -19993,13 +20595,13 @@
             "deskx-wallpaper-engine",
             "pmca-re-reloaded",
             "diskshaper",
-            "file2startup",
             "grclean",
+            "file2startup",
             "pc-toolkit-pro",
             "winutil-cn",
             "win-top",
-            "kiro",
-            "sifty"
+            "sifty",
+            "kiro"
         ],
         "seo_title": "iMA Menu Free Download for Windows 10/11",
         "meta_description": "Download iMA Menu free for Windows 10/11. iMA Menu adds customizable context‑menu items, theming and a set of handy tools to the Windows desktop.",
@@ -20679,6 +21281,146 @@
         "verification_status": "verified"
     },
     {
+        "id": "infinite",
+        "name": "Infinite",
+        "slug": "infinite",
+        "summary": "Infinite is a free, open‑source node‑based audiovisual workstation that lets you create real‑time visuals, music and interactive art on a single canvas.",
+        "description": [
+            "Infinite combines a visual node editor, a modular synth, VST3 plugin hosting, a 2D layer compositor and a real‑time 3D renderer. It is designed for live VJing, generative art, music production and motion‑graphics work, offering a Timeline and Session view similar to a DAW.",
+            "Infinite provides a flexible node‑graph where every element—image, video, audio, 3D geometry or code—can be connected and modulated. The 2D View lets you layer photos, videos, paint, vectors and text with adjustment filters and import/export of PSD and ORA files. The 3D View renders scenes with a path‑traced engine, supporting materials, lights, fog and sky. A built‑in modular synth rack hosts VST3 plugins and includes a mixer and drum sequencer. MIDI, OSC, Syphon, Spout and NDI I/O let you integrate external hardware and software. Templates and a Showcase project give ready‑made patches to learn from. An optional Field Coder extension adds an offline AI model that can edit nodes via chat, while the program can also run headless from the command line."
+        ],
+        "icon": {
+            "text": "I",
+            "color": "#334155",
+            "logo": "/assets/icons/infinite.png?v=5934d8e5"
+        },
+        "category": "audio-video",
+        "categories": [
+            "audio-video"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": false,
+        "license": "",
+        "license_family": null,
+        "license_url": null,
+        "official_website": "https://infinitedevices.org",
+        "download_page": "https://github.com/n1m21n/Infinite/releases/tag/v2.2.0",
+        "repository_url": "https://github.com/n1m21n/Infinite",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/n1m21n/Infinite/releases/tag/v2.2.0",
+                "note": "Current Windows download."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/n1m21n/Infinite/releases/tag/v2.2.0",
+                "note": "Current Windows download."
+            },
+            "windows-8-1": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-8": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-7": {
+                "status": "unknown",
+                "verified": false
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "2.2.0",
+        "release_date": "2026-12-03",
+        "release_url": "https://github.com/n1m21n/Infinite/releases/tag/v2.2.0",
+        "primary_download": {
+            "url": "https://github.com/n1m21n/Infinite/releases/download/v2.2.0/Infinite-Setup-windows-x64.exe",
+            "filename": "Infinite-Setup-windows-x64.exe",
+            "size": 31976733,
+            "architecture": "x64",
+            "format": "EXE installer"
+        },
+        "download_assets": [
+            {
+                "label": "Infinite-Setup-windows-ARM64.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": "ARM64",
+                "url": "https://github.com/n1m21n/Infinite/releases/download/v2.2.0/Infinite-Setup-windows-ARM64.exe",
+                "size": 31479283,
+                "sha256": "e5eb45d29081de7814ff258f540ad17134982476723d1c80fb005fcdb43f2b90"
+            },
+            {
+                "label": "Infinite-Setup-windows-x64.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": "x64",
+                "url": "https://github.com/n1m21n/Infinite/releases/download/v2.2.0/Infinite-Setup-windows-x64.exe",
+                "size": 31976733,
+                "sha256": "fffd6dd6cb536d7544d7c04ec14f83cfe85433b23b051115a28744b297bc1153"
+            },
+            {
+                "label": "Infinite-windows-ARM64.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "ARM64",
+                "url": "https://github.com/n1m21n/Infinite/releases/download/v2.2.0/Infinite-windows-ARM64.zip",
+                "size": 39004687,
+                "sha256": "3cb58cffad3def78863882b7fe6c201e12275074d819044f654fab624da778bb"
+            },
+            {
+                "label": "Infinite-windows-x64.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "x64",
+                "url": "https://github.com/n1m21n/Infinite/releases/download/v2.2.0/Infinite-windows-x64.zip",
+                "size": 39721883,
+                "sha256": "2fed8beef02cb122bca74e6794a499ac2a338bb17f2a6f8f2638ba12304879f0"
+            }
+        ],
+        "features": [
+            "Build real‑time visuals and music on a single node canvas",
+            "2D layer compositor with paint, vector, text and adjustment filters",
+            "Real‑time 3D rendering with path‑tracing and advanced lighting",
+            "Modular synth rack with VST3 plugin support and built‑in mixer",
+            "Timeline and Session views for arranging scenes and performances",
+            "Templates and Showcase projects for quick learning",
+            "MIDI, OSC, Syphon, Spout and NDI input/output",
+            "Optional offline AI extension (Field Coder) for node editing via chat"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download Infinite\" button on this page. Your browser saves Infinite-Setup-windows-x64.exe (30.5 MB), usually to your Downloads folder.",
+            "Open the downloaded file and follow the setup steps. Windows may ask for permission to make changes; click Yes.",
+            "When setup finishes, start Infinite from the Start menu or the desktop shortcut.",
+            "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
+        ],
+        "related_software": [
+            "ai-music-studio",
+            "cutlass",
+            "natron",
+            "raea",
+            "torqwave",
+            "pro-wave",
+            "pylon-player",
+            "reelterminal",
+            "openfilm",
+            "aurora",
+            "melodex-music",
+            "melodia"
+        ],
+        "seo_title": "Infinite Free Download for Windows 10/11",
+        "meta_description": "Download Infinite free for Windows 10/11. Infinite is a free, open‑source node‑based audiovisual workstation that lets you create real‑time visuals, music and…",
+        "canonical_url": "https://codehimblog.github.io/software/infinite/",
+        "date_added": "2026-12-03",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
         "id": "installerclean",
         "name": "InstallerClean",
         "slug": "installerclean",
@@ -20809,10 +21551,10 @@
             "multronwcleaner",
             "roomy",
             "sifty",
+            "cleanzo",
             "bleachbit",
             "grclean",
             "quiesce",
-            "cleanzo",
             "win-top",
             "fluentcleaner",
             "paths-a-command-line-app-to-manage-path-environment",
@@ -21296,6 +22038,7 @@
         ],
         "related_software": [
             "hudo",
+            "pgedge-postgres-mcp",
             "nik-rev-patchy",
             "ignis",
             "freedevtools",
@@ -21305,8 +22048,7 @@
             "keep-sorted",
             "dcc-mcp-core",
             "hangar",
-            "brovan",
-            "basemind"
+            "brovan"
         ],
         "seo_title": "Jenv Free Download for Windows",
         "meta_description": "Download Jenv free for Windows. Jenv is a command‑line tool that lets you manage multiple Java versions on your computer, allowing easy switching, adding, and…",
@@ -21422,8 +22164,8 @@
             "klinechartquant",
             "sleek",
             "plannotator-tui",
-            "docbank",
-            "scriber"
+            "pi-desktop",
+            "docbank"
         ],
         "seo_title": "Just Clipboard Manager Free Download for Windows 10/11",
         "meta_description": "Download Just Clipboard Manager free for Windows 10/11. A powerful, extensible, open-source clipboard manager designed for efficiency and seamless clipboard hi…",
@@ -21537,7 +22279,7 @@
             "warpinator-windows",
             "icloud-photos-downloader",
             "libresvip",
-            "nanazip"
+            "ai-psd-thumbnails"
         ],
         "seo_title": "JvedioNext Free Download for Windows 10/11",
         "meta_description": "Download JvedioNext free for Windows 10/11. A next‑generation offline video management tool that unifies standard libraries, irregular local files and .strm re…",
@@ -21644,6 +22386,7 @@
             "Open that folder and double-click the JXRConverter program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
         ],
         "related_software": [
+            "dabblecad",
             "vtracer",
             "woohaa3",
             "ferrumpix",
@@ -21654,8 +22397,7 @@
             "wynpix",
             "sharex",
             "glide",
-            "greycard",
-            "immage"
+            "greycard"
         ],
         "seo_title": "JXRConverter Free Download for Windows 10/11",
         "meta_description": "Download JXRConverter free for Windows 10/11. HDR image converter that can change between many formats such as JPG, JXR, JXL, PNG, AVIF and supports HDR featur…",
@@ -22080,8 +22822,8 @@
         ],
         "related_software": [
             "nik-rev-patchy",
-            "axe",
             "basemind",
+            "axe",
             "jenv",
             "bravebot",
             "kjarni",
@@ -22459,12 +23201,12 @@
             "cliptyper",
             "vantagedisplaymanager",
             "grclean",
+            "rust-desktop-icons",
             "astraeus",
             "sifty",
             "winrust",
             "cleanwin",
-            "deeptools",
-            "lastwallpaper"
+            "deeptools"
         ],
         "seo_title": "Kensaku Free Download for Windows 10/11",
         "meta_description": "Download Kensaku free for Windows 10/11. A free, open‑source local search tool that finds files by name, content and meaning, including text inside PDFs, Offic…",
@@ -22849,17 +23591,17 @@
         ],
         "related_software": [
             "basalt",
+            "gdevelop",
             "ignis",
-            "gptme",
             "kintsugi-27b",
+            "gptme",
             "deepseek-harness-desktop",
             "servo",
             "qwen-code",
             "pi-rust",
             "headroom-desktop",
             "detent",
-            "mcp-windows",
-            "hangar"
+            "mcp-windows"
         ],
         "seo_title": "Kjarni Free Download for Windows 10/11",
         "meta_description": "Download Kjarni free for Windows 10/11. Kjarni is a local AI inference engine that lets Windows users run transformer models for tasks like embeddings, classif…",
@@ -22965,8 +23707,8 @@
             "just-clipboard-manager",
             "horosa-web-app-comprehensively-improved-windows",
             "shumai",
-            "markflowy",
             "plannotator-tui",
+            "markflowy",
             "codex-desktop-usage-monitor-windows",
             "pdf-manage",
             "hms-cpap",
@@ -23339,7 +24081,7 @@
             "rust-hover-preview",
             "capsblock",
             "deeptools",
-            "diskshaper"
+            "rust-desktop-icons"
         ],
         "seo_title": "Kws X1 Standalone Rs Free Download for Windows 10/11",
         "meta_description": "Download Kws X1 Standalone Rs free for Windows 10/11. Open‑source firmware and flashing tool for the KOWSI KWS‑X1 and UT01C USB‑C power meters, allowing you to…",
@@ -23475,9 +24217,9 @@
             "pymusicplayer",
             "skrin",
             "vlc-portable",
+            "melodex-music",
             "mpv-animejanai",
             "pianotolife",
-            "melodex-music",
             "meowsic",
             "frame-player"
         ],
@@ -23620,8 +24362,8 @@
             "picasapy",
             "rembrandt",
             "greycard",
-            "lightcraft",
             "rawmakase",
+            "lightcraft",
             "lightzone",
             "vitrine",
             "immage",
@@ -24352,7 +25094,7 @@
             "rawmakase",
             "rembrandt",
             "vitrine",
-            "lap"
+            "greycard"
         ],
         "seo_title": "LightCraft Free Download for Windows",
         "meta_description": "Download LightCraft free for Windows. An open-source non‑destructive photo editor written from scratch in pure Rust.",
@@ -24486,13 +25228,13 @@
             "plannotator",
             "yomitomo",
             "aiworkdeck",
+            "pi-desktop",
             "openbot",
             "schreibzeug",
             "cli",
             "fk-desktop",
             "askimo",
-            "glyph",
-            "noobot"
+            "glyph"
         ],
         "seo_title": "Lightroom MCP Free Download for Windows 10/11",
         "meta_description": "Download Lightroom MCP free for Windows 10/11. A server that lets AI assistants interact with Adobe Lightroom Classic to search, rate, edit, and manage photos…",
@@ -24994,8 +25736,8 @@
             "jvedionext",
             "shellbat",
             "filee",
-            "dupe-clear",
             "warpinator-windows",
+            "dupe-clear",
             "parquetviewer",
             "ttk-file-explorer",
             "file-converter-pro"
@@ -25117,7 +25859,7 @@
             "pymusicplayer",
             "ws-scrcpy-web",
             "natron",
-            "auto-editor"
+            "reelterminal"
         ],
         "seo_title": "LiveMix Studio Free Download for Windows 10/11",
         "meta_description": "Download LiveMix Studio free for Windows 10/11. LiveMix Studio is a desktop client that records live streams, transcribes audio, uses AI to select highlights,…",
@@ -25401,10 +26143,10 @@
             "openworkbuddy",
             "opinionlens",
             "schreibzeug",
+            "pi-desktop",
             "plannotator",
             "pdf-manage",
-            "calibremcp",
-            "kanzonaspdf"
+            "calibremcp"
         ],
         "seo_title": "LogiSheets Free Download for Windows 10/11",
         "meta_description": "Download LogiSheets free for Windows 10/11. LogiSheets is an AI‑friendly spreadsheet program that works with real Excel (.xlsx) files and lets both people and…",
@@ -25924,6 +26666,7 @@
             "Adjust settings through the tray menu as needed."
         ],
         "related_software": [
+            "rust-desktop-icons",
             "rust-hover-preview",
             "winstow",
             "appgroup",
@@ -25934,8 +26677,7 @@
             "oled-engine",
             "mayfly-go",
             "perdanga11",
-            "vantagedisplaymanager",
-            "installerclean"
+            "vantagedisplaymanager"
         ],
         "seo_title": "LucidDesk Free Download for Windows 11 and 10",
         "meta_description": "Download LucidDesk free for Windows 11 and 10. LucidDesk is a free, open‑source tool that lets you organize desktop icons into panels, create folder panels, se…",
@@ -26196,8 +26938,8 @@
             "openbot",
             "ornata",
             "shumai",
-            "meron",
-            "winshun"
+            "winshun",
+            "schreibzeug"
         ],
         "seo_title": "Macro Free Download for Windows 10/11",
         "meta_description": "Download Macro free for Windows 10/11. Macro is an all‑in‑one workspace that combines email, chat, documents, tasks, calls, CRM and more into a single searchab…",
@@ -26335,9 +27077,9 @@
             "codecast",
             "glyph",
             "markleaf",
+            "opencompare",
             "ornata",
             "tinta",
-            "opencompare",
             "aiworkdeck",
             "markflowy",
             "noobot",
@@ -27100,8 +27842,8 @@
             "ima-menu",
             "claude-account-switcher",
             "grclean",
-            "kensaku",
             "pc-toolkit-pro",
+            "kensaku",
             "deskx-wallpaper-engine",
             "cleanpano",
             "chameleonultragui"
@@ -27225,6 +27967,7 @@
             "aemc",
             "appcontrol-mcp-go",
             "dcc-mcp-core",
+            "pgedge-postgres-mcp",
             "pi-rust",
             "detent",
             "windbg-mcp",
@@ -27232,8 +27975,7 @@
             "sheprd",
             "axe",
             "estella",
-            "hangar",
-            "basemind"
+            "hertzon"
         ],
         "seo_title": "Mcp Windows Free Download for Windows",
         "meta_description": "Download Mcp Windows free for Windows. A server that lets AI agents control Windows applications through UI Automation, enabling clicks, typing, and reading of…",
@@ -28018,12 +28760,12 @@
             "macro",
             "lightroom-mcp",
             "beaver-notes",
-            "codecast",
             "cli",
+            "codecast",
             "ornata",
+            "multica",
             "noobot",
             "elixiroffice",
-            "multica",
             "openbot"
         ],
         "seo_title": "Meron Free Download for Windows",
@@ -28419,9 +29161,9 @@
             "lime",
             "scriber",
             "ipa-pilotdredd",
-            "enzo",
             "noobot",
-            "plannotator"
+            "enzo",
+            "codecast"
         ],
         "seo_title": "models Free Download for Windows 10/11",
         "meta_description": "Download models free for Windows 10/11. A terminal user interface and command‑line tool for browsing AI models, benchmarks, coding agents and provider status i…",
@@ -28979,8 +29721,8 @@
             "godwinmix",
             "waveflow",
             "obs-studio",
-            "dmrstudio",
             "aurora",
+            "dmrstudio",
             "meeting-media-manager"
         ],
         "seo_title": "MotionBox Free Download for Windows",
@@ -29252,13 +29994,13 @@
             "aerozoom",
             "per-monitor-taskbar",
             "cuktech-ultra-tray",
-            "imemodepersistence",
             "kws-x1-standalone-rs",
+            "imemodepersistence",
             "mousex-absolute-mouse-control",
             "fluentcontrol",
             "islet",
             "deskx-wallpaper-engine",
-            "xr-gate"
+            "fly-island"
         ],
         "seo_title": "Mouse Point Viewer Free Download for Windows",
         "meta_description": "Download Mouse Point Viewer free for Windows. A desktop application that displays mouse coordinates relative to any window visible on the screen.",
@@ -29510,9 +30252,9 @@
             "vlc-rpc",
             "ai-music-studio",
             "ws-scrcpy-web",
-            "yue2-studio",
             "waveflow",
-            "voicerecorder",
+            "infinite",
+            "yue2-studio",
             "iptvnator"
         ],
         "seo_title": "mpv AnimeJaNai Free Download for Windows 10/11",
@@ -29790,9 +30532,9 @@
             "orca",
             "plannotator",
             "plannotator-tui",
-            "noobot",
             "gamma",
-            "ornata"
+            "noobot",
+            "pi-desktop"
         ],
         "seo_title": "Multica Free Download for Windows 10/11",
         "meta_description": "Download Multica free for Windows 10/11. Multica is a shared task board that lets people and AI coding agents work together as teammates, assigning work, track…",
@@ -30297,8 +31039,8 @@
             "win-apk",
             "schreibzeug",
             "hms-cpap",
-            "snapfind",
             "timetrack",
+            "snapfind",
             "ailimits",
             "enzo",
             "fk-desktop"
@@ -30850,6 +31592,7 @@
         "related_software": [
             "cutlass",
             "godwinmix",
+            "infinite",
             "raea",
             "reelterminal",
             "auto-editor",
@@ -30858,8 +31601,7 @@
             "capcut-pro-pc-hangul-watermark-ko",
             "live-mixer",
             "amber",
-            "webp-converter",
-            "any-to-any-py"
+            "webp-converter"
         ],
         "seo_title": "Natron Free Download for Windows 10/11",
         "meta_description": "Download Natron free for Windows 10/11. Natron is a free, open‑source video compositing program that lets you create visual effects and motion graphics using a…",
@@ -31455,12 +32197,12 @@
             "gptme",
             "xberg",
             "yengi",
+            "gdevelop",
             "ariec60870",
             "sheprd",
             "qwen-code",
             "keep-sorted",
-            "kjarni",
-            "pi-rust"
+            "kjarni"
         ],
         "seo_title": "Notepad++ for Windows – Free Open-Source Code & Text Editor",
         "meta_description": "Notepad++ is a free, open-source code and text editor for Windows. See features, Windows compatibility notes, download formats and official sources.",
@@ -31579,9 +32321,9 @@
         "related_software": [
             "safe-anything",
             "vulnlog",
+            "hydradragonantivirus",
             "lodeline",
             "perspectivegraph",
-            "hydradragonantivirus",
             "pyas",
             "sherlock",
             "gunwall",
@@ -31711,10 +32453,10 @@
             "sharex",
             "snow-shot",
             "virtualpaper",
+            "dabblecad",
             "picasapy",
             "photoslide",
-            "lightzone",
-            "lap"
+            "lightzone"
         ],
         "seo_title": "ntscreenshot Free Download for Windows 10/11",
         "meta_description": "Download ntscreenshot free for Windows 10/11. A privacy‑first open‑source screenshot tool for Windows that can capture, annotate, pin images, record GIFs and s…",
@@ -31825,9 +32567,9 @@
         "related_software": [
             "meeting-media-manager",
             "obs-studio",
-            "raea",
-            "dmrstudio",
             "bananasplit",
+            "dmrstudio",
+            "raea",
             "ai-music-studio",
             "capcut-pro-pc-hangul-watermark-ko",
             "ffmpeg-gui-editor-windows",
@@ -32224,8 +32966,8 @@
             "yue2-studio",
             "aurora",
             "obs-studio",
-            "cutlass",
             "altered-audio-editor",
+            "cutlass",
             "screenbox",
             "godwinmix",
             "bananasplit",
@@ -32506,7 +33248,7 @@
             "vitrine",
             "ferrumpix",
             "rembrandt",
-            "sharex",
+            "dabblecad",
             "photocraft"
         ],
         "seo_title": "Open Photo AI Free Download for Windows",
@@ -32775,8 +33517,8 @@
             "iptvnator",
             "frame-player",
             "nagi",
-            "waves",
             "motionbox",
+            "waves",
             "waveflow",
             "hongguo-desktop-releases",
             "meowsic",
@@ -33037,18 +33779,18 @@
             "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
         ],
         "related_software": [
-            "models",
             "markdown-explorer",
+            "models",
             "pdf-manage",
             "spacewave",
             "hms-cpap",
             "beaver-notes",
             "glyph",
-            "sakura",
             "homurareader",
+            "sakura",
             "shumai",
             "plannotator-tui",
-            "horosa-web-app-comprehensively-improved-windows"
+            "pi-desktop"
         ],
         "seo_title": "OpenCompare Free Download for Windows 10/11",
         "meta_description": "Download OpenCompare free for Windows 10/11. OpenCompare is a free desktop tool for comparing and merging files, folders, CSV, JSON and YAML, offering visual d…",
@@ -33152,14 +33894,14 @@
             "photocraft-companion",
             "woohaa3",
             "blink",
-            "compositor-windows",
             "hycanvas",
             "imagemagick",
             "virtualpaper",
             "vitrine",
+            "compositor-windows",
             "freeshape",
-            "draw",
-            "rigby2d"
+            "dabblecad",
+            "draw"
         ],
         "seo_title": "OpenDesign Free Download for Windows 10/11",
         "meta_description": "Download OpenDesign free for Windows 10/11. OpenDesign is a collaborative AI‑powered workspace for creating motion graphics, prototypes, websites, apps, dashbo…",
@@ -33289,6 +34031,7 @@
             "glyph",
             "opinionlens",
             "deckcraft",
+            "pi-desktop",
             "horosa-web-app-comprehensively-improved-windows",
             "homurareader",
             "markleaf",
@@ -33296,8 +34039,7 @@
             "elixiroffice",
             "schreibzeug",
             "tizumark-markdown-editor",
-            "dsh-tui",
-            "ornata"
+            "dsh-tui"
         ],
         "seo_title": "OpenECraft Free Download for Windows 10/11",
         "meta_description": "Download OpenECraft free for Windows 10/11. OpenECraft is an open‑source electrical computer‑aided engineering editor that lets you create schematics, generate…",
@@ -33669,14 +34411,14 @@
             "lightroom-mcp",
             "klinechartquant",
             "openecraft",
-            "calibremcp",
             "kanzonaspdf",
             "logisheets",
             "mroffice",
             "openbot",
             "schreibzeug",
+            "calibremcp",
             "hms-cpap",
-            "shumai",
+            "pi-desktop",
             "markleaf"
         ],
         "seo_title": "OpinionLens Free Download for Windows 10/11",
@@ -34041,6 +34783,7 @@
             "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
         ],
         "related_software": [
+            "pi-desktop",
             "noobot",
             "pdf-manage",
             "scriber",
@@ -34051,8 +34794,7 @@
             "capslock",
             "loudr",
             "timetrack",
-            "fastapi-react-admin",
-            "mroffice"
+            "fastapi-react-admin"
         ],
         "seo_title": "OrcaSlicer Free Download for Windows 10/11",
         "meta_description": "Download OrcaSlicer free for Windows 10/11. OrcaSlicer is an open‑source slicer that converts 3D models into printer‑ready G‑code for many desktop and belt 3D…",
@@ -34566,8 +35308,8 @@
             "schreibzeug",
             "tizumark-markdown-editor",
             "yomitomo",
-            "pdf-manage",
             "aula",
+            "pdf-manage",
             "typewhisper-win",
             "shumai"
         ],
@@ -34975,8 +35717,8 @@
             "jenv",
             "basemind",
             "openagentd",
-            "headroom-desktop",
             "sheprd",
+            "headroom-desktop",
             "hudo"
         ],
         "seo_title": "Patchy Free Download for Windows 10/11",
@@ -35259,8 +36001,8 @@
             "sifty",
             "file2startup",
             "quiesce",
-            "dmm-tools",
             "cleanwin",
+            "dmm-tools",
             "installerclean",
             "cleanpano",
             "grclean",
@@ -35510,9 +36252,9 @@
             "mouse-point-viewer",
             "oled-engine",
             "deeptools",
+            "rust-desktop-icons",
             "cleanwin",
-            "minidock",
-            "winrust"
+            "minidock"
         ],
         "seo_title": "Per Monitor Taskbar Free Download for Windows 10/11",
         "meta_description": "Download Per Monitor Taskbar free for Windows 10/11. A lightweight tray utility that adds per‑monitor taskbar auto‑hide, letting you hide the taskbar on select…",
@@ -35616,6 +36358,7 @@
         ],
         "related_software": [
             "appgroup",
+            "rust-desktop-icons",
             "ampup",
             "winrust",
             "rust-hover-preview",
@@ -35624,9 +36367,8 @@
             "minidock",
             "yukios",
             "luciddesk",
-            "file2startup",
             "imemodepersistence",
-            "diskshaper"
+            "file2startup"
         ],
         "seo_title": "Perdanga11 Free Download for Windows 10/11",
         "meta_description": "Download Perdanga11 free for Windows 10/11. Native C++ replacement for the Windows Start Menu with custom tabs and multi‑file search.",
@@ -35755,6 +36497,140 @@
         "meta_description": "Download PerspectiveGraph free for Windows 10/11. PerspectiveGraph analyzes the output of security scanners and cloud configurations to show possible attack pa…",
         "canonical_url": "https://codehimblog.github.io/software/perspectivegraph/",
         "date_added": "2026-11-29",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
+        "id": "pgedge-postgres-mcp",
+        "name": "pgEdge Postgres MCP Server",
+        "slug": "pgedge-postgres-mcp",
+        "summary": "A PostgreSQL MCP server with a natural language agent CLI and web UI for querying databases using natural language.",
+        "description": [
+            "pgEdge Postgres MCP Server lets you run a server that accepts SQL queries over the Model Context Protocol (MCP). It includes a command‑line client and a web interface that can translate natural language requests into database queries.",
+            "The software provides a portable server that can be started on Windows without installation. It connects to PostgreSQL databases and exposes an MCP endpoint. A built‑in natural language agent can interpret plain‑text questions and generate SQL statements. Users can interact via a web UI or a CLI client written in Go. The project includes documentation for configuration, authentication, and integration with other tools such as Claude Desktop or Cursor. It is open source under the PostgreSQL license and can be used for development, testing, or building custom applications that need natural language access to PostgreSQL data."
+        ],
+        "icon": {
+            "text": "P",
+            "color": "#15803D",
+            "logo": "/assets/icons/pgedge-postgres-mcp.png?v=e3c6773b"
+        },
+        "category": "developer-tools",
+        "categories": [
+            "developer-tools"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "PostgreSQL License",
+        "license_family": "permissive",
+        "license_url": "https://github.com/pgEdge/pgedge-postgres-mcp#license",
+        "official_website": "https://docs.pgedge.com/pgedge-postgres-mcp-server",
+        "download_page": "https://github.com/pgEdge/pgedge-postgres-mcp/releases/tag/v1.1.0",
+        "repository_url": "https://github.com/pgEdge/pgedge-postgres-mcp",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/pgEdge/pgedge-postgres-mcp/blob/main/go.mod",
+                "note": "Built with Go 1.26 (Windows 10 or later)."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/pgEdge/pgedge-postgres-mcp/blob/main/go.mod",
+                "note": "Built with Go 1.26 (Windows 10 or later)."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/pgEdge/pgedge-postgres-mcp/blob/main/go.mod",
+                "note": "Built with Go 1.26 (Windows 10 or later)."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/pgEdge/pgedge-postgres-mcp/blob/main/go.mod",
+                "note": "Built with Go 1.26 (Windows 10 or later)."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/pgEdge/pgedge-postgres-mcp/blob/main/go.mod",
+                "note": "Built with Go 1.26 (Windows 10 or later)."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "1.1.0",
+        "release_date": "2026-09-04",
+        "release_url": "https://github.com/pgEdge/pgedge-postgres-mcp/releases/tag/v1.1.0",
+        "primary_download": {
+            "url": "https://github.com/pgEdge/pgedge-postgres-mcp/releases/download/v1.1.0/pgedge-postgres-mcp-cli_1.1.0_windows_x86_64.zip",
+            "filename": "pgedge-postgres-mcp-cli_1.1.0_windows_x86_64.zip",
+            "size": 7853859,
+            "architecture": "x64",
+            "format": "Portable ZIP"
+        },
+        "download_assets": [
+            {
+                "label": "pgedge-nla-web_1.1.0_noarch.tar.gz",
+                "format": "Archive (contents not confirmed)",
+                "kind": "other",
+                "architecture": null,
+                "url": "https://github.com/pgEdge/pgedge-postgres-mcp/releases/download/v1.1.0/pgedge-nla-web_1.1.0_noarch.tar.gz",
+                "size": 1690746,
+                "sha256": "0af31b51c5e7f5d740c3d5c34c10a9e8e7020ef9c0c65e86cc13d341b0761e7c"
+            },
+            {
+                "label": "pgedge-postgres-mcp-cli_1.1.0_windows_x86_64.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "x64",
+                "url": "https://github.com/pgEdge/pgedge-postgres-mcp/releases/download/v1.1.0/pgedge-postgres-mcp-cli_1.1.0_windows_x86_64.zip",
+                "size": 7853859,
+                "sha256": "b21d7750d2d6c91253bfbbae70e8a8ba9917f44a45e06b405ef368f1e46ad6f2"
+            },
+            {
+                "label": "pgedge-postgres-mcp-server_1.1.0_windows_x86_64.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "x64",
+                "url": "https://github.com/pgEdge/pgedge-postgres-mcp/releases/download/v1.1.0/pgedge-postgres-mcp-server_1.1.0_windows_x86_64.zip",
+                "size": 8614857,
+                "sha256": "6db8f45f8f3d04d3637def1f095bdf70e5999dfb1d1ca61c0f2da2a6564ca885"
+            }
+        ],
+        "features": [
+            "Run a local MCP server to handle SQL queries over HTTP",
+            "Use a web UI to ask natural language questions and see results",
+            "Command‑line client for quick queries from a terminal",
+            "Configure authentication, OAuth, and token management",
+            "Customize the server with environment variables or config files",
+            "Enable or disable features such as encryption or knowledge‑base search"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download pgEdge Postgres MCP Server\" button on this page. Your browser saves pgedge-postgres-mcp-cli_1.1.0_windows_x86_64.zip (7.5 MB), usually to your Downloads folder.",
+            "Right-click the downloaded file, choose \"Extract All\", and pick a folder (for example Documents or Desktop).",
+            "Open that folder and double-click the pgEdge Postgres MCP Server program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
+        ],
+        "related_software": [
+            "appcontrol-mcp-go",
+            "dcc-mcp-core",
+            "mcp-windows",
+            "condr",
+            "beekeeper-studio",
+            "windbg-mcp",
+            "axe",
+            "jenv",
+            "gptme",
+            "detent",
+            "sheprd",
+            "hudo"
+        ],
+        "seo_title": "pgEdge Postgres MCP Server Free Download for Windows 10/11",
+        "meta_description": "Download pgEdge Postgres MCP Server free for Windows 10/11. A PostgreSQL MCP server with a natural language agent CLI and web UI for querying databases using n…",
+        "canonical_url": "https://codehimblog.github.io/software/pgedge-postgres-mcp/",
+        "date_added": "2026-12-03",
         "last_verified_at": null,
         "verification_status": "partial"
     },
@@ -36418,6 +37294,130 @@
         "verification_status": "verified"
     },
     {
+        "id": "pi-desktop",
+        "name": "Pi Desktop",
+        "slug": "pi-desktop",
+        "summary": "A standalone AI app for Windows that lets you chat, code, browse the web together with an assistant and generate images, audio, and 3D models using ComfyUI.",
+        "description": [
+            "Pi Desktop is a portable Windows program that combines an AI chat assistant with tools for coding, project organization, web browsing, and multimedia generation. It runs without installation and keeps your data in a separate folder, so you can move or update the app easily.",
+            "Pi Desktop provides a single interface where you can create projects, organize chats, and work with files while an AI model assists you. You connect the assistant to any OpenAI‑compatible API endpoint, such as llama.cpp, and choose a model for each chat. The app lets you search past conversations, rename or archive chats, and keep a checklist or plan within the chat window.",
+            "A shared browser tab lets both you and the assistant view web pages, with a live preview shown beside the conversation. You can attach images, paste from the clipboard, and view generated media directly in the chat. The built‑in ComfyUI integration supports image creation, audio synthesis, voice generation, and 3D model rendering, displaying results as images, audio players, or interactive GLB viewers.",
+            "All files and settings are stored under a \"data\" folder created on first launch. Updating the program only requires replacing the \"app\" folder while preserving the \"data\" folder. The background apps feature lets the assistant launch and interact with local Windows applications for testing purposes.",
+            "Pi Desktop is open‑source, free, and runs as a portable ZIP without needing a separate installer or additional runtime."
+        ],
+        "icon": {
+            "text": "P",
+            "color": "#B45309",
+            "logo": null
+        },
+        "category": "productivity-office",
+        "categories": [
+            "productivity-office"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "MIT License",
+        "license_family": "permissive",
+        "license_url": "https://github.com/Regrad/pi-desktop#license",
+        "official_website": null,
+        "download_page": "https://github.com/Regrad/pi-desktop/releases/tag/v1.2.0",
+        "repository_url": "https://github.com/Regrad/pi-desktop",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/Regrad/pi-desktop/blob/master/client-agent/PiDesktopAgent.csproj",
+                "note": ".NET 10 needs Windows 10 or later."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/Regrad/pi-desktop/blob/master/client-agent/PiDesktopAgent.csproj",
+                "note": ".NET 10 needs Windows 10 or later."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/Regrad/pi-desktop/blob/master/client-agent/PiDesktopAgent.csproj",
+                "note": ".NET 10 needs Windows 10 or later."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/Regrad/pi-desktop/blob/master/client-agent/PiDesktopAgent.csproj",
+                "note": ".NET 10 needs Windows 10 or later."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/Regrad/pi-desktop/blob/master/client-agent/PiDesktopAgent.csproj",
+                "note": ".NET 10 needs Windows 10 or later."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "1.2.0",
+        "release_date": "2026-12-03",
+        "release_url": "https://github.com/Regrad/pi-desktop/releases/tag/v1.2.0",
+        "primary_download": {
+            "url": "https://github.com/Regrad/pi-desktop/releases/download/v1.2.0/Pi-Desktop-1.2.0-win-x64.zip",
+            "filename": "Pi-Desktop-1.2.0-win-x64.zip",
+            "size": 253168792,
+            "architecture": "x64",
+            "format": "Portable ZIP"
+        },
+        "download_assets": [
+            {
+                "label": "Pi-Desktop-1.2.0-win-x64.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "x64",
+                "url": "https://github.com/Regrad/pi-desktop/releases/download/v1.2.0/Pi-Desktop-1.2.0-win-x64.zip",
+                "size": 253168792,
+                "sha256": "5634031c938edbfbb05796bc6d062cccb1a3a994da69a50d4ea16699f8921432"
+            }
+        ],
+        "features": [
+            "Organize AI chats into projects with dedicated working folders",
+            "Connect to any OpenAI‑compatible model server for code assistance and generation",
+            "Shared web browser tab with live preview beside the chat",
+            "Generate images, audio, and 3D models via integrated ComfyUI tools",
+            "View and interact with generated media directly in the conversation",
+            "Keep a checklist or implementation plan within each chat",
+            "Search and archive past conversations for later reference",
+            "Launch and test local Windows applications through the assistant"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download Pi Desktop\" button on this page. Your browser saves Pi-Desktop-1.2.0-win-x64.zip (241.4 MB), usually to your Downloads folder.",
+            "Right-click the downloaded file, choose \"Extract All\", and pick a folder (for example Documents or Desktop).",
+            "Open that folder and double-click the Pi Desktop program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive.",
+            "On first launch the program creates a \"data\" folder for your chats and settings.",
+            "To update, close Pi Desktop and replace the \"app\" folder, leaving the \"data\" folder unchanged.",
+            "Use Settings → Models to add a server with an OpenAI‑compatible API before starting a chat."
+        ],
+        "related_software": [
+            "calibremcp",
+            "codecast",
+            "lightroom-mcp",
+            "plannotator",
+            "shumai",
+            "yomitomo",
+            "opinionlens",
+            "docbank",
+            "askimo",
+            "multica",
+            "noobot",
+            "orcaslicer"
+        ],
+        "seo_title": "Pi Desktop Free Download for Windows 10/11",
+        "meta_description": "Download Pi Desktop free for Windows 10/11. A standalone AI app for Windows that lets you chat, code, browse the web together with an assistant and generate im…",
+        "canonical_url": "https://codehimblog.github.io/software/pi-desktop/",
+        "date_added": "2026-12-03",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
         "id": "pianotolife",
         "name": "PianoToLife",
         "slug": "pianotolife",
@@ -36656,8 +37656,8 @@
             "keep-sorted",
             "ignis",
             "hangar",
-            "brovan",
             "mcp-windows",
+            "brovan",
             "beekeeper-studio",
             "dcc-mcp-core",
             "basemind"
@@ -37188,8 +38188,8 @@
             "lime",
             "multica",
             "openbot",
-            "gamma",
-            "dart-pdf"
+            "pi-desktop",
+            "gamma"
         ],
         "seo_title": "Plannotator Free Download for Windows 10/11",
         "meta_description": "Download Plannotator free for Windows 10/11. A local, browser‑based tool that lets you annotate, review and give feedback on plans, code, HTML and other artifa…",
@@ -37608,8 +38608,8 @@
             "torqwave",
             "bananasplit",
             "pymusicplayer",
-            "flac-verifier",
             "voicerecorder",
+            "flac-verifier",
             "phiola"
         ],
         "seo_title": "Polyphone Free Download for Windows",
@@ -37618,6 +38618,139 @@
         "date_added": "2026-11-16",
         "last_verified_at": null,
         "verification_status": "partial"
+    },
+    {
+        "id": "posestudio",
+        "name": "PoseStudio",
+        "slug": "posestudio",
+        "summary": "PoseStudio is an open‑source platform for creating, posing, animating and rendering 3D characters and scenes.",
+        "description": [
+            "PoseStudio provides a single environment where 3D artists can build characters, rig them, create animations and compose full scenes for rendering. It combines modern character tools, animation systems and AI‑assisted workflows, aiming to replace fragmented toolchains with a flexible, community‑driven solution.",
+            "The program supports the full workflow of 3D character creation. Users can import figures, edit rigs, apply inverse or forward kinematics, paint blendshapes, and animate timelines. A built‑in Cycles renderer offers photoreal path‑traced images directly in the viewport, with live updates as you move the camera or adjust lighting. PoseStudio runs on Windows and uses Vulkan for GPU rendering, allowing both GPU‑accelerated and CPU rendering. The software is open source under AGPL‑3.0, free to use, and includes both an installer and a portable zip version. Privacy settings let you disable the anonymous install ping that reports basic system information."
+        ],
+        "icon": {
+            "text": "P",
+            "color": "#0F766E",
+            "logo": "/assets/icons/posestudio.png?v=5e676b6e"
+        },
+        "category": "graphics",
+        "categories": [
+            "graphics"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "GNU Affero General Public License v3.0",
+        "license_family": "copyleft",
+        "license_url": "https://github.com/PoseStudio/PoseStudio#license",
+        "official_website": "https://PoseStudio.org",
+        "download_page": "https://github.com/PoseStudio/PoseStudio/releases/tag/v0.5.0",
+        "repository_url": "https://github.com/PoseStudio/PoseStudio",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/PoseStudio/PoseStudio#readme",
+                "note": "The README name it as the minimum."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/PoseStudio/PoseStudio#readme",
+                "note": "Stated in the project README: “Needs 64-bit Windows 10/11”"
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/PoseStudio/PoseStudio#readme",
+                "note": "The README name it as the minimum."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/PoseStudio/PoseStudio#readme",
+                "note": "The README name it as the minimum."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/PoseStudio/PoseStudio#readme",
+                "note": "The README name it as the minimum."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "0.5.0",
+        "release_date": "2026-12-02",
+        "release_url": "https://github.com/PoseStudio/PoseStudio/releases/tag/v0.5.0",
+        "primary_download": {
+            "url": "https://github.com/PoseStudio/PoseStudio/releases/download/v0.5.0/PoseStudio-0.5.0-Windows-Setup.exe",
+            "filename": "PoseStudio-0.5.0-Windows-Setup.exe",
+            "size": 263072413,
+            "architecture": null,
+            "format": "EXE installer"
+        },
+        "download_assets": [
+            {
+                "label": "PoseStudio-0.5.0-Windows-Setup.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": null,
+                "url": "https://github.com/PoseStudio/PoseStudio/releases/download/v0.5.0/PoseStudio-0.5.0-Windows-Setup.exe",
+                "size": 263072413,
+                "sha256": "1a514ab8b765ecb2f6e9ae235af4b599c7f82268883a5471396f51ee6b70b960"
+            },
+            {
+                "label": "PoseStudio-0.5.0-Windows-Portable.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": null,
+                "url": "https://github.com/PoseStudio/PoseStudio/releases/download/v0.5.0/PoseStudio-0.5.0-Windows-Portable.zip",
+                "size": 297204402,
+                "sha256": "1bb32823cc48639f2a75fdfaf4849fcbb2304fe09bd9b7646163db141bd6779e"
+            }
+        ],
+        "features": [
+            "Import and edit 3D character models",
+            "Pose characters using IK/FK controls",
+            "Animate timelines with keyframes",
+            "Render scenes with Cycles path‑tracing directly in the viewport",
+            "Live rendered viewport mode shows real‑time updates",
+            "Supports GPU rendering on Vulkan‑compatible cards and CPU fallback",
+            "Portable version available without installation",
+            "Ability to disable anonymous usage ping"
+        ],
+        "requirements": [
+            "64‑bit Windows 10 or 11",
+            "Vulkan‑compatible GPU (most graphics cards from 2016 onward)"
+        ],
+        "installation_instructions": [
+            "Click the \"Download PoseStudio\" button on this page. Your browser saves PoseStudio-0.5.0-Windows-Setup.exe (250.9 MB), usually to your Downloads folder.",
+            "Open the downloaded file and follow the setup steps. Windows may ask for permission to make changes; click Yes.",
+            "When setup finishes, start PoseStudio from the Start menu or the desktop shortcut.",
+            "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder.",
+            "If Windows shows a protection warning, click More info → Run anyway.",
+            "You can disable the anonymous usage ping in Edit → Preferences → General."
+        ],
+        "related_software": [
+            "aztek",
+            "effectcraft",
+            "greycard",
+            "rigby2d",
+            "rawmakase",
+            "open-design",
+            "vitrine",
+            "open-photo-ai",
+            "imagemagick",
+            "woohaa3",
+            "solidcraft",
+            "photosplice"
+        ],
+        "seo_title": "PoseStudio Free Download for Windows 10/11",
+        "meta_description": "Download PoseStudio free for Windows 10/11. PoseStudio is an open‑source platform for creating, posing, animating and rendering 3D characters and scenes.",
+        "canonical_url": "https://codehimblog.github.io/software/posestudio/",
+        "date_added": "2026-12-03",
+        "last_verified_at": "2026-12-03",
+        "verification_status": "verified"
     },
     {
         "id": "postie",
@@ -37868,11 +39001,11 @@
             "bananasplit",
             "waves",
             "yue2-studio",
+            "infinite",
             "nagi",
             "melodia",
-            "pianotolife",
             "aurora",
-            "capcut-pro-pc-hangul-watermark-ko"
+            "pianotolife"
         ],
         "seo_title": "Pro Wave Free Download for Windows 10/11",
         "meta_description": "Download Pro Wave free for Windows 10/11. An open-source music production app with a Logic Pro‑style workflow, built in Rust.",
@@ -38009,14 +39142,14 @@
             "patchy",
             "photocraft",
             "pikado",
+            "aztek",
             "compositor-windows",
             "ferrumpix",
             "kookapictura",
             "lightzone",
             "sculptforge",
-            "immage",
             "wynpix",
-            "chroma-app"
+            "immage"
         ],
         "seo_title": "ProCraft Free Download for Windows 10/11",
         "meta_description": "Download ProCraft free for Windows 10/11. ProCraft is an open‑source painting program for Windows that offers pressure‑sensitive brushes, layers, adjustments,…",
@@ -38267,8 +39400,8 @@
             "deskbox",
             "markleaf",
             "markeron",
-            "noobot",
             "scriber",
+            "noobot",
             "youboard",
             "clipboard-history-manager-windows",
             "ipa-pilotdredd",
@@ -39048,8 +40181,8 @@
             "docbank",
             "lime",
             "ornata",
-            "kanzonaspdf",
             "loudr",
+            "kanzonaspdf",
             "cli",
             "fk-desktop"
         ],
@@ -39419,11 +40552,11 @@
             "openagentd",
             "pi-rust",
             "sfp",
-            "basemind",
             "sheprd",
             "axe",
             "bravebot",
-            "hangar"
+            "hangar",
+            "ignis"
         ],
         "seo_title": "Qwen Code Free Download for Windows 10/11",
         "meta_description": "Download Qwen Code free for Windows 10/11. An open-source AI coding agent that can be used from the terminal, desktop app, IDEs, browsers and chat integrations.",
@@ -39545,8 +40678,8 @@
         "related_software": [
             "cutlass",
             "dmrstudio",
+            "infinite",
             "natron",
-            "obs-backgroundremoval",
             "obs-studio",
             "openfilm",
             "reelterminal",
@@ -39554,7 +40687,7 @@
             "amber",
             "auto-editor",
             "clipmint",
-            "lossless-cut"
+            "obs-backgroundremoval"
         ],
         "seo_title": "raea Free Download for Windows 10/11",
         "meta_description": "Download raea free for Windows 10/11. raea lets you create videos, motion graphics, 3D scenes and games by chatting with your own AI, which writes the renderin…",
@@ -39823,13 +40956,13 @@
             "photocraft-companion",
             "photosplice",
             "pikado",
+            "alicevision",
             "chroma-app",
             "compositor-windows",
             "ferrumpix",
             "immage",
             "kookapictura",
-            "lap",
-            "lightzone"
+            "lap"
         ],
         "seo_title": "RAWmakase Free Download for Windows",
         "meta_description": "Download RAWmakase free for Windows. A fast, non‑destructive RAW photo editor with Lightroom‑style controls for Windows.",
@@ -40153,11 +41286,11 @@
             "lossless-cut",
             "meeting-media-manager",
             "agentshot",
-            "raea",
             "cutlass",
+            "raea",
             "capcut-pro-pc-hangul-watermark-ko",
             "videolow",
-            "obs-backgroundremoval"
+            "reelterminal"
         ],
         "seo_title": "REAL Video Enhancer Free Download for Windows 10/11",
         "meta_description": "Download REAL Video Enhancer free for Windows 10/11. Easily interpolate, upscale, decompress and denoise videos.",
@@ -40287,11 +41420,11 @@
             "agentshot",
             "altered-audio-editor",
             "auto-editor",
+            "dmrstudio",
             "ffmpeg-gui-editor-windows",
             "frame-player",
             "hotclip",
-            "lossless-cut",
-            "natron"
+            "lossless-cut"
         ],
         "seo_title": "ReelTerminal Free Download for Windows 10/11",
         "meta_description": "Download ReelTerminal free for Windows 10/11. ReelTerminal is a video editing tool designed for collaborative workflows with AI assistants, letting users edit…",
@@ -40671,7 +41804,9 @@
         ],
         "related_software": [
             "effectcraft",
+            "aztek",
             "chroma-app",
+            "posestudio",
             "photocraft",
             "procraft",
             "sculptforge",
@@ -40679,9 +41814,7 @@
             "ferrumpix",
             "imagemagick",
             "vitrine",
-            "hycanvas",
-            "patchy",
-            "lightcraft"
+            "hycanvas"
         ],
         "seo_title": "Rigby2D Free Download for Windows",
         "meta_description": "Download Rigby2D free for Windows. Open‑source 2D skeletal animation editor for creating and exporting animations for games and film.",
@@ -41177,8 +42310,8 @@
             "windows-dlss-fsr-xess-manager",
             "steamtools",
             "rtx-fg-manager",
-            "windows-game-mod-manager",
             "moonlight-web",
+            "windows-game-mod-manager",
             "starluxe",
             "rust-dos",
             "ed-unofficial-patch"
@@ -41187,6 +42320,124 @@
         "meta_description": "Download Rubylight free for Windows. Free, open-source game‑streaming host for Windows PCs with AMD Radeon or NVIDIA graphics.",
         "canonical_url": "https://codehimblog.github.io/software/rubylight/",
         "date_added": "2026-11-16",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
+        "id": "rust-desktop-icons",
+        "name": "Rust Desktop Icons",
+        "slug": "rust-desktop-icons",
+        "summary": "A free, open‑source alternative to Fences that lets you group desktop icons into translucent or frosted‑glass fences with tabs, auto‑sorting, roll‑up, peek and search.",
+        "description": [
+            "Rust Desktop Icons helps you keep your desktop tidy by letting you create customizable fences that hold groups of icons. The fences can be transparent, blurred, or colored, and you can arrange them in many ways to suit your workflow.",
+            "The program creates virtual containers, called fences, on the desktop where you can place icons. Each fence can have its own appearance, including glass blur, opacity, and color. You can add multiple tabs to a fence, snap icons to guide lines, and set automatic sorting rules based on file type, name or age. Features like roll‑up hide the icons leaving only the title visible, while a quick double‑click hides the whole desktop. A privacy mode masks icon names and images when you need to share your screen. The tool integrates with File Explorer views and supports drag‑and‑drop of files in and out of fences. All settings are adjustable per fence or globally, and the app runs quickly with a small footprint."
+        ],
+        "icon": {
+            "text": "R",
+            "color": "#2563EB",
+            "logo": "/assets/icons/rust-desktop-icons.png?v=f09c6175"
+        },
+        "category": "system-utilities",
+        "categories": [
+            "system-utilities"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "MIT License",
+        "license_family": "permissive",
+        "license_url": "https://github.com/Flybrow/rust-desktop-icons#license",
+        "official_website": "https://github.com/Flybrow/rust-desktop-icons/releases/latest",
+        "download_page": "https://github.com/Flybrow/rust-desktop-icons/releases/tag/v1.4.0",
+        "repository_url": "https://github.com/Flybrow/rust-desktop-icons",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/Flybrow/rust-desktop-icons#readme",
+                "note": "Named in the README."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/Flybrow/rust-desktop-icons#readme",
+                "note": "Named in the README."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/Flybrow/rust-desktop-icons/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/Flybrow/rust-desktop-icons/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/Flybrow/rust-desktop-icons/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "1.4.0",
+        "release_date": "2026-12-01",
+        "release_url": "https://github.com/Flybrow/rust-desktop-icons/releases/tag/v1.4.0",
+        "primary_download": {
+            "url": "https://github.com/Flybrow/rust-desktop-icons/releases/download/v1.4.0/rust-desktop-icons-1.4.0-x64.msi",
+            "filename": "rust-desktop-icons-1.4.0-x64.msi",
+            "size": 2060288,
+            "architecture": "x64",
+            "format": "MSI installer"
+        },
+        "download_assets": [
+            {
+                "label": "rust-desktop-icons-1.4.0-x64.msi",
+                "format": "MSI installer",
+                "kind": "installer",
+                "architecture": "x64",
+                "url": "https://github.com/Flybrow/rust-desktop-icons/releases/download/v1.4.0/rust-desktop-icons-1.4.0-x64.msi",
+                "size": 2060288,
+                "sha256": "ce638fd160e0b9b9682abfa86b2b828b99b309277bb17d084ea1d829e36191e3"
+            }
+        ],
+        "features": [
+            "Create translucent or frosted‑glass fences to group desktop icons",
+            "Add tabs and portals to a fence for multiple folders",
+            "Automatic sorting rules for new files by type, name or age",
+            "Roll‑up and quick‑hide options to declutter the desktop",
+            "Peek and search icons with keyboard shortcuts",
+            "Snap icons to guide lines and equal‑spacing layouts",
+            "Customize colors, sizes, spacing and opacity per fence",
+            "Privacy mode that masks icons and names when sharing the screen"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download Rust Desktop Icons\" button on this page. Your browser saves rust-desktop-icons-1.4.0-x64.msi (2.0 MB), usually to your Downloads folder.",
+            "Double-click the downloaded .msi file and follow the setup steps.",
+            "When setup finishes, start Rust Desktop Icons from the Start menu."
+        ],
+        "related_software": [
+            "luciddesk",
+            "azr",
+            "winrust",
+            "per-monitor-taskbar",
+            "diskshaper",
+            "perdanga11",
+            "fly-island",
+            "minidock",
+            "appgroup",
+            "windows-auto-night-mode",
+            "kensaku",
+            "mayfly-go"
+        ],
+        "seo_title": "Rust Desktop Icons Free Download for Windows 10/11",
+        "meta_description": "Download Rust Desktop Icons free for Windows 10/11. A free, open‑source alternative to Fences that lets you group desktop icons into translucent or frosted‑gla…",
+        "canonical_url": "https://codehimblog.github.io/software/rust-desktop-icons/",
+        "date_added": "2026-12-03",
         "last_verified_at": null,
         "verification_status": "partial"
     },
@@ -41695,14 +42946,14 @@
             "opencompare",
             "markdown-explorer",
             "kanzonaspdf",
-            "markleaf",
             "readest",
+            "markleaf",
             "dart-pdf",
             "openecraft",
             "clipline",
             "loudr",
-            "yomitomo",
             "schreibzeug",
+            "yomitomo",
             "scriber"
         ],
         "seo_title": "Sakura Editor Free Download for Windows 10",
@@ -42363,8 +43614,8 @@
             "calibremcp",
             "capslock",
             "lightroom-mcp",
-            "yomitomo",
-            "askimo"
+            "pi-desktop",
+            "yomitomo"
         ],
         "seo_title": "Scribe Free Download for Windows",
         "meta_description": "Download Scribe free for Windows. Scribe is an offline voice-to-text desktop assistant that lets you dictate, control apps and run custom commands with your vo…",
@@ -42600,8 +43851,8 @@
             "orcaslicer",
             "clipboard-history-manager-windows",
             "kanzonaspdf",
-            "shumai",
             "codecast",
+            "shumai",
             "loudr"
         ],
         "seo_title": "ScriptReader Free Download for Windows",
@@ -42779,14 +44030,14 @@
             "woohaa3",
             "draw",
             "rigby2d",
+            "alicevision",
             "freeshape",
+            "dabblecad",
             "photocraft-companion",
             "kookapictura",
-            "rembrandt",
             "aseprite-dmi",
-            "hsmuse",
-            "snow-shot",
-            "photocraft"
+            "rembrandt",
+            "snow-shot"
         ],
         "seo_title": "SculptForge Free Download for Windows 10/11",
         "meta_description": "Download SculptForge free for Windows 10/11. Free, open‑source 3D sculpting software with brushes, symmetry, AI‑generated brushes and export options for game p…",
@@ -42912,15 +44163,15 @@
             "estella",
             "kjarni",
             "ignis",
+            "gdevelop",
             "basalt",
             "ariec60870",
+            "pgedge-postgres-mcp",
             "gptme",
             "pi-rust",
             "horizon",
             "hangar",
-            "condr",
-            "sheprd",
-            "xberg"
+            "condr"
         ],
         "seo_title": "Servo Free Download for Windows",
         "meta_description": "Download Servo free for Windows. Servo is an experimental web browser engine written in Rust that can run web pages and be used for testing web technologies on…",
@@ -43699,11 +44950,11 @@
             "spacewave",
             "macro",
             "mroffice",
+            "pi-desktop",
             "schreibzeug",
             "pdf-manage",
             "scriber",
-            "opinionlens",
-            "glyph"
+            "opinionlens"
         ],
         "seo_title": "Shumai Free Download for Windows 10/11",
         "meta_description": "Download Shumai free for Windows 10/11. Shumai is an open‑source platform for creative teams to store, review and share media files, offering Frame.io‑like col…",
@@ -44133,8 +45384,8 @@
             "deskbox",
             "clipline",
             "just-clipboard-manager",
-            "ipa-pilotdredd",
             "plannotator",
+            "ipa-pilotdredd",
             "lime",
             "cli",
             "docbank",
@@ -44264,11 +45515,11 @@
             "homurareader",
             "dart-pdf",
             "opinionlens",
+            "pi-desktop",
             "plannotator-tui",
             "pdf-manage",
             "fk-desktop",
-            "codecast",
-            "models"
+            "codecast"
         ],
         "seo_title": "SlowUnfollow Free Download for Windows 10/11",
         "meta_description": "Download SlowUnfollow free for Windows 10/11. A free Windows app that reads your Instagram data download and helps you unfollow non‑mutual accounts and cancel…",
@@ -44400,8 +45651,8 @@
             "deskx-wallpaper-engine",
             "cleanwin",
             "imemodepersistence",
-            "rust-hover-preview",
             "deeptools",
+            "rust-hover-preview",
             "aerozoom",
             "properdim",
             "ultimate-settings-panel",
@@ -44515,8 +45766,8 @@
             "rtx-fg-manager",
             "optiscaler",
             "rubylight",
-            "moonward",
             "foundation-sunshine",
+            "moonward",
             "moonlight-web",
             "steamtools",
             "moonlight-qt",
@@ -44651,9 +45902,9 @@
             "schreibzeug",
             "typewhisper-win",
             "muslimtify",
-            "ornata",
             "yomitomo",
-            "clipboard-history-manager-windows"
+            "clipboard-history-manager-windows",
+            "ornata"
         ],
         "seo_title": "SnapFind Free Download for Windows 10/11",
         "meta_description": "Download SnapFind free for Windows 10/11. SnapFind is a fast, offline screenshot tool that extracts text with OCR and lets you copy, search or translate the re…",
@@ -44763,9 +46014,9 @@
             "virtualpaper",
             "photoslide",
             "vtracer",
+            "ferrumpix",
             "draw",
-            "woohaa3",
-            "ferrumpix"
+            "woohaa3"
         ],
         "seo_title": "SnapSharp Free Download for Windows 10/11",
         "meta_description": "Download SnapSharp free for Windows 10/11. SnapSharp is a Windows tool for taking screenshots, annotating them, performing OCR, translating text, removing back…",
@@ -44878,8 +46129,8 @@
             "sharex",
             "snow-shot",
             "vtracer",
-            "photocraft-companion",
             "glide",
+            "photocraft-companion",
             "ba-click-fx-desktop",
             "kookapictura",
             "woohaa3"
@@ -45137,8 +46388,8 @@
             "virtualpaper",
             "draw",
             "ntscreenshot",
-            "kookapictura",
             "compositor-windows",
+            "kookapictura",
             "woohaa3",
             "patchy"
         ],
@@ -45408,12 +46659,12 @@
             "lightcraft",
             "pancakeslicer",
             "effectcraft",
+            "aztek",
             "procraft",
+            "dabblecad",
             "rigby2d",
-            "rawmakase",
-            "snapsharp",
-            "aseprite-dmi",
-            "immage"
+            "posestudio",
+            "rawmakase"
         ],
         "seo_title": "SolidCraft Free Download for Windows 10/11",
         "meta_description": "Download SolidCraft free for Windows 10/11. SolidCraft is an open‑source parametric 3D CAD application written in Rust, allowing you to sketch, constrain, extr…",
@@ -46612,8 +47863,8 @@
             "amber",
             "ffmpeg-gui-editor-windows",
             "hotclip",
-            "mibeenvr",
             "weftcut",
+            "mibeenvr",
             "pymusicplayer",
             "onion-board",
             "cutlass",
@@ -46724,10 +47975,10 @@
             "When setup finishes, start Timetrack from the Start menu or the desktop shortcut."
         ],
         "related_software": [
-            "yomitomo",
             "opinionlens",
-            "openbot",
+            "yomitomo",
             "youboard",
+            "openbot",
             "docbank",
             "fk-desktop",
             "codex-desktop-usage-monitor-windows",
@@ -47236,14 +48487,14 @@
             "altered-audio-editor",
             "polyphone",
             "pro-wave",
+            "infinite",
             "skrin",
             "filmcraft",
             "cutlass",
             "pianotolife",
             "lossless-cut",
             "amber",
-            "pymusicplayer",
-            "openfilm"
+            "pymusicplayer"
         ],
         "seo_title": "Torqwave Free Download for Windows 10/11",
         "meta_description": "Download Torqwave free for Windows 10/11. Torqwave is a free, open‑source audio editor and multitrack digital audio workstation for Windows.",
@@ -47617,7 +48868,7 @@
             "autosubsync",
             "ai-music-studio",
             "waves",
-            "ffmpeg-gui-editor-windows"
+            "infinite"
         ],
         "seo_title": "TuneFree Free Download for Windows 10",
         "meta_description": "Download TuneFree free for Windows 10. A tool that decrypts QQ Music's encrypted .mflac and .mgg files and converts them to MP3 or FLAC on Windows.",
@@ -47739,7 +48990,7 @@
             "lime",
             "snapfind",
             "aiworkdeck",
-            "openworkbuddy"
+            "voxtype"
         ],
         "seo_title": "TypeWhisper Free Download for Windows 10/11",
         "meta_description": "Download TypeWhisper free for Windows 10/11. Local speech‑to‑text and translation tool for Windows that lets you dictate, transcribe audio files and process th…",
@@ -48373,8 +49624,8 @@
             "On first launch, an onboarding dialog guides you through initial configuration."
         ],
         "related_software": [
-            "glide",
             "ferrumpix",
+            "glide",
             "photosplice",
             "rembrandt",
             "immage",
@@ -48797,8 +50048,8 @@
             "ffmpeg-gui-editor-windows",
             "onlym",
             "ws-scrcpy-web",
-            "obs-studio",
             "mpv-animejanai",
+            "obs-studio",
             "capcut-pro-pc-hangul-watermark-ko"
         ],
         "seo_title": "VideoLow Free Download for Windows 7/8/8.1/10/11",
@@ -48918,8 +50169,8 @@
             "vantagedisplaymanager",
             "winutil-cn",
             "mayfly-go",
-            "fluentcleaner",
             "fly-island",
+            "fluentcleaner",
             "astraeus"
         ],
         "seo_title": "VirtualDesktopSwitcher Free Download for Windows 10/11",
@@ -49031,14 +50282,14 @@
             "ba-click-fx-desktop",
             "open-design",
             "snow-shot",
+            "effectcraft",
             "imagemagick",
             "compositor-windows",
             "jxrconverter",
-            "effectcraft",
             "blink",
             "glide",
-            "rembrandt",
-            "ntscreenshot"
+            "ntscreenshot",
+            "rembrandt"
         ],
         "seo_title": "VirtualPaper Free Download for Windows 10/11",
         "meta_description": "Download VirtualPaper free for Windows 10/11. VirtualPaper is a free, open‑source wallpaper application for Windows that lets you use images, videos, GIFs and…",
@@ -49711,13 +50962,13 @@
             "vlc-redesign",
             "waveflow",
             "af-media-bar",
+            "cineflow",
             "onlym",
             "pylon-player",
             "pymusicplayer",
             "skrin",
             "vlc-lyrics-finder",
-            "vlc-portable",
-            "waves"
+            "vlc-portable"
         ],
         "seo_title": "VLC Win10smtc Free Download for Windows 11 and 10",
         "meta_description": "Download VLC Win10smtc free for Windows 11 and 10. A plugin that adds Windows System Media Transport Controls integration to VLC Media Player.",
@@ -50490,8 +51741,8 @@
             "ed-unofficial-patch",
             "windows-game-mod-manager",
             "optiscaler",
-            "rubylight",
             "rtx-fg-manager",
+            "rubylight",
             "smoovplay",
             "foundation-sunshine",
             "sims3-apexradiance",
@@ -51105,6 +52356,7 @@
             "Closing the main window hides Win‑Top to the system tray; click the tray icon to restore the interface"
         ],
         "related_software": [
+            "astraeus",
             "cleanpano",
             "cleanzo",
             "grclean",
@@ -51115,8 +52367,7 @@
             "roomy",
             "sifty",
             "winutil-cn",
-            "zyro-optimizer",
-            "astraeus"
+            "zyro-optimizer"
         ],
         "seo_title": "Win-Top Free Download for Windows 10/11",
         "meta_description": "Download Win-Top free for Windows 10/11. Win-Top is a lightweight Windows optimizer and system monitor that helps keep the PC running smoothly by managing memo…",
@@ -51365,10 +52616,10 @@
             "jenv",
             "mcp-windows",
             "south-network-protocol-analysis-tool",
+            "universal-intel-chipset-updater",
             "universal-intel-wifi-bt-updater",
             "winutil-cn",
             "zyro-optimizer",
-            "universal-intel-chipset-updater",
             "capsblock",
             "grclean",
             "kintsugi-27b"
@@ -51485,8 +52736,9 @@
         ],
         "related_software": [
             "appcontrol-mcp-go",
-            "dcc-mcp-core",
             "mcp-windows",
+            "pgedge-postgres-mcp",
+            "dcc-mcp-core",
             "ignis",
             "openagentd",
             "axe",
@@ -51494,8 +52746,7 @@
             "basemind",
             "pi-rust",
             "detent",
-            "sheprd",
-            "tokentracker"
+            "sheprd"
         ],
         "seo_title": "windbg-mcp Free Download for Windows",
         "meta_description": "Download windbg-mcp free for Windows. A server that exposes WinDbg/DbgEng debugging capabilities to AI agents via standard input/output or HTTP.",
@@ -51854,7 +53105,7 @@
             "pc-toolkit-pro",
             "roomy",
             "windows-auto-night-mode",
-            "installerclean"
+            "diskshaper"
         ],
         "seo_title": "Windows Optimize Harden Debloat GUI Free Download for Windows 10/11",
         "meta_description": "Download Windows Optimize Harden Debloat GUI free for Windows 10/11. A graphical interface that lets you inspect and run the Windows Optimize Harden Debloat Po…",
@@ -51964,6 +53215,7 @@
             "ampup",
             "fluentcleaner",
             "pc-toolkit-pro",
+            "rust-desktop-icons",
             "cleanpano",
             "grclean",
             "kiro",
@@ -51971,8 +53223,7 @@
             "multronwcleaner",
             "bleachbit",
             "azr",
-            "cleanzo",
-            "kws-x1-standalone-rs"
+            "cleanzo"
         ],
         "seo_title": "WinRust Free Download for Windows 10/11",
         "meta_description": "Download WinRust free for Windows 10/11. A lightweight Windows shell replacement written in Rust that provides an alternative taskbar, file explorer, search, t…",
@@ -52144,8 +53395,8 @@
             "schreibzeug",
             "macro",
             "docbank",
-            "ipa-pilotdredd",
             "prysm-folder",
+            "ipa-pilotdredd",
             "arara-voice"
         ],
         "seo_title": "WinShun Free Download for Windows 10/11",
@@ -52401,7 +53652,7 @@
             "cleanzo",
             "win-top",
             "winrust",
-            "grclean"
+            "deeptools"
         ],
         "seo_title": "WinUtil CN Free Download for Windows 11",
         "meta_description": "Download WinUtil CN free for Windows 11. A Chinese-language tool for managing installed software and performing system maintenance tasks on Windows, including…",
@@ -53061,16 +54312,16 @@
         "related_software": [
             "basemind",
             "ignis",
-            "mcp-windows",
             "notepad-plus-plus",
+            "mcp-windows",
             "axe",
             "appcontrol-mcp-go",
+            "gdevelop",
             "estella",
             "beekeeper-studio",
             "kjarni",
             "hangar",
-            "ariec60870",
-            "basalt"
+            "ariec60870"
         ],
         "seo_title": "Xberg Free Download for Windows 10/11",
         "meta_description": "Download Xberg free for Windows 10/11. A fast, precise document‑intelligence engine that extracts text, tables and metadata from many file formats, with OCR an…",
@@ -53456,8 +54707,8 @@
         "related_software": [
             "dcc-mcp-core",
             "hangar",
-            "hudo",
             "ignis",
+            "hudo",
             "kintsugi-27b",
             "estella",
             "detent",
