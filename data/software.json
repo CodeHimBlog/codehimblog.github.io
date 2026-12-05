@@ -248,8 +248,8 @@
             "moonlight-qt",
             "rust-dos",
             "smoovplay",
-            "pob4agents",
             "steamtools",
+            "pob4agents",
             "optiscaler",
             "windows-game-mod-manager"
         ],
@@ -551,11 +551,11 @@
             "kws-x1-standalone-rs",
             "winrust",
             "pmca-re-reloaded",
+            "ai-boot-animations",
             "cleanpano",
             "luciddesk",
             "rid-uninstaller",
-            "kiro",
-            "updainium"
+            "kiro"
         ],
         "seo_title": "Adobe AVX2 Patch Free Download for Windows 10/11",
         "meta_description": "Download Adobe AVX2 Patch free for Windows 10/11. A lightweight tool that modifies Adobe installer files so they can be installed on computers whose CPUs lack…",
@@ -687,8 +687,8 @@
             "jenv",
             "appcontrol-mcp-go",
             "posthog",
-            "beekeeper-studio",
             "pi-rust",
+            "beekeeper-studio",
             "picard"
         ],
         "seo_title": "AEM Compose Free Download for Windows 10/11",
@@ -822,8 +822,8 @@
             "mouse-point-viewer",
             "fluentcontrol",
             "mousex-absolute-mouse-control",
-            "astraeus",
             "virtualdesktopswitcher",
+            "astraeus",
             "paradesk",
             "smoothscroll",
             "minidock"
@@ -1078,19 +1078,128 @@
             "lossless-cut",
             "omnimux-client",
             "polyphone",
+            "animathio",
             "clipmint",
             "cutlass",
             "reelterminal",
             "scarlet",
             "auto-editor",
             "ffmpeg-gui-editor-windows",
-            "zclip",
-            "altered-audio-editor"
+            "zclip"
         ],
         "seo_title": "AgentShot Free Download for Windows",
         "meta_description": "Download AgentShot free for Windows. AgentShot is an open‑source AI‑powered video editor that lets you edit footage by speaking commands or pointing at frames,…",
         "canonical_url": "https://codehimblog.github.io/software/agentshot/",
         "date_added": "2026-11-16",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
+        "id": "ai-boot-animations",
+        "name": "AI Boot Animations",
+        "slug": "ai-boot-animations",
+        "summary": "Adds customizable animated splash screens to AI desktop applications on Windows without modifying the original programs.",
+        "description": [
+            "AI Boot Animations provides animated opening sequences for popular AI desktop clients such as Claude, ChatGPT, Antigravity and DeepSeek Harness. Each animation runs when the application starts, then hands over to the real interface. The tool is portable and can be installed or removed with a single click.",
+            "The program ships a small tray icon that lets you enable or disable the boot animation for each supported AI app. A settings window lets you adjust background opacity, volume, and pause behavior. All animations are packaged inside the installer, so no extra downloads are needed. The animations do not alter the original application files and can be removed at any time. When multiple windows overlap, the animations stay correctly layered, and they automatically pause when the target window is minimized or covered, reducing CPU usage. The tool works on recent Windows versions and runs as a portable ZIP without requiring installation."
+        ],
+        "icon": {
+            "text": "A",
+            "color": "#1D4ED8",
+            "logo": null
+        },
+        "category": "system-utilities",
+        "categories": [
+            "system-utilities"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "GNU General Public License v3.0",
+        "license_family": "copyleft",
+        "license_url": "https://github.com/wynneceles/ai-boot-animations#license",
+        "official_website": null,
+        "download_page": "https://github.com/wynneceles/ai-boot-animations/releases/tag/aio-win-v1.0.0",
+        "repository_url": "https://github.com/wynneceles/ai-boot-animations",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/wynneceles/ai-boot-animations#readme",
+                "note": "Named in the README."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/wynneceles/ai-boot-animations#readme",
+                "note": "Named in the README."
+            },
+            "windows-8-1": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-8": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-7": {
+                "status": "unknown",
+                "verified": false
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": null,
+        "release_date": null,
+        "release_url": "https://github.com/wynneceles/ai-boot-animations/releases/tag/aio-win-v1.0.0",
+        "primary_download": {
+            "url": "https://github.com/wynneceles/ai-boot-animations/releases/download/aio-win-v1.0.0/AIBootAnimations-Windows.zip",
+            "filename": "AIBootAnimations-Windows.zip",
+            "size": 196113368,
+            "architecture": null,
+            "format": "Portable ZIP"
+        },
+        "download_assets": [
+            {
+                "label": "AIBootAnimations-Windows.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": null,
+                "url": "https://github.com/wynneceles/ai-boot-animations/releases/download/aio-win-v1.0.0/AIBootAnimations-Windows.zip",
+                "size": 196113368,
+                "sha256": "35c2012b90ccb721b749b423f014e8881c9697d63d27d14c906dae6380d59b92"
+            }
+        ],
+        "features": [
+            "Adds animated splash screens to Claude, ChatGPT, Antigravity and DeepSeek Harness",
+            "Provides a single tray icon to control all animations",
+            "Allows per‑app enable/disable, background opacity and volume settings",
+            "Pauses animation when the target window is minimized or covered, saving CPU",
+            "Installs and removes animations without modifying the original applications"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download AI Boot Animations\" button on this page. Your browser saves AIBootAnimations-Windows.zip (187.0 MB), usually to your Downloads folder.",
+            "Right-click the downloaded file, choose \"Extract All\", and pick a folder (for example Documents or Desktop).",
+            "Open that folder and double-click the AI Boot Animations program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
+        ],
+        "related_software": [
+            "kiro",
+            "azr",
+            "autorunmanager",
+            "sucrose",
+            "per-monitor-taskbar",
+            "astraeus",
+            "mousex-absolute-mouse-control",
+            "ampup",
+            "winutil-cn",
+            "minidock",
+            "ima-menu",
+            "aerozoom"
+        ],
+        "seo_title": "AI Boot Animations Free Download for Windows 10/11",
+        "meta_description": "Download AI Boot Animations free for Windows 10/11. Adds customizable animated splash screens to AI desktop applications on Windows without modifying the origi…",
+        "canonical_url": "https://codehimblog.github.io/software/ai-boot-animations/",
+        "date_added": "2026-12-05",
         "last_verified_at": null,
         "verification_status": "partial"
     },
@@ -1205,13 +1314,13 @@
             "phonebox",
             "youboard",
             "turbollm",
-            "codex-desktop-usage-monitor-windows",
             "scriber",
+            "codex-desktop-usage-monitor-windows",
             "deskbox",
             "tizumark-markdown-editor",
             "models",
-            "klinechartquant",
             "cli",
+            "klinechartquant",
             "dsh-tui"
         ],
         "seo_title": "AI Limits Free Download for Windows 10/11",
@@ -1849,15 +1958,15 @@
             "rawmakase",
             "lightzone",
             "sculptforge",
+            "opentoonz",
             "greycard",
+            "tooncraft",
             "napari",
             "immage",
             "hsmuse",
             "photocraft-companion",
             "jxrconverter",
-            "woohaa3",
-            "ferrumpix",
-            "freeshape"
+            "woohaa3"
         ],
         "seo_title": "AliceVision Free Download for Windows 10/11",
         "meta_description": "Download AliceVision free for Windows 10/11. A photogrammetric computer vision framework that provides algorithms for 3D reconstruction and camera tracking.",
@@ -1989,11 +2098,11 @@
             "polyphone",
             "pro-wave",
             "torqwave",
+            "animathio",
             "bananasplit",
             "cutlass",
             "filmcraft",
-            "pymusicplayer",
-            "raea"
+            "pymusicplayer"
         ],
         "seo_title": "Altered Audio Editor Free Download for Windows 10/11",
         "meta_description": "Download Altered Audio Editor free for Windows 10/11. A free, open‑source multitrack audio editor designed for podcasters and voice‑over work, with tools for r…",
@@ -2113,17 +2222,17 @@
         ],
         "related_software": [
             "l-mpv",
+            "animathio",
             "cutlass",
             "filmcraft",
             "raea",
             "reelterminal",
             "weftcut",
-            "auto-editor",
             "zclip",
+            "auto-editor",
             "capcut-pro-pc-hangul-watermark-ko",
             "torqwave",
-            "telescope",
-            "natron"
+            "telescope"
         ],
         "seo_title": "Amber Free Download for Windows 10/11",
         "meta_description": "Download Amber free for Windows 10/11. Amber is a free, open-source non-linear video editor that focuses on speed and ease of use, offering GPU‑accelerated ren…",
@@ -2243,8 +2352,8 @@
             "aerozoom",
             "fluentcontrol",
             "azr",
-            "minidock",
             "perdanga11",
+            "minidock",
             "windows-auto-night-mode",
             "cuktech-ultra-tray",
             "pmca-re-reloaded"
@@ -2255,6 +2364,124 @@
         "date_added": "2026-11-22",
         "last_verified_at": "2026-11-22",
         "verification_status": "verified"
+    },
+    {
+        "id": "animathio",
+        "name": "AniMathIO",
+        "slug": "animathio",
+        "summary": "AniMathIO is a desktop editor for creating mathematical animation videos, letting users combine media, LaTeX, graphs and shapes on a timeline and export to video files.",
+        "description": [
+            "AniMathIO provides a visual editor for making math‑focused videos. Users can place media, write LaTeX equations, draw graphs and shapes, record narration, and export the result as MP4 or WebM. It is aimed at educators, students and anyone who needs to explain mathematical concepts with video.",
+            "The program offers a multi‑track timeline with keyframes, undo/redo and familiar shortcuts. LaTeX can be typeset directly and animated, while graphs and geometric shapes are created with built‑in plugins. Narration can be recorded straight into the media library as standard WAV files. An optional AI helper can generate LaTeX from plain‑language descriptions using a user‑provided OpenAI‑compatible endpoint. Titles, captions and automatic cuts help polish the video, and the editor can reframe output for social media formats. Rendering uses the same engine as the editor, producing MP4 (H.264 + AAC) or WebM (VP9 + Opus) with chapter markers. The software checks GitHub once a day for updates, which can be disabled in Preferences. All features run locally; no telemetry or automatic downloads are performed unless the user opts in."
+        ],
+        "icon": {
+            "text": "A",
+            "color": "#1D4ED8",
+            "logo": "/assets/icons/animathio.png?v=d1691c8c"
+        },
+        "category": "audio-video",
+        "categories": [
+            "audio-video"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "MIT License",
+        "license_family": "permissive",
+        "license_url": "https://github.com/AniMathIO/AniMathIO#license",
+        "official_website": "https://animathio.com",
+        "download_page": "https://github.com/AniMathIO/AniMathIO/releases/tag/v2.4.1",
+        "repository_url": "https://github.com/AniMathIO/AniMathIO",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/AniMathIO/AniMathIO/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/AniMathIO/AniMathIO/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/AniMathIO/AniMathIO/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/AniMathIO/AniMathIO/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/AniMathIO/AniMathIO/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "2.4.1",
+        "release_date": "2026-12-05",
+        "release_url": "https://github.com/AniMathIO/AniMathIO/releases/tag/v2.4.1",
+        "primary_download": {
+            "url": "https://github.com/AniMathIO/AniMathIO/releases/download/v2.4.1/animathio_2.4.1_x64-setup.exe",
+            "filename": "animathio_2.4.1_x64-setup.exe",
+            "size": 62302723,
+            "architecture": "x64",
+            "format": "EXE installer"
+        },
+        "download_assets": [
+            {
+                "label": "animathio_2.4.1_x64-setup.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": "x64",
+                "url": "https://github.com/AniMathIO/AniMathIO/releases/download/v2.4.1/animathio_2.4.1_x64-setup.exe",
+                "size": 62302723,
+                "sha256": "b645db35d6345be0639727db2e8448d28bc6e910e7cce5d95b8d0a6ba881cc99"
+            }
+        ],
+        "features": [
+            "Build math animation videos with a visual multi‑track timeline",
+            "Typeset and animate LaTeX equations and graphs directly in the editor",
+            "Record narration as WAV files and place them on the timeline",
+            "Optional AI assistance to convert plain text into LaTeX",
+            "Export finished projects to MP4 or WebM with embedded chapters",
+            "Add titles, captions and automatic cuts for polished output",
+            "Reframe videos for social media aspect ratios",
+            "Daily optional update check with a simple opt‑out"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download AniMathIO\" button on this page. Your browser saves animathio_2.4.1_x64-setup.exe (59.4 MB), usually to your Downloads folder.",
+            "Open the downloaded file and follow the setup steps. Windows may ask for permission to make changes; click Yes.",
+            "When setup finishes, start AniMathIO from the Start menu or the desktop shortcut."
+        ],
+        "related_software": [
+            "clipmint",
+            "cutlass",
+            "filmcraft",
+            "openfilm",
+            "pylon-player",
+            "reelterminal",
+            "scarlet",
+            "varda",
+            "webp-converter",
+            "weftcut",
+            "agentshot",
+            "altered-audio-editor"
+        ],
+        "seo_title": "AniMathIO Free Download for Windows 10/11",
+        "meta_description": "Download AniMathIO free for Windows 10/11. AniMathIO is a desktop editor for creating mathematical animation videos, letting users combine media, LaTeX, graphs…",
+        "canonical_url": "https://codehimblog.github.io/software/animathio/",
+        "date_added": "2026-12-05",
+        "last_verified_at": null,
+        "verification_status": "partial"
     },
     {
         "id": "any-to-any-py",
@@ -3271,8 +3498,8 @@
             "libreget",
             "frostwire",
             "bravedebloater",
-            "linger",
             "desktop-bubble-chat",
+            "linger",
             "studev"
         ],
         "seo_title": "Ardia Free Download for Windows 10/11",
@@ -3503,8 +3730,8 @@
             "photocraft-companion",
             "picasapy",
             "woohaa3",
-            "hsmuse",
             "kookapictura",
+            "hsmuse",
             "photoslide",
             "photocraft",
             "open-design",
@@ -3857,12 +4084,12 @@
             "wynpix",
             "snapsharp",
             "ferrumpix",
+            "quickimageviewer",
             "glide",
+            "opentoonz",
             "procraft",
             "photoslide",
-            "imagemagick",
-            "virtualpaper",
-            "eyecansee"
+            "imagemagick"
         ],
         "seo_title": "AtomEye Free Download for Windows 10/11",
         "meta_description": "Download AtomEye free for Windows 10/11. AtomEye is a fast viewer for atomistic configuration and trajectory files on Windows.",
@@ -4277,10 +4504,10 @@
             "usbscan",
             "ciyue",
             "deckcraft",
-            "scriber",
             "paperduet",
-            "pdf-manage",
+            "scriber",
             "mroffice",
+            "pdf-manage",
             "openworkbuddy",
             "aiworkdeck"
         ],
@@ -4811,6 +5038,7 @@
             "The edited output will be saved in the same folder unless otherwise specified."
         ],
         "related_software": [
+            "animathio",
             "clipmint",
             "cutlass",
             "openfilm",
@@ -4821,8 +5049,7 @@
             "altered-audio-editor",
             "ffmpeg-gui-editor-windows",
             "lossless-cut",
-            "mibeenvr",
-            "omnimux-client"
+            "mibeenvr"
         ],
         "seo_title": "Auto-Editor Free Download for Windows",
         "meta_description": "Download Auto-Editor free for Windows. A command‑line tool that automatically trims and edits video and audio files based on silence, volume and motion detecti…",
@@ -4936,8 +5163,8 @@
             "deeptools",
             "zyro-optimizer",
             "ima-menu",
-            "grclean",
             "nut",
+            "grclean",
             "deskx-wallpaper-engine",
             "bleachbit"
         ],
@@ -5299,8 +5526,8 @@
             "frame-player",
             "tunefree",
             "reelterminal",
-            "openfilm",
             "flac-verifier",
+            "openfilm",
             "capcut-pro-pc-hangul-watermark-ko",
             "scarlet",
             "cutlass",
@@ -5805,15 +6032,15 @@
             "posestudio",
             "procraft",
             "rigby2d",
+            "tooncraft",
             "lightcraft",
             "effectcraft",
             "solidcraft",
+            "opentoonz",
             "napari",
             "hycanvas",
             "compositor-windows",
-            "patchy",
-            "hsmuse",
-            "vitrine"
+            "patchy"
         ],
         "seo_title": "Aztek Free Download for Windows 10/11",
         "meta_description": "Download Aztek free for Windows 10/11. A 3D modelling, UV, rigging and animation tool with a Rust core, Qt interface and Vulkan viewport.",
@@ -5930,6 +6157,8 @@
         "related_software": [
             "virtualpaper",
             "effectcraft",
+            "tooncraft",
+            "opentoonz",
             "chroma-app",
             "snap-tray",
             "rigby2d",
@@ -5937,9 +6166,7 @@
             "lrreader",
             "hsmuse",
             "conmat-viewer-data",
-            "photocraft-companion",
-            "glide",
-            "jxrconverter"
+            "photocraft-companion"
         ],
         "seo_title": "ba-click-fx-desktop Free Download for Windows 10/11",
         "meta_description": "Download ba-click-fx-desktop free for Windows 10/11. Adds animated click effects and cursor trails to the Windows desktop, using visuals inspired by the game B…",
@@ -6305,11 +6532,11 @@
             "sheprd",
             "xberg",
             "pi-rust",
+            "qwen-code",
             "axe",
+            "detent",
             "hangar",
             "llamacpp-model-launcher",
-            "qwen-code",
-            "detent",
             "headroom-desktop",
             "appcontrol-mcp-go"
         ],
@@ -7029,6 +7256,7 @@
             "dabblecad",
             "solidcraft",
             "freeshape",
+            "opentoonz",
             "conmat-viewer-data",
             "compositor-windows",
             "draw",
@@ -7036,8 +7264,7 @@
             "woohaa3",
             "virtualpaper",
             "kookapictura",
-            "effectcraft",
-            "hsmuse"
+            "tooncraft"
         ],
         "seo_title": "BenchUp Free Download for Windows 10/11",
         "meta_description": "Download BenchUp free for Windows 10/11. BenchUp is a free, open‑source 3D modeling program for woodworking and furniture design, letting you plan boards, join…",
@@ -7319,11 +7546,11 @@
             "snap-tray",
             "snapsharp",
             "snow-shot",
-            "virtualpaper",
             "ntscreenshot",
+            "virtualpaper",
             "glide",
-            "ferrumpix",
-            "woohaa3"
+            "quickimageviewer",
+            "ferrumpix"
         ],
         "seo_title": "Blink Free Download for Windows 10/11",
         "meta_description": "Download Blink free for Windows 10/11. Free, open-source screenshot tool for Windows that captures, annotates, redacts and presents images, and can record scre…",
@@ -8112,14 +8339,14 @@
         "related_software": [
             "otel-desktop-viewer",
             "hudo",
-            "condr",
             "pgedge-postgres-mcp",
+            "condr",
             "detent",
             "tiny-rf-simulator",
             "jenv",
             "posthog",
-            "hangar",
             "ariec60870",
+            "hangar",
             "gdevelop",
             "estella"
         ],
@@ -8844,11 +9071,11 @@
             "photoslide",
             "picasapy",
             "rembrandt",
-            "eyecansee",
             "greycard",
             "lightcraft",
             "patchy",
-            "rigby2d"
+            "rigby2d",
+            "vitrine"
         ],
         "seo_title": "Chromasmith Free Download for Windows 10",
         "meta_description": "Download Chromasmith free for Windows 10. Chromasmith is a free offline photo editor that offers film‑style looks, grain, halation, RAW development and basic r…",
@@ -10108,8 +10335,8 @@
             "clipboard-history-manager-windows",
             "pdf-manage",
             "markeron",
-            "opensourcetoolkit-net",
             "capslock",
+            "opensourcetoolkit-net",
             "nex",
             "yomitomo",
             "cli"
@@ -10221,6 +10448,7 @@
             "Optional: move the file to a folder of its own (for example Documents\\ClipMint) so it is easy to find next time."
         ],
         "related_software": [
+            "animathio",
             "cutlass",
             "godwinmix",
             "openair",
@@ -10231,8 +10459,7 @@
             "auto-editor",
             "hotclip",
             "multistream",
-            "obs-studio",
-            "omnimux-client"
+            "obs-studio"
         ],
         "seo_title": "ClipMint Free Download for Windows 10/11",
         "meta_description": "Download ClipMint free for Windows 10/11. ClipMint is a free, open‑source program that turns long videos, podcasts, vlogs or game streams into short, captioned…",
@@ -10369,8 +10596,8 @@
         "related_software": [
             "diskshaper",
             "islet",
-            "fly-island",
             "yukios",
+            "fly-island",
             "whatsmyspeed",
             "havne",
             "kensaku",
@@ -10378,7 +10605,7 @@
             "mayfly-go",
             "keyswitch",
             "dmm-tools",
-            "capsblock"
+            "apkstart"
         ],
         "seo_title": "ClipTyper Free Download for Windows 10/11",
         "meta_description": "Download ClipTyper free for Windows 10/11. Types clipboard text as keystrokes when pasting is not possible, such as in VM consoles, iLO/iDRAC, and remote sessi…",
@@ -11324,6 +11551,7 @@
             "When setup finishes, start Cutlass from the Start menu or the desktop shortcut."
         ],
         "related_software": [
+            "animathio",
             "clipmint",
             "filmcraft",
             "openfilm",
@@ -11334,8 +11562,7 @@
             "weftcut",
             "agentshot",
             "altered-audio-editor",
-            "auto-editor",
-            "ffmpeg-gui-editor-windows"
+            "auto-editor"
         ],
         "seo_title": "Cutlass Free Download for Windows",
         "meta_description": "Download Cutlass free for Windows. Cutlass is a free, open‑source video editor that lets you edit footage on a timeline and also offers an AI assistant you can…",
@@ -11888,8 +12115,8 @@
             "scriber",
             "dart-pdf",
             "opinionlens",
-            "markeron",
-            "phonebox"
+            "phonebox",
+            "markeron"
         ],
         "seo_title": "DeckCraft Free Download for Windows 10/11",
         "meta_description": "Download DeckCraft free for Windows 10/11. DeckCraft is an open‑source presentation creator that lets you design, edit and present slide decks with themes, sha…",
@@ -12258,10 +12485,10 @@
             "prysm-folder",
             "ornata",
             "pdf-manage",
-            "horosa-web-app-comprehensively-improved-windows",
             "sleek",
             "lime",
-            "clipline"
+            "clipline",
+            "horosa-web-app-comprehensively-improved-windows"
         ],
         "seo_title": "DeskBox Free Download for Windows 10/11",
         "meta_description": "Download DeskBox free for Windows 10/11. DeskBox is a free, open‑source Windows desktop organizer that lets you place file, folder, todo, note, weather and mus…",
@@ -12524,8 +12751,8 @@
             "smoothscroll",
             "ima-menu",
             "battery-hub",
-            "rust-hover-preview",
             "deeptools",
+            "rust-hover-preview",
             "mousex-absolute-mouse-control"
         ],
         "seo_title": "DeskX Wallpaper Engine Free Download for Windows 10",
@@ -12654,6 +12881,7 @@
             "Open that folder and double-click the Detent program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
         ],
         "related_software": [
+            "basemind",
             "condr",
             "dcc-mcp-core",
             "hangar",
@@ -12662,7 +12890,6 @@
             "openagentd",
             "sheprd",
             "estella",
-            "basemind",
             "axe",
             "horizon",
             "hudo"
@@ -13519,15 +13746,15 @@
             "photocraft-companion",
             "procraft",
             "snap-tray",
+            "tooncraft",
             "vtracer",
             "woohaa3",
-            "effectcraft",
             "aseprite-dmi",
             "compositor-windows",
             "hycanvas",
             "immage",
-            "snow-shot",
-            "open-design"
+            "opentoonz",
+            "effectcraft"
         ],
         "seo_title": "DRAW Free Download for Windows 10/11",
         "meta_description": "Download DRAW free for Windows 10/11. DRAW is a pixel art editor that lets you create and edit pixel graphics and export them as source code.",
@@ -14481,16 +14708,16 @@
         "related_software": [
             "open-design",
             "rigby2d",
-            "draw",
+            "tooncraft",
             "compositor-windows",
+            "opentoonz",
             "posestudio",
-            "virtualpaper",
+            "draw",
             "ba-click-fx-desktop",
-            "imagemagick",
+            "virtualpaper",
             "rawmakase",
-            "photocraft",
-            "vitrine",
-            "procraft"
+            "imagemagick",
+            "photocraft"
         ],
         "seo_title": "EffectCraft Free Download for Windows 10/11",
         "meta_description": "Download EffectCraft free for Windows 10/11. EffectCraft is an open‑source motion graphics and visual effects compositor for creating animated titles, motion g…",
@@ -15198,8 +15425,8 @@
             "lap",
             "photoslide",
             "picasapy",
+            "quickimageviewer",
             "rembrandt",
-            "chroma-app",
             "napari",
             "photocraft",
             "photosplice"
@@ -15331,8 +15558,8 @@
         "related_software": [
             "shumai",
             "codecast",
-            "glyph",
             "askimo",
+            "glyph",
             "lime",
             "spacewave",
             "horosa-web-app-comprehensively-improved-windows",
@@ -15477,9 +15704,9 @@
             "lap",
             "photoslide",
             "picasapy",
+            "quickimageviewer",
             "rembrandt",
-            "hycanvas",
-            "greycard"
+            "hycanvas"
         ],
         "seo_title": "FerrumPix Free Download for Windows",
         "meta_description": "Download FerrumPix free for Windows. FerrumPix is a desktop photo manager and image editor that lets you organize, view, and edit photos on your computer.",
@@ -15716,11 +15943,11 @@
             "rid-uninstaller",
             "roomy",
             "sifty",
-            "tweakhub",
             "cleanwin",
             "grclean",
             "minidock",
             "paths-a-command-line-app-to-manage-path-environment",
+            "tweakhub",
             "pc-toolkit-pro",
             "quiesce",
             "win-top"
@@ -16128,18 +16355,18 @@
             "Open or create a project to begin editing."
         ],
         "related_software": [
+            "animathio",
             "cutlass",
             "weftcut",
             "altered-audio-editor",
             "torqwave",
-            "meeting-media-manager",
             "amber",
+            "meeting-media-manager",
             "auto-editor",
-            "clipmint",
             "zclip",
             "lossless-cut",
             "scarlet",
-            "natron"
+            "clipmint"
         ],
         "seo_title": "FilmCraft Free Download for Windows",
         "meta_description": "Download FilmCraft free for Windows. FilmCraft is a free, open‑source non‑linear video editor built in Rust.",
@@ -16898,8 +17125,8 @@
             "aerozoom",
             "paradesk",
             "vantagedisplaymanager",
-            "yukios",
             "oled-engine",
+            "yukios",
             "virtualdesktopswitcher",
             "deeptools",
             "azr"
@@ -17296,6 +17523,7 @@
             "ferrumpix",
             "kookapictura",
             "photoslide",
+            "quickimageviewer",
             "hsmuse",
             "wynpix",
             "chroma-app",
@@ -17303,8 +17531,7 @@
             "jxrconverter",
             "lightzone",
             "eyecansee",
-            "vtracer",
-            "imagemagick"
+            "vtracer"
         ],
         "seo_title": "Formatix Image Converter Free Download for Windows",
         "meta_description": "Download Formatix Image Converter free for Windows. A fast, lightweight, offline batch image converter and resizer for Windows that supports many formats and o…",
@@ -17430,8 +17657,8 @@
             "moonlight-web",
             "smoovplay",
             "re-b-u-n-s",
-            "optiscaler",
             "steamtools",
+            "optiscaler",
             "rust-dos",
             "3ds2apple",
             "windows-game-mod-manager",
@@ -17707,8 +17934,8 @@
             "melodia",
             "motionbox",
             "multistream",
-            "screenbox",
             "waveflow",
+            "screenbox",
             "cineflow",
             "iptvnator",
             "melodex-music",
@@ -18599,15 +18826,15 @@
         "related_software": [
             "ferrumpix",
             "hycanvas",
+            "quickimageviewer",
             "wynpix",
             "napari",
             "eyecansee",
             "virtualpaper",
-            "jxrconverter",
             "woohaa3",
+            "jxrconverter",
             "photoslide",
             "kookapictura",
-            "upscayl",
             "blink"
         ],
         "seo_title": "Glide Free Download for Windows 10/11",
@@ -19693,12 +19920,12 @@
             "aseprite-dmi",
             "conmat-viewer-data",
             "snow-shot",
+            "quickimageviewer",
             "glide",
             "immage",
             "wynpix",
             "freeshape",
-            "sculptforge",
-            "draw"
+            "sculptforge"
         ],
         "seo_title": "HaKa Comic Free Download for Windows 10/11",
         "meta_description": "Download HaKa Comic free for Windows 10/11. HaKa Comic is a free, open‑source comic reader that works on Windows and lets you browse and read comics without ad…",
@@ -19969,8 +20196,8 @@
             "pc-toolkit-pro",
             "deeptools",
             "win-top",
-            "cleanzo",
             "battery-hub",
+            "cleanzo",
             "cleanwin",
             "rid-uninstaller",
             "quiesce",
@@ -20111,8 +20338,8 @@
             "claude-account-switcher",
             "xr-gate",
             "kws-x1-standalone-rs",
-            "cliptyper",
-            "deskx-wallpaper-engine"
+            "deskx-wallpaper-engine",
+            "cliptyper"
         ],
         "seo_title": "Havne Free Download for Windows 10/11",
         "meta_description": "Download Havne free for Windows 10/11. Havne is a free OBD‑II scan tool and data logger for Windows that connects to a car via J2534, ELM327 or SocketCAN adapt…",
@@ -20349,12 +20576,12 @@
             "beekeeper-studio",
             "deepseek-harness-desktop",
             "mcp-windows",
-            "estella",
             "posthog",
+            "estella",
             "basemind",
             "pgedge-postgres-mcp",
-            "hangar",
-            "qwen-code"
+            "qwen-code",
+            "hangar"
         ],
         "seo_title": "Hertzon Free Download for Windows 10/11",
         "meta_description": "Download Hertzon free for Windows 10/11. Hertzon is a 3‑D full‑wave electromagnetic simulator for designing antennas, filters, waveguides, PCB structures and m…",
@@ -20476,8 +20703,8 @@
             "yomitomo",
             "quadband-card-studio",
             "vibe-seller",
-            "mcat",
             "docbank",
+            "mcat",
             "opinionlens",
             "homurareader",
             "scriber",
@@ -21215,6 +21442,7 @@
         ],
         "related_software": [
             "formatix",
+            "quickimageviewer",
             "woohaa3",
             "photoslide",
             "ferrumpix",
@@ -21224,8 +21452,7 @@
             "aseprite-dmi",
             "imagemagick",
             "lightzone",
-            "open-design",
-            "photocraft-companion"
+            "open-design"
         ],
         "seo_title": "hsMuse Free Download for Windows 10/11",
         "meta_description": "Download hsMuse free for Windows 10/11. hsMuse is a local AI prompt studio that lets you create and edit visual prompts, tag images offline, and batch‑caption…",
@@ -21454,9 +21681,9 @@
             "draw",
             "open-design",
             "woohaa3",
-            "compositor-windows",
             "pancakeslicer",
-            "photocraft-companion"
+            "compositor-windows",
+            "immich-kiosk"
         ],
         "seo_title": "HyCanvas Free Download for Windows 10/11",
         "meta_description": "Download HyCanvas free for Windows 10/11. An open‑source Canva‑like editor that runs in the browser and can be self‑hosted.",
@@ -21561,8 +21788,8 @@
         ],
         "related_software": [
             "clamav",
-            "pyas",
             "nox",
+            "pyas",
             "vulnlog",
             "lodeline",
             "safe-anything",
@@ -22312,6 +22539,7 @@
         ],
         "related_software": [
             "ferrumpix",
+            "immich-kiosk",
             "kookapictura",
             "open-design",
             "photoslide",
@@ -22321,8 +22549,7 @@
             "lightzone",
             "ntscreenshot",
             "wynpix",
-            "immage",
-            "procraft"
+            "immage"
         ],
         "seo_title": "ImageMagick Free Download for Windows 7/10/11",
         "meta_description": "Download ImageMagick free for Windows 7/10/11. ImageMagick is a free suite for creating, editing, converting and displaying digital images, supporting hundreds…",
@@ -22601,6 +22828,140 @@
         "verification_status": "verified"
     },
     {
+        "id": "immich-kiosk",
+        "name": "Immich Kiosk",
+        "slug": "immich-kiosk",
+        "summary": "Highly configurable slideshows for displaying Immich assets on browsers and devices.",
+        "description": [
+            "Immich Kiosk lets you create photo and video slideshows from an Immich server and show them in a web browser or on any device. It is useful for digital frames, kiosks, or any screen that should continuously display your media collection.",
+            "The program connects to an Immich server, fetches images and videos, and presents them as a customizable slideshow. You can adjust the order, timing, transition effects, and which albums or tags are shown. The interface runs in a browser, so you can view the slideshow on a PC, tablet, TV, or dedicated kiosk hardware. It does not include any Immich server itself; you need an existing Immich installation to supply the media. The project is open source, free to use, and not affiliated with the official Immich project."
+        ],
+        "icon": {
+            "text": "I",
+            "color": "#334155",
+            "logo": "/assets/icons/immich-kiosk.png?v=ee17c809"
+        },
+        "category": "graphics",
+        "categories": [
+            "graphics"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "GNU Affero General Public License v3.0",
+        "license_family": "copyleft",
+        "license_url": "https://github.com/damongolding/immich-kiosk#license",
+        "official_website": "https://immichkiosk.app",
+        "download_page": "https://github.com/damongolding/immich-kiosk/releases/tag/v0.48.1",
+        "repository_url": "https://github.com/damongolding/immich-kiosk",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/damongolding/immich-kiosk/blob/main/go.mod",
+                "note": "Built with Go 1.27 (Windows 10 or later)."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/damongolding/immich-kiosk/blob/main/go.mod",
+                "note": "Built with Go 1.27 (Windows 10 or later)."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/damongolding/immich-kiosk/blob/main/go.mod",
+                "note": "Built with Go 1.27 (Windows 10 or later)."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/damongolding/immich-kiosk/blob/main/go.mod",
+                "note": "Built with Go 1.27 (Windows 10 or later)."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/damongolding/immich-kiosk/blob/main/go.mod",
+                "note": "Built with Go 1.27 (Windows 10 or later)."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "0.48.1",
+        "release_date": "2026-11-30",
+        "release_url": "https://github.com/damongolding/immich-kiosk/releases/tag/v0.48.1",
+        "primary_download": {
+            "url": "https://github.com/damongolding/immich-kiosk/releases/download/v0.48.1/immich-kiosk_Windows_x86_64.zip",
+            "filename": "immich-kiosk_Windows_x86_64.zip",
+            "size": 10440652,
+            "architecture": "x64",
+            "format": "Portable ZIP"
+        },
+        "download_assets": [
+            {
+                "label": "immich-kiosk_Windows_arm64.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "ARM64",
+                "url": "https://github.com/damongolding/immich-kiosk/releases/download/v0.48.1/immich-kiosk_Windows_arm64.zip",
+                "size": 9596167,
+                "sha256": "f5706f57c64ce64406b8119df26e1630cfce47e5c3198e432067388898c15223"
+            },
+            {
+                "label": "immich-kiosk_Windows_i386.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "x86",
+                "url": "https://github.com/damongolding/immich-kiosk/releases/download/v0.48.1/immich-kiosk_Windows_i386.zip",
+                "size": 10243488,
+                "sha256": "3326cf740af24d9d997189b8cf195dd39a6c86e1bd2106445c0d0f85ea84e453"
+            },
+            {
+                "label": "immich-kiosk_Windows_x86_64.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "x64",
+                "url": "https://github.com/damongolding/immich-kiosk/releases/download/v0.48.1/immich-kiosk_Windows_x86_64.zip",
+                "size": 10440652,
+                "sha256": "4ea257462e410a35015b9d0aeef62f5015693def630ecc7e093c19ae17a0f7cc"
+            }
+        ],
+        "features": [
+            "Connects to an existing Immich server to retrieve photos and videos",
+            "Creates full‑screen slideshows that run in any web browser",
+            "Allows configuration of album selection, display order, and timing",
+            "Supports transition effects and optional captions",
+            "Works on Windows, ARM64, x86 and x64 architectures",
+            "Can be used on TVs, digital picture frames, or any display device"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download Immich Kiosk\" button on this page. Your browser saves immich-kiosk_Windows_x86_64.zip (10.0 MB), usually to your Downloads folder.",
+            "Right-click the downloaded file, choose \"Extract All\", and pick a folder (for example Documents or Desktop).",
+            "Open that folder and double-click the Immich Kiosk program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
+        ],
+        "related_software": [
+            "picasapy",
+            "imagemagick",
+            "hycanvas",
+            "rembrandt",
+            "woohaa3",
+            "ferrumpix",
+            "virtualpaper",
+            "pikado",
+            "sharex",
+            "open-design",
+            "open-photo-ai",
+            "immage"
+        ],
+        "seo_title": "Immich Kiosk Free Download for Windows 10/11",
+        "meta_description": "Download Immich Kiosk free for Windows 10/11. Highly configurable slideshows for displaying Immich assets on browsers and devices.",
+        "canonical_url": "https://codehimblog.github.io/software/immich-kiosk/",
+        "date_added": "2026-12-05",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
         "id": "infinite",
         "name": "Infinite",
         "slug": "infinite",
@@ -22728,10 +23089,10 @@
             "varda",
             "pro-wave",
             "videoskillet",
+            "animathio",
             "pylon-player",
             "reelterminal",
-            "dj-usb-tkit",
-            "openfilm"
+            "dj-usb-tkit"
         ],
         "seo_title": "Infinite Free Download for Windows 10/11",
         "meta_description": "Download Infinite free for Windows 10/11. Infinite is a free, open‑source node‑based audiovisual workstation that lets you create real‑time visuals, music and…",
@@ -23109,10 +23470,10 @@
         ],
         "related_software": [
             "cineflow",
+            "meowsic",
             "openair",
             "skrin",
             "traydio",
-            "meowsic",
             "pylon-player",
             "dj-usb-tkit",
             "frame-player",
@@ -23712,12 +24073,12 @@
             "ferrumpix",
             "formatix",
             "kookapictura",
+            "opentoonz",
             "photoslide",
+            "quickimageviewer",
             "virtualpaper",
             "wynpix",
-            "eyecansee",
-            "sharex",
-            "glide"
+            "sharex"
         ],
         "seo_title": "JXRConverter Free Download for Windows 10/11",
         "meta_description": "Download JXRConverter free for Windows 10/11. HDR image converter that can change between many formats such as JPG, JXR, JXL, PNG, AVIF and supports HDR featur…",
@@ -24144,8 +24505,8 @@
             "nik-rev-patchy",
             "basemind",
             "axe",
-            "ecu-studio-ai",
             "jenv",
+            "ecu-studio-ai",
             "bravebot",
             "picard",
             "kjarni",
@@ -24329,8 +24690,8 @@
             "clamav",
             "7-zip",
             "sherlock",
-            "vulnlog",
             "nox",
+            "vulnlog",
             "lodeline",
             "pyas",
             "gunwall"
@@ -24689,7 +25050,7 @@
             "apkstart",
             "paths-a-command-line-app-to-manage-path-environment",
             "perdanga11",
-            "rust-hover-preview"
+            "havne"
         ],
         "seo_title": "KeySwitch Free Download for Windows 10/11",
         "meta_description": "Download KeySwitch free for Windows 10/11. KeySwitch automatically corrects text typed in the wrong keyboard layout and switches the layout for you, working lo…",
@@ -24948,9 +25309,9 @@
             "wireless-device-battery-monitor",
             "per-monitor-taskbar",
             "winrust",
+            "ai-boot-animations",
             "imemodepersistence",
-            "cuktech-ultra-tray",
-            "oled-engine"
+            "cuktech-ultra-tray"
         ],
         "seo_title": "Kiro Free Download for Windows 10/11",
         "meta_description": "Download Kiro free for Windows 10/11. Kiro replaces the Windows taskbar with a customizable notch and dock, adds seasonal themes, an AI assistant, calendar int…",
@@ -25319,10 +25680,10 @@
             "immage",
             "photoslide",
             "picasapy",
+            "quickimageviewer",
             "rembrandt",
             "virtualpaper",
-            "greycard",
-            "imagemagick"
+            "greycard"
         ],
         "seo_title": "Kooka Pictura Free Download for Windows 10/11",
         "meta_description": "Download Kooka Pictura free for Windows 10/11. Kooka Pictura is a layered photo editor that can open and save Photoshop PSD/PSB files and supports many common…",
@@ -25560,8 +25921,8 @@
             "chameleonultragui",
             "winrust",
             "havne",
-            "kiro",
             "astraeus",
+            "kiro",
             "mouse-point-viewer",
             "rust-hover-preview",
             "capsblock"
@@ -25701,9 +26062,9 @@
             "pymusicplayer",
             "skrin",
             "vlc-portable",
-            "frame-player",
             "melodex-music",
             "meowsic",
+            "frame-player",
             "mpv-animejanai"
         ],
         "seo_title": "L-MPV Free Download for Windows 10/11",
@@ -25979,14 +26340,14 @@
             "ferrumpix",
             "photoslide",
             "picasapy",
+            "quickimageviewer",
             "rembrandt",
             "greycard",
-            "lightcraft",
             "rawmakase",
+            "lightcraft",
             "lightzone",
             "vitrine",
-            "immage",
-            "compositor-windows"
+            "immage"
         ],
         "seo_title": "Lap Free Download for Windows",
         "meta_description": "Download Lap free for Windows. An offline-first photo manager for large local libraries",
@@ -26712,7 +27073,7 @@
             "rawmakase",
             "rembrandt",
             "vitrine",
-            "lap"
+            "greycard"
         ],
         "seo_title": "LightCraft Free Download for Windows",
         "meta_description": "Download LightCraft free for Windows. An open-source non‑destructive photo editor written from scratch in pure Rust.",
@@ -27354,8 +27715,8 @@
             "jvedionext",
             "shellbat",
             "filee",
-            "warpinator-windows",
             "dupe-clear",
+            "warpinator-windows",
             "parquetviewer",
             "ttk-file-explorer",
             "file-converter-pro"
@@ -28025,12 +28386,12 @@
             "flac-verifier",
             "meeting-media-manager",
             "omnimux-client",
+            "animathio",
             "openfilm",
             "reelterminal",
             "scarlet",
             "skrin",
-            "videolow",
-            "weftcut"
+            "videolow"
         ],
         "seo_title": "LosslessCut Free Download for Windows",
         "meta_description": "Download LosslessCut free for Windows. A fast, lossless video and audio editor that trims, cuts, merges and remuxes media without re‑encoding.",
@@ -29104,8 +29465,8 @@
             "pdf-manage",
             "kanzonaspdf",
             "clipline",
-            "deckcraft",
             "dart-pdf",
+            "deckcraft",
             "prysm-folder",
             "klinechartquant",
             "murmure",
@@ -30051,8 +30412,8 @@
             "ornata",
             "sakura",
             "schreibzeug",
-            "papilot",
-            "plannotator-tui"
+            "plannotator-tui",
+            "papilot"
         ],
         "seo_title": "md-viewer Free Download for Windows 10/11",
         "meta_description": "Download md-viewer free for Windows 10/11. A fast, lightweight markdown viewer that supports LaTeX math, mermaid diagrams, syntax highlighting and tabbed brows…",
@@ -30836,11 +31197,11 @@
             "Add your music folders and start listening."
         ],
         "related_software": [
+            "iptvnator",
             "melodex-music",
             "pylon-player",
             "pymusicplayer",
             "yue2-studio",
-            "iptvnator",
             "aurora",
             "dj-usb-tkit",
             "fooyin",
@@ -31236,7 +31597,7 @@
             "waves",
             "zclip",
             "vlc-portable",
-            "waveflow"
+            "traydio"
         ],
         "seo_title": "MiniDisc Manager Free Download for Windows 10/11",
         "meta_description": "Download MiniDisc Manager free for Windows 10/11. Software utility to manage Hi‑MD and standard MiniDisc recorders over USB.",
@@ -31487,8 +31848,8 @@
             "scriber",
             "noobot",
             "ipa-pilotdredd",
-            "codecast",
-            "plannotator"
+            "plannotator",
+            "codecast"
         ],
         "seo_title": "models Free Download for Windows 10/11",
         "meta_description": "Download models free for Windows 10/11. A terminal user interface and command‑line tool for browsing AI models, benchmarks, coding agents and provider status i…",
@@ -33491,8 +33852,8 @@
             "beaver-notes",
             "schreibzeug",
             "aiworkdeck",
-            "kanzonaspdf",
             "markeron",
+            "kanzonaspdf",
             "gamma",
             "deskbox",
             "docbank",
@@ -33884,15 +34245,15 @@
             "atomeye",
             "compositor-windows",
             "eyecansee",
-            "glide",
             "virtualpaper",
+            "glide",
             "wynpix",
             "ferrumpix",
             "rawmakase",
             "photosplice",
             "rembrandt",
-            "aztek",
-            "greycard"
+            "quickimageviewer",
+            "aztek"
         ],
         "seo_title": "napari Free Download for Windows 10/11",
         "meta_description": "Download napari free for Windows 10/11. A fast, interactive, multi‑dimensional image viewer for scientific images on Windows.",
@@ -34051,10 +34412,10 @@
             "varda",
             "videoskillet",
             "auto-editor",
-            "telescope",
             "filmcraft",
-            "capcut-pro-pc-hangul-watermark-ko",
-            "live-mixer"
+            "telescope",
+            "live-mixer",
+            "capcut-pro-pc-hangul-watermark-ko"
         ],
         "seo_title": "Natron Free Download for Windows 10/11",
         "meta_description": "Download Natron free for Windows 10/11. Natron is a free, open‑source video compositing program that lets you create visual effects and motion graphics using a…",
@@ -35172,9 +35533,9 @@
         "related_software": [
             "safe-anything",
             "vulnlog",
+            "hydradragonantivirus",
             "lodeline",
             "perspectivegraph",
-            "hydradragonantivirus",
             "pyas",
             "sherlock",
             "gunwall",
@@ -35298,12 +35659,12 @@
         "related_software": [
             "snap-tray",
             "snapsharp",
-            "atomeye",
             "blink",
             "ferrumpix",
             "imagemagick",
             "sharex",
             "snow-shot",
+            "atomeye",
             "virtualpaper",
             "dabblecad",
             "picasapy",
@@ -35418,8 +35779,8 @@
         "related_software": [
             "meeting-media-manager",
             "obs-studio",
-            "dmrstudio",
             "bananasplit",
+            "dmrstudio",
             "raea",
             "ai-music-studio",
             "omnimux-client",
@@ -35802,12 +36163,12 @@
             "lossless-cut",
             "obs-studio",
             "torqwave",
+            "animathio",
             "clipmint",
             "cutlass",
             "live-mixer",
             "openfilm",
-            "reelterminal",
-            "yue2-studio"
+            "reelterminal"
         ],
         "seo_title": "OmniMux Free Download for Windows 10/11",
         "meta_description": "Download OmniMux free for Windows 10/11. OmniMux is an open‑source desktop AI video studio that lets you generate and edit e‑commerce and short‑form videos loc…",
@@ -35932,8 +36293,8 @@
             "cutlass",
             "altered-audio-editor",
             "screenbox",
-            "godwinmix",
             "bananasplit",
+            "godwinmix",
             "videoskillet",
             "ws-scrcpy-web"
         ],
@@ -36203,9 +36564,9 @@
             "chroma-app",
             "photocraft-companion",
             "picasapy",
-            "eyecansee",
             "lightzone",
             "rawmakase",
+            "eyecansee",
             "greycard",
             "compositor-windows",
             "ferrumpix",
@@ -36750,8 +37111,8 @@
             "glyph",
             "homurareader",
             "sakura",
-            "plannotator-tui",
             "shumai",
+            "plannotator-tui",
             "pi-desktop"
         ],
         "seo_title": "OpenCompare Free Download for Windows 10/11",
@@ -37113,18 +37474,18 @@
             "Use the built‑in chat or command line to ask an AI agent to create a film, then edit it in Studio."
         ],
         "related_software": [
+            "animathio",
             "cutlass",
             "reelterminal",
             "webp-converter",
             "weftcut",
             "yue2-studio",
-            "scarlet",
             "ai-music-studio",
             "auto-editor",
             "lossless-cut",
             "omnimux-client",
             "raea",
-            "zclip"
+            "scarlet"
         ],
         "seo_title": "OpenFilm Free Download for Windows",
         "meta_description": "Download OpenFilm free for Windows. An open‑source AI video agent that lets a coding agent generate videos and provides a local editor to modify the results.",
@@ -37231,11 +37592,11 @@
             "Open that folder and double-click the OpenSourceToolkit.NET program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
         ],
         "related_software": [
-            "scriber",
             "vibe-seller",
+            "scriber",
             "clipline",
-            "lightroom-mcp",
             "kantor",
+            "lightroom-mcp",
             "kanzonaspdf",
             "shumai",
             "opinionlens",
@@ -37248,6 +37609,118 @@
         "meta_description": "Download OpenSourceToolkit.NET free for Windows 10/11. A collection of more than 40 small utilities for text, file, security, networking, and hardware tasks, a…",
         "canonical_url": "https://codehimblog.github.io/software/opensourcetoolkit-net/",
         "date_added": "2026-12-04",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
+        "id": "opentoonz",
+        "name": "OpenToonz",
+        "slug": "opentoonz",
+        "summary": "OpenToonz is a free 2D animation creation program with professional features.",
+        "description": [
+            "OpenToonz provides tools for drawing, painting, and animating 2D graphics. It is suitable for hobbyists, students, and professionals who want to create cartoons or motion graphics on Windows.",
+            "OpenToonz is a full‑featured 2D animation software originally based on the Toonz Studio Ghibli version. It includes a range of drawing and painting tools, timeline and xsheet management, effects, and support for vector and raster images. The program is free to use and can be modified under a BSD‑style license for most of its code. It offers features such as brush customization, fill and tape tools, screentones, and geometric shape creation, making it useful for both simple sketches and complex animated projects. Community support is available through forums and issue trackers."
+        ],
+        "icon": {
+            "text": "O",
+            "color": "#0F766E",
+            "logo": "/assets/icons/opentoonz.png?v=f98e0fd8"
+        },
+        "category": "graphics",
+        "categories": [
+            "graphics"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": false,
+        "license": "",
+        "license_family": null,
+        "license_url": null,
+        "official_website": "https://opentoonz.github.io/",
+        "download_page": "https://github.com/opentoonz/opentoonz/releases/tag/v1.8.0",
+        "repository_url": "https://github.com/opentoonz/opentoonz",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/opentoonz/opentoonz/releases/tag/v1.8.0",
+                "note": "Current Windows download."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/opentoonz/opentoonz/releases/tag/v1.8.0",
+                "note": "Current Windows download."
+            },
+            "windows-8-1": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-8": {
+                "status": "unknown",
+                "verified": false
+            },
+            "windows-7": {
+                "status": "unknown",
+                "verified": false
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "1.8.0",
+        "release_date": "2026-06-19",
+        "release_url": "https://github.com/opentoonz/opentoonz/releases/tag/v1.8.0",
+        "primary_download": {
+            "url": "https://github.com/opentoonz/opentoonz/releases/download/v1.8.0/OpenToonzSetup.exe",
+            "filename": "OpenToonzSetup.exe",
+            "size": 59788942,
+            "architecture": null,
+            "format": "EXE installer"
+        },
+        "download_assets": [
+            {
+                "label": "OpenToonzSetup.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": null,
+                "url": "https://github.com/opentoonz/opentoonz/releases/download/v1.8.0/OpenToonzSetup.exe",
+                "size": 59788942,
+                "sha256": "bd678a03d2725522346bf5a055a7bc44ded6537957efb0026bfd875d3ac061d0"
+            }
+        ],
+        "features": [
+            "Draw and paint frames with customizable brushes",
+            "Use timeline (Xsheet) to organize animation sequences",
+            "Apply fill, tape, and screentone effects",
+            "Create geometric shapes and straight lines with angle snapping",
+            "Manage colors with a color model viewer and style options",
+            "Import and export image sequences and video formats",
+            "Work with both raster and vector layers",
+            "Access community forums for help and tips"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download OpenToonz\" button on this page. Your browser saves OpenToonzSetup.exe (57.0 MB), usually to your Downloads folder.",
+            "Open the downloaded file and follow the setup steps. Windows may ask for permission to make changes; click Yes.",
+            "When setup finishes, start OpenToonz from the Start menu or the desktop shortcut."
+        ],
+        "related_software": [
+            "benchup",
+            "draw",
+            "effectcraft",
+            "kookapictura",
+            "patchy",
+            "pikado",
+            "procraft",
+            "tooncraft",
+            "woohaa3",
+            "jxrconverter",
+            "lightzone",
+            "vtracer"
+        ],
+        "seo_title": "OpenToonz Free Download for Windows 10/11",
+        "meta_description": "Download OpenToonz free for Windows 10/11. OpenToonz is a free 2D animation creation program with professional features.",
+        "canonical_url": "https://codehimblog.github.io/software/opentoonz/",
+        "date_added": "2026-12-05",
         "last_verified_at": null,
         "verification_status": "partial"
     },
@@ -38110,8 +38583,8 @@
         "related_software": [
             "ai-session-viewer",
             "brovan",
-            "buildbuddy",
             "posthog",
+            "buildbuddy",
             "ariec60870",
             "beekeeper-studio",
             "pgedge-postgres-mcp",
@@ -38360,8 +38833,8 @@
             "community-patch-dll",
             "re-b-u-n-s",
             "rtx-fg-manager",
-            "starluxe",
             "ed-unofficial-patch",
+            "starluxe",
             "moonward",
             "smoovplay",
             "rubylight",
@@ -38499,8 +38972,8 @@
             "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
         ],
         "related_software": [
-            "rawmakase",
             "hycanvas",
+            "rawmakase",
             "solidcraft",
             "vitrine",
             "greycard",
@@ -38626,6 +39099,7 @@
             "When setup finishes, start PaperDuet from the Start menu or the desktop shortcut."
         ],
         "related_software": [
+            "aula",
             "dart-pdf",
             "gamma",
             "homurareader",
@@ -38634,7 +39108,6 @@
             "schreibzeug",
             "tizumark-markdown-editor",
             "yomitomo",
-            "aula",
             "pdf-manage",
             "typewhisper-win",
             "shumai"
@@ -38771,8 +39244,8 @@
             "pdf-manage",
             "schreibzeug",
             "lime",
-            "markdown-explorer",
-            "plannotator-tui"
+            "plannotator-tui",
+            "markdown-explorer"
         ],
         "seo_title": "Papilot Free Download for Windows 10/11",
         "meta_description": "Download Papilot free for Windows 10/11. An AI‑powered LaTeX editor that lets you work directly on the PDF, annotate changes, review edits, and sync with Overl…",
@@ -39348,9 +39821,9 @@
             "ferrumpix",
             "immage",
             "kookapictura",
+            "opentoonz",
             "photoslide",
-            "woohaa3",
-            "rawmakase"
+            "woohaa3"
         ],
         "seo_title": "Patchy Image Editor Free Download for Windows 10/11",
         "meta_description": "Download Patchy Image Editor free for Windows 10/11. An open‑source image editor that aims for Photoshop‑compatible PSD handling and familiar Photoshop‑style w…",
@@ -39945,8 +40418,8 @@
             "paradesk",
             "win-top",
             "cuktech-ultra-tray",
-            "smoothscroll",
             "oled-engine",
+            "smoothscroll",
             "minidock",
             "dmm-tools"
         ],
@@ -40750,8 +41223,8 @@
             "hycanvas",
             "vitrine",
             "snap-tray",
-            "picasapy",
-            "woohaa3"
+            "woohaa3",
+            "picasapy"
         ],
         "seo_title": "PhotoCraft Companion Free Download for Windows 10/11",
         "meta_description": "Download PhotoCraft Companion free for Windows 10/11. An extensible companion for the PhotoCraft graphics editor that adds AI-powered tools, a floating tool pa…",
@@ -40873,10 +41346,10 @@
             "kookapictura",
             "lap",
             "picasapy",
+            "quickimageviewer",
             "rembrandt",
             "greycard",
-            "imagemagick",
-            "patchy"
+            "imagemagick"
         ],
         "seo_title": "PhotoSlide Free Download for Windows 10",
         "meta_description": "Download PhotoSlide free for Windows 10. PhotoSlide is a simple photo management and editing program with a modern JavaFX interface, aimed at users who need ba…",
@@ -41120,8 +41593,8 @@
             "plannotator",
             "shumai",
             "yomitomo",
-            "opinionlens",
             "codecast",
+            "opinionlens",
             "docbank",
             "askimo",
             "multica",
@@ -41509,14 +41982,14 @@
             "eyecansee",
             "ferrumpix",
             "immage",
+            "immich-kiosk",
             "kookapictura",
             "lap",
             "photoslide",
             "rembrandt",
             "greycard",
             "imagemagick",
-            "lightcraft",
-            "photocraft"
+            "lightcraft"
         ],
         "seo_title": "PicasaPy Free Download for Windows",
         "meta_description": "Download PicasaPy free for Windows. PicasaPy is a free, open‑source photo manager and editor for Windows that works with the same .picasa.ini format as the ori…",
@@ -41650,8 +42123,8 @@
             "ferrumpix",
             "immage",
             "kookapictura",
-            "picasapy",
-            "rawmakase"
+            "opentoonz",
+            "picasapy"
         ],
         "seo_title": "Pikado Free Download for Windows 10/11",
         "meta_description": "Download Pikado free for Windows 10/11. A free, open‑source browser‑based raster and vector image editor that works like Photoshop, with layers, masks, filters…",
@@ -42448,8 +42921,8 @@
             "3ds2apple",
             "rubylight",
             "foundation-sunshine",
-            "ed-unofficial-patch",
             "moonlight-web",
+            "ed-unofficial-patch",
             "optiscaler",
             "steamtools",
             "rtx-fg-manager",
@@ -42591,10 +43064,10 @@
             "nagi",
             "pro-wave",
             "torqwave",
+            "animathio",
             "bananasplit",
             "pymusicplayer",
-            "flac-verifier",
-            "varda"
+            "flac-verifier"
         ],
         "seo_title": "Polyphone Free Download for Windows",
         "meta_description": "Download Polyphone free for Windows. A free and open-source soundfont editor for creating, editing, and playing musical instrument soundfonts.",
@@ -42721,13 +43194,13 @@
             "greycard",
             "rigby2d",
             "rawmakase",
+            "tooncraft",
             "open-design",
             "vitrine",
             "open-photo-ai",
-            "imagemagick",
             "napari",
-            "solidcraft",
-            "photosplice"
+            "imagemagick",
+            "solidcraft"
         ],
         "seo_title": "PoseStudio Free Download for Windows 10/11",
         "meta_description": "Download PoseStudio free for Windows 10/11. PoseStudio is an open‑source platform for creating, posing, animating and rendering 3D characters and scenes.",
@@ -42832,10 +43305,10 @@
             "otel-desktop-viewer",
             "condr",
             "basemind",
-            "bravebot",
             "hertzon",
-            "buildbuddy",
+            "bravebot",
             "electerm",
+            "buildbuddy",
             "deepseek-harness-desktop",
             "aemc",
             "dcc-mcp-core"
@@ -43237,14 +43710,14 @@
             "patchy",
             "photocraft",
             "pikado",
+            "tooncraft",
             "aztek",
             "compositor-windows",
             "ferrumpix",
             "kookapictura",
             "lightzone",
-            "sculptforge",
-            "immage",
-            "wynpix"
+            "opentoonz",
+            "sculptforge"
         ],
         "seo_title": "ProCraft Free Download for Windows 10/11",
         "meta_description": "Download ProCraft free for Windows 10/11. ProCraft is an open‑source painting program for Windows that offers pressure‑sensitive brushes, layers, adjustments,…",
@@ -43830,6 +44303,7 @@
             "When setup finishes, start Pylon Player from the Start menu or the desktop shortcut."
         ],
         "related_software": [
+            "animathio",
             "melodex-music",
             "meowsic",
             "onlym",
@@ -43840,8 +44314,7 @@
             "yue2-studio",
             "af-media-bar",
             "iptvnator",
-            "any-to-any-py",
-            "aurora"
+            "any-to-any-py"
         ],
         "seo_title": "Pylon Player Free Download for Windows",
         "meta_description": "Download Pylon Player free for Windows. A media player built on VLC that offers a calm interface, music library, subtitle timing tools and visual customization…",
@@ -43954,8 +44427,8 @@
             "pylon-player",
             "skrin",
             "traydio",
-            "yue2-studio",
             "vlc-portable",
+            "yue2-studio",
             "ai-music-studio",
             "altered-audio-editor",
             "aurora",
@@ -44127,8 +44600,8 @@
             "virtualdesktopswitcher",
             "wireless-device-battery-monitor",
             "autoos",
-            "cliptyper",
             "peripheralbatterymonitor",
+            "cliptyper",
             "fly-island",
             "cleanzo"
         ],
@@ -44521,6 +44994,133 @@
         "verification_status": "partial"
     },
     {
+        "id": "quickimageviewer",
+        "name": "QuickImageViewer",
+        "slug": "quickimageviewer",
+        "summary": "A fast, portable image viewer for Windows that supports many modern image formats without installing anything.",
+        "description": [
+            "QuickImageViewer is a lightweight, single‑exe program that lets you open and browse photos quickly. It uses GPU acceleration for smooth performance and does not install services or collect telemetry.",
+            "The viewer can display HEIC, AVIF, JPEG XL, WebP, SVG and raw camera files. It runs directly from the executable, so you can keep it on a USB stick and use it on any PC. A culling mode lets you keep or reject pictures with one keystroke, moving rejected files only after you confirm. The program can also share its window over a local network and works with an optional Android companion that turns a phone into a remote control, a second screen, or a photo frame driven by the PC."
+        ],
+        "icon": {
+            "text": "Q",
+            "color": "#2563EB",
+            "logo": "/assets/icons/quickimageviewer.png?v=981c92e2"
+        },
+        "category": "graphics",
+        "categories": [
+            "graphics"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "GNU Affero General Public License v3.0",
+        "license_family": "copyleft",
+        "license_url": "https://github.com/icyhoty2k/QuickImageViewer#license",
+        "official_website": "https://icyhoty2k.github.io/QuickImageViewer/",
+        "download_page": "https://github.com/icyhoty2k/QuickImageViewer/releases/tag/v3.2.0.452",
+        "repository_url": "https://github.com/icyhoty2k/QuickImageViewer",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/icyhoty2k/QuickImageViewer#readme",
+                "note": "The README name it as the minimum."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/icyhoty2k/QuickImageViewer#readme",
+                "note": "Named in the README."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/icyhoty2k/QuickImageViewer#readme",
+                "note": "The README name it as the minimum."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/icyhoty2k/QuickImageViewer#readme",
+                "note": "The README name it as the minimum."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/icyhoty2k/QuickImageViewer#readme",
+                "note": "The README name it as the minimum."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "3.2.0.452",
+        "release_date": "2026-10-10",
+        "release_url": "https://github.com/icyhoty2k/QuickImageViewer/releases/tag/v3.2.0.452",
+        "primary_download": {
+            "url": "https://github.com/icyhoty2k/QuickImageViewer/releases/download/v3.2.0.452/QuickImageViewer-LegacyCPU.exe",
+            "filename": "QuickImageViewer-LegacyCPU.exe",
+            "size": 10242048,
+            "architecture": null,
+            "format": "EXE (type not confirmed)"
+        },
+        "download_assets": [
+            {
+                "label": "QuickImageViewer-LegacyCPU.exe",
+                "format": "EXE (type not confirmed)",
+                "kind": "installer",
+                "architecture": null,
+                "url": "https://github.com/icyhoty2k/QuickImageViewer/releases/download/v3.2.0.452/QuickImageViewer-LegacyCPU.exe",
+                "size": 10242048,
+                "sha256": "8f80e3eb8ab535aa45e0daf2851fbcf0e57739b5d1769d1f8ce54f8386827886"
+            },
+            {
+                "label": "QuickImageViewer.exe",
+                "format": "EXE (type not confirmed)",
+                "kind": "installer",
+                "architecture": null,
+                "url": "https://github.com/icyhoty2k/QuickImageViewer/releases/download/v3.2.0.452/QuickImageViewer.exe",
+                "size": 10262528,
+                "sha256": "852f10effe6a99c96b73efd1720c56749c8aaa659c7057da72f9d833aa0e5cd4"
+            }
+        ],
+        "features": [
+            "Opens a wide range of modern image formats including HEIC, AVIF, JPEG XL, WebP, SVG and raw camera files.",
+            "Runs from a single portable EXE with no installer or background services.",
+            "Uses GPU acceleration for fast, smooth browsing.",
+            "Culling mode lets you keep or reject photos with a single keystroke, moving files only after you confirm.",
+            "Can mirror the viewer window to other PCs on the same network.",
+            "Works with a free Android app that acts as a remote, second screen, or photo frame.",
+            "All settings are stored locally and do not require an internet connection.",
+            "No telemetry or data collection."
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download QuickImageViewer\" button on this page. Your browser saves QuickImageViewer-LegacyCPU.exe (9.8 MB), usually to your Downloads folder.",
+            "Double-click the downloaded file to start QuickImageViewer. It runs without installation; if Windows shows a security prompt, check that the file came from this page before you continue.",
+            "Optional: move the file to a folder of its own (for example Documents\\QuickImageViewer) so it is easy to find next time."
+        ],
+        "related_software": [
+            "eyecansee",
+            "ferrumpix",
+            "formatix",
+            "glide",
+            "kookapictura",
+            "lap",
+            "photoslide",
+            "hsmuse",
+            "vitrine",
+            "wynpix",
+            "jxrconverter",
+            "greycard"
+        ],
+        "seo_title": "QuickImageViewer Free Download for Windows 10/11",
+        "meta_description": "Download QuickImageViewer free for Windows 10/11. A fast, portable image viewer for Windows that supports many modern image formats without installing anything.",
+        "canonical_url": "https://codehimblog.github.io/software/quickimageviewer/",
+        "date_added": "2026-12-05",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
         "id": "quiesce",
         "name": "Quiesce",
         "slug": "quiesce",
@@ -44764,10 +45364,10 @@
             "pi-rust",
             "sfp",
             "sheprd",
+            "basemind",
             "axe",
             "bravebot",
-            "hangar",
-            "ignis"
+            "hangar"
         ],
         "seo_title": "Qwen Code Free Download for Windows 10/11",
         "meta_description": "Download Qwen Code free for Windows 10/11. An open-source AI coding agent that can be used from the terminal, desktop app, IDEs, browsers and chat integrations.",
@@ -44897,7 +45497,7 @@
             "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
         ],
         "related_software": [
-            "altered-audio-editor",
+            "animathio",
             "cutlass",
             "dmrstudio",
             "infinite",
@@ -44906,7 +45506,7 @@
             "openfilm",
             "reelterminal",
             "varda",
-            "clipmint",
+            "altered-audio-editor",
             "amber",
             "auto-editor"
         ],
@@ -45007,6 +45607,7 @@
             "When setup finishes, start Raiden Video Ripper from the Start menu or the desktop shortcut."
         ],
         "related_software": [
+            "animathio",
             "cutlass",
             "hotclip",
             "reelterminal",
@@ -45017,8 +45618,7 @@
             "zclip",
             "lossless-cut",
             "raea",
-            "agentshot",
-            "clipmint"
+            "agentshot"
         ],
         "seo_title": "Raiden Video Ripper Free Download for Windows 10/11",
         "meta_description": "Download Raiden Video Ripper free for Windows 10/11. A simple Windows program for trimming videos and converting them to MP4, GIF, WebM or MP3 formats.",
@@ -45296,8 +45896,8 @@
             "community-patch-dll",
             "moonlight-web",
             "rust-dos",
-            "ed-unofficial-patch",
             "moonlight-qt",
+            "ed-unofficial-patch",
             "starluxe",
             "oxidizebot"
         ],
@@ -45620,8 +46220,8 @@
             "webp-converter",
             "mpv-animejanai",
             "vlc-rpc",
-            "lossless-cut",
             "meeting-media-manager",
+            "lossless-cut",
             "agentshot",
             "varda",
             "cutlass",
@@ -45750,6 +46350,7 @@
             "Export the video when editing is complete"
         ],
         "related_software": [
+            "animathio",
             "clipmint",
             "cutlass",
             "openfilm",
@@ -45757,7 +46358,6 @@
             "agentshot",
             "altered-audio-editor",
             "auto-editor",
-            "dmrstudio",
             "ffmpeg-gui-editor-windows",
             "frame-player",
             "hotclip",
@@ -46259,17 +46859,17 @@
         ],
         "related_software": [
             "effectcraft",
+            "tooncraft",
             "aztek",
             "chroma-app",
             "posestudio",
             "photocraft",
-            "procraft",
             "sculptforge",
+            "procraft",
             "open-design",
             "ferrumpix",
-            "imagemagick",
             "vitrine",
-            "hycanvas"
+            "imagemagick"
         ],
         "seo_title": "Rigby2D Free Download for Windows",
         "meta_description": "Download Rigby2D free for Windows. Open‑source 2D skeletal animation editor for creating and exporting animations for games and film.",
@@ -46621,8 +47221,8 @@
             "Optional: move the file to a folder of its own (for example Documents\\RTX-FG-Manager) so it is easy to find next time."
         ],
         "related_software": [
-            "smoovplay",
             "windows-dlss-fsr-xess-manager",
+            "smoovplay",
             "optiscaler",
             "windows-game-mod-manager",
             "ed-unofficial-patch",
@@ -47528,18 +48128,18 @@
             "When setup finishes, start Scarlet from the Start menu or the desktop shortcut."
         ],
         "related_software": [
+            "animathio",
             "clipmint",
             "cutlass",
             "reelterminal",
             "weftcut",
-            "openfilm",
             "agentshot",
             "altered-audio-editor",
             "auto-editor",
             "lossless-cut",
             "zclip",
-            "hotclip",
-            "capcut-pro-pc-hangul-watermark-ko"
+            "openfilm",
+            "hotclip"
         ],
         "seo_title": "Scarlet Free Download for Windows",
         "meta_description": "Download Scarlet free for Windows. Scarlet is an open-source AI video editor for macOS, Windows and Linux.",
@@ -47929,8 +48529,8 @@
             "lossless-cut",
             "live-mixer",
             "flac-verifier",
-            "webp-converter",
-            "pymusicplayer"
+            "pymusicplayer",
+            "webp-converter"
         ],
         "seo_title": "ScreenRecorder Free Download for Windows 10",
         "meta_description": "Download ScreenRecorder free for Windows 10. A simple program that records your screen and audio.",
@@ -48486,13 +49086,13 @@
             "draw",
             "rigby2d",
             "alicevision",
+            "opentoonz",
+            "tooncraft",
             "freeshape",
             "dabblecad",
             "photocraft-companion",
             "kookapictura",
-            "aseprite-dmi",
-            "rembrandt",
-            "hsmuse"
+            "aseprite-dmi"
         ],
         "seo_title": "SculptForge Free Download for Windows 10/11",
         "meta_description": "Download SculptForge free for Windows 10/11. Free, open‑source 3D sculpting software with brushes, symmetry, AI‑generated brushes and export options for game p…",
@@ -49964,8 +50564,8 @@
         ],
         "related_software": [
             "openbot",
-            "docbank",
             "kanzonaspdf",
+            "docbank",
             "hms-cpap",
             "homurareader",
             "dart-pdf",
@@ -50221,8 +50821,8 @@
             "rtx-fg-manager",
             "optiscaler",
             "rubylight",
-            "foundation-sunshine",
             "moonward",
+            "foundation-sunshine",
             "moonlight-web",
             "steamtools",
             "moonlight-qt",
@@ -50469,9 +51069,9 @@
             "hycanvas",
             "virtualpaper",
             "eyecansee",
-            "photoslide",
             "vtracer",
-            "imagemagick"
+            "photoslide",
+            "tooncraft"
         ],
         "seo_title": "SnapSharp Free Download for Windows 10/11",
         "meta_description": "Download SnapSharp free for Windows 10/11. SnapSharp is a Windows tool for taking screenshots, annotating them, performing OCR, translating text, removing back…",
@@ -51116,10 +51716,10 @@
             "pancakeslicer",
             "effectcraft",
             "aztek",
+            "opentoonz",
             "procraft",
             "dabblecad",
-            "rigby2d",
-            "posestudio"
+            "rigby2d"
         ],
         "seo_title": "SolidCraft Free Download for Windows 10/11",
         "meta_description": "Download SolidCraft free for Windows 10/11. SolidCraft is an open‑source parametric 3D CAD application written in Rust, allowing you to sketch, constrain, extr…",
@@ -52053,10 +52653,10 @@
             "azr",
             "nut",
             "lastwallpaper",
+            "ai-boot-animations",
             "win-top",
             "peripheralbatterymonitor",
-            "paradesk",
-            "rust-hover-preview"
+            "paradesk"
         ],
         "seo_title": "Sucrose Free Download for Windows",
         "meta_description": "Download Sucrose free for Windows. Sucrose is an open‑source wallpaper engine that lets you run interactive, media‑responsive wallpapers on your desktop.",
@@ -52314,16 +52914,16 @@
         "related_software": [
             "godwinmix",
             "plugcam",
-            "varda",
             "ws-scrcpy-web",
+            "varda",
             "natron",
             "amber",
             "ffmpeg-gui-editor-windows",
             "hotclip",
             "overtonium",
-            "weftcut",
             "pymusicplayer",
-            "mibeenvr"
+            "weftcut",
+            "onion-board"
         ],
         "seo_title": "Telescope Free Download for Windows 10/11",
         "meta_description": "Download Telescope free for Windows 10/11. Turns an Android phone into a webcam for Windows, supporting all lenses and offering manual camera controls, backgro…",
@@ -52945,6 +53545,152 @@
         "verification_status": "partial"
     },
     {
+        "id": "tooncraft",
+        "name": "ToonCraft",
+        "slug": "tooncraft",
+        "summary": "ToonCraft is a free, open‑source 2D animation program for Windows that lets you draw frame‑by‑frame, use onion skinning, add keyframes, bones, cameras and export movies.",
+        "description": [
+            "ToonCraft provides a complete set of tools for creating hand‑drawn animations on Windows. It uses its own Rust engine with a GPU renderer and offers a familiar drawing interface with layers, brushes, symbols and bone rigging.",
+            "The program is designed for artists who want to produce 2D animations without needing commercial software. You can draw pixel or vector artwork, organize frames on a timeline, and preview the animation with onion skinning. Keyframes let you animate position, scale, rotation, opacity and other properties, each with custom easing curves. Symbols let you reuse animated clips, while a bone system lets you rig characters and pose them frame by frame. A camera layer supports parallax effects. The app includes 48 brushes, a brush editor, and can import brushes from many common formats. Finished projects can be exported as video files."
+        ],
+        "icon": {
+            "text": "T",
+            "color": "#BE123C",
+            "logo": "/assets/icons/tooncraft.png?v=9a036008"
+        },
+        "category": "graphics",
+        "categories": [
+            "graphics"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "Apache License 2.0",
+        "license_family": "permissive",
+        "license_url": "https://github.com/bearcraft-studios/tooncraft#license",
+        "official_website": null,
+        "download_page": "https://github.com/bearcraft-studios/tooncraft/releases/tag/v0.0.1-beta",
+        "repository_url": "https://github.com/bearcraft-studios/tooncraft",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/bearcraft-studios/tooncraft/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/bearcraft-studios/tooncraft/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-8-1": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/bearcraft-studios/tooncraft/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/bearcraft-studios/tooncraft/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            },
+            "windows-7": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/bearcraft-studios/tooncraft/blob/main/Cargo.toml",
+                "note": "Built with Rust (Windows 10 or later)."
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "0.0.1-beta",
+        "release_date": "2026-12-04",
+        "release_url": "https://github.com/bearcraft-studios/tooncraft/releases/tag/v0.0.1-beta",
+        "primary_download": {
+            "url": "https://github.com/bearcraft-studios/tooncraft/releases/download/v0.0.1-beta/tooncraft-0.0.1-beta-windows-x64.msi",
+            "filename": "tooncraft-0.0.1-beta-windows-x64.msi",
+            "size": 15814656,
+            "architecture": "x64",
+            "format": "MSI installer"
+        },
+        "download_assets": [
+            {
+                "label": "tooncraft-0.0.1-beta-windows-arm64.msi",
+                "format": "MSI installer",
+                "kind": "installer",
+                "architecture": "ARM64",
+                "url": "https://github.com/bearcraft-studios/tooncraft/releases/download/v0.0.1-beta/tooncraft-0.0.1-beta-windows-arm64.msi",
+                "size": 11890688,
+                "sha256": "0459d292e0f49bbc8a14a9b4a220e699cc031ad0e5ef5cf4686354f2b244db2b"
+            },
+            {
+                "label": "tooncraft-0.0.1-beta-windows-x64.msi",
+                "format": "MSI installer",
+                "kind": "installer",
+                "architecture": "x64",
+                "url": "https://github.com/bearcraft-studios/tooncraft/releases/download/v0.0.1-beta/tooncraft-0.0.1-beta-windows-x64.msi",
+                "size": 15814656,
+                "sha256": "5b503dcf318bc4a20f93432222884fb4989f3f6276f2dea2179735cfaf9df477"
+            },
+            {
+                "label": "tooncraft-0.0.1-beta-windows-arm64-portable.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "ARM64",
+                "url": "https://github.com/bearcraft-studios/tooncraft/releases/download/v0.0.1-beta/tooncraft-0.0.1-beta-windows-arm64-portable.zip",
+                "size": 15677284,
+                "sha256": "5bf69a0c701c066a7e84e2cb43eee681a46198409b939eb773931a22b9bdbb9d"
+            },
+            {
+                "label": "tooncraft-0.0.1-beta-windows-x64-portable.zip",
+                "format": "Portable ZIP",
+                "kind": "portable",
+                "architecture": "x64",
+                "url": "https://github.com/bearcraft-studios/tooncraft/releases/download/v0.0.1-beta/tooncraft-0.0.1-beta-windows-x64-portable.zip",
+                "size": 20664715,
+                "sha256": "9bb8e316477431387e5070308675a6ff5c950aa6732214696e4949260d04e8b3"
+            }
+        ],
+        "features": [
+            "Draw frame‑by‑frame animation with onion skinning",
+            "Add keyframes for position, scale, rotation, opacity and more",
+            "Use symbols to reuse animated clips across the project",
+            "Rig characters with bones and inverse‑kinematic chains",
+            "Include a camera layer for parallax and scene moves",
+            "Access 48 built‑in brushes and edit brush settings",
+            "Import brushes from popular file formats",
+            "Export the final animation as a video file"
+        ],
+        "requirements": [],
+        "installation_instructions": [
+            "Click the \"Download ToonCraft\" button on this page. Your browser saves tooncraft-0.0.1-beta-windows-x64.msi (15.1 MB), usually to your Downloads folder.",
+            "Double-click the downloaded .msi file and follow the setup steps.",
+            "When setup finishes, start ToonCraft from the Start menu.",
+            "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
+        ],
+        "related_software": [
+            "draw",
+            "effectcraft",
+            "procraft",
+            "rigby2d",
+            "aztek",
+            "opentoonz",
+            "virtualpaper",
+            "compositor-windows",
+            "posestudio",
+            "ba-click-fx-desktop",
+            "alicevision",
+            "snapsharp"
+        ],
+        "seo_title": "ToonCraft Free Download for Windows 10/11",
+        "meta_description": "Download ToonCraft free for Windows 10/11. ToonCraft is a free, open‑source 2D animation program for Windows that lets you draw frame‑by‑frame, use onion skinn…",
+        "canonical_url": "https://codehimblog.github.io/software/tooncraft/",
+        "date_added": "2026-12-05",
+        "last_verified_at": null,
+        "verification_status": "partial"
+    },
+    {
         "id": "torqwave",
         "name": "Torqwave",
         "slug": "torqwave",
@@ -53194,8 +53940,8 @@
             "phiola",
             "waves",
             "skrin",
-            "waveflow",
             "frame-player",
+            "waveflow",
             "minidisc-manager",
             "nagi",
             "obs-studio"
@@ -53546,8 +54292,8 @@
             "lime",
             "orca",
             "multica",
-            "openworkbuddy",
-            "macro"
+            "macro",
+            "openworkbuddy"
         ],
         "seo_title": "TurboLLM Free Download for Windows 10/11",
         "meta_description": "Download TurboLLM free for Windows 10/11. Run any local LLM engine, auto‑tuned to your GPU with a polished web UI and OpenAI/Anthropic‑compatible API.",
@@ -53673,11 +54419,11 @@
             "zyro-optimizer",
             "autoos",
             "grclean",
-            "file2startup",
             "ima-menu",
+            "file2startup",
             "deeptools",
-            "cleanwin",
-            "fly-island"
+            "fly-island",
+            "cleanwin"
         ],
         "seo_title": "TweakHub Free Download for Windows 11",
         "meta_description": "Download TweakHub free for Windows 11. A portable control center for Windows that lets you add tweaks, scripts and favorites and run them from a USB stick.",
@@ -54309,8 +55055,8 @@
             "winutil-cn",
             "cleanzo",
             "fly-island",
-            "rid-uninstaller",
             "battery-hub",
+            "rid-uninstaller",
             "grclean",
             "pc-toolkit-pro",
             "appgroup",
@@ -54435,8 +55181,8 @@
         "related_software": [
             "ferrumpix",
             "photosplice",
-            "glide",
             "rembrandt",
+            "glide",
             "eyecansee",
             "immage",
             "lap",
@@ -54444,7 +55190,7 @@
             "wynpix",
             "photoslide",
             "snow-shot",
-            "ntscreenshot"
+            "quickimageviewer"
         ],
         "seo_title": "Upscayl Free Download for Windows 10/11",
         "meta_description": "Download Upscayl free for Windows 10/11. Free and open‑source AI image upscaler for Windows.",
@@ -54883,8 +55629,8 @@
             "aerozoom",
             "mousex-absolute-mouse-control",
             "winutil-cn",
-            "winstow",
-            "yukios"
+            "yukios",
+            "winstow"
         ],
         "seo_title": "Vantage Display Manager Free Download for Windows 10/11",
         "meta_description": "Download Vantage Display Manager free for Windows 10/11. Save and switch complete display setups—including layout, resolution, refresh rate, HDR, scaling and c…",
@@ -54991,6 +55737,7 @@
             "Open that folder and double-click the Varda program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
         ],
         "related_software": [
+            "animathio",
             "cutlass",
             "godwinmix",
             "live-mixer",
@@ -55001,8 +55748,7 @@
             "natron",
             "raea",
             "polyphone",
-            "telescope",
-            "bananasplit"
+            "telescope"
         ],
         "seo_title": "Varda Free Download for Windows 10/11",
         "meta_description": "Download Varda free for Windows 10/11. An open source VJ and visual performance tool for creating and mixing live video, graphics, and effects.",
@@ -55355,8 +56101,8 @@
             "natron",
             "obs-studio",
             "weftcut",
-            "zclip",
             "reelterminal",
+            "zclip",
             "ffmpeg-gui-editor-windows",
             "onion-board"
         ],
@@ -55590,14 +56336,14 @@
             "ba-click-fx-desktop",
             "open-design",
             "snow-shot",
+            "tooncraft",
             "napari",
             "imagemagick",
-            "effectcraft",
-            "blink",
             "compositor-windows",
             "jxrconverter",
-            "ntscreenshot",
-            "glide"
+            "blink",
+            "effectcraft",
+            "ntscreenshot"
         ],
         "seo_title": "VirtualPaper Free Download for Windows 10/11",
         "meta_description": "Download VirtualPaper free for Windows 10/11. VirtualPaper is a free, open‑source wallpaper application for Windows that lets you use images, videos, GIFs and…",
@@ -55862,8 +56608,8 @@
             "photocraft",
             "picasapy",
             "pikado",
-            "rembrandt",
-            "compositor-windows"
+            "quickimageviewer",
+            "rembrandt"
         ],
         "seo_title": "Vitrine Free Download for Windows 10/11",
         "meta_description": "Download Vitrine free for Windows 10/11. A free, non‑destructive RAW photo editor for Windows that uses GPU acceleration and AI tools for upscaling and motion…",
@@ -56265,8 +57011,8 @@
             "cineflow",
             "onlym",
             "pylon-player",
-            "skrin",
             "pymusicplayer",
+            "skrin",
             "aurora",
             "dj-usb-tkit",
             "fooyin",
@@ -56642,6 +57388,7 @@
             "benchup",
             "hsmuse",
             "dabblecad",
+            "quickimageviewer",
             "eyecansee",
             "blink",
             "ba-click-fx-desktop",
@@ -56649,8 +57396,7 @@
             "napari",
             "snapsharp",
             "compositor-windows",
-            "immage",
-            "rembrandt"
+            "immage"
         ],
         "seo_title": "VNboards Free Download for Windows 10/11",
         "meta_description": "Download VNboards free for Windows 10/11. A visual tool for phone and laptop repair technicians that shows PCB board layouts, net connections, component names…",
@@ -56763,8 +57509,8 @@
             "frun",
             "loudr",
             "scribe",
-            "capslock",
             "murmure",
+            "capslock",
             "phonebox",
             "winshun",
             "quickdictate",
@@ -56909,13 +57655,13 @@
             "ferrumpix",
             "jxrconverter",
             "rembrandt",
+            "opentoonz",
             "greycard",
             "picasapy",
             "formatix",
             "immage",
             "wynpix",
-            "snap-tray",
-            "patchy"
+            "snap-tray"
         ],
         "seo_title": "VTracer Free Download for Windows 10/11",
         "meta_description": "Download VTracer free for Windows 10/11. Raster to Vector Graphics Converter",
@@ -57161,8 +57907,8 @@
             "filee",
             "ai-psd-thumbnails",
             "linkunzip",
-            "jvedionext",
             "new-7z",
+            "jvedionext",
             "7-zip",
             "icloud-photos-downloader",
             "libresvip",
@@ -57307,8 +58053,8 @@
             "optiscaler",
             "ed-unofficial-patch",
             "windows-game-mod-manager",
-            "rtx-fg-manager",
             "rubylight",
+            "rtx-fg-manager",
             "smoovplay",
             "foundation-sunshine",
             "sims3-apexradiance",
@@ -57664,6 +58410,7 @@
             "Optional: move the file to a folder of its own (for example Documents\\WebP Converter) so it is easy to find next time."
         ],
         "related_software": [
+            "animathio",
             "live-mixer",
             "openfilm",
             "pylon-player",
@@ -57674,8 +58421,7 @@
             "real-video-enhancer",
             "videolow",
             "varda",
-            "meeting-media-manager",
-            "godwinmix"
+            "meeting-media-manager"
         ],
         "seo_title": "WebP Converter Free Download for Windows 10/11",
         "meta_description": "Download WebP Converter free for Windows 10/11. Convert animated WebP images to video formats such as MP4, MKV, WebM, or GIF on Windows.",
@@ -57784,6 +58530,7 @@
             "Start editing videos manually or let an AI agent drive the editor."
         ],
         "related_software": [
+            "animathio",
             "cutlass",
             "filmcraft",
             "openfilm",
@@ -57794,8 +58541,7 @@
             "altered-audio-editor",
             "amber",
             "mibeenvr",
-            "reelterminal",
-            "capcut-pro-pc-hangul-watermark-ko"
+            "reelterminal"
         ],
         "seo_title": "WeftCut Free Download for Windows",
         "meta_description": "Download WeftCut free for Windows. Free, open-source AI‑driven video editor that lets an AI agent control the timeline just like a human user.",
@@ -57921,8 +58667,8 @@
             "pc-toolkit-pro",
             "battery-hub",
             "fluentcontrol",
-            "diskshaper",
             "batterydock",
+            "diskshaper",
             "wireless-device-battery-monitor",
             "havne",
             "cleanwin"
@@ -58916,8 +59662,8 @@
             "cleanpano",
             "grclean",
             "kiro",
-            "winutil-cn",
             "bleachbit",
+            "winutil-cn",
             "azr",
             "cleanzo"
         ],
@@ -59221,8 +59967,8 @@
             "file2startup",
             "rid-uninstaller",
             "paths-a-command-line-app-to-manage-path-environment",
-            "autorunmanager",
             "virtualdesktopswitcher",
+            "autorunmanager",
             "grclean"
         ],
         "seo_title": "Winstow Free Download for Windows 10/11",
@@ -59461,10 +60207,10 @@
             "islet",
             "minidock",
             "kiro",
-            "pmca-re-reloaded",
             "cuktech-ultra-tray",
             "peripheralbatterymonitor",
             "xr-gate",
+            "pmca-re-reloaded",
             "per-monitor-taskbar"
         ],
         "seo_title": "Wireless Device Battery Monitor Free Download for Windows 10/11",
@@ -59578,12 +60324,12 @@
             "hsmuse",
             "hycanvas",
             "jxrconverter",
+            "opentoonz",
             "sculptforge",
             "pikado",
             "patchy",
             "glide",
-            "chroma-app",
-            "snow-shot"
+            "chroma-app"
         ],
         "seo_title": "WooHaa3 Free Download for Windows 10/11",
         "meta_description": "Download WooHaa3 free for Windows 10/11. WooHaa3 is a canvas‑style multimedia creation workspace that lets you combine text, images, audio, video and 3D assets…",
@@ -60099,12 +60845,12 @@
             "glide",
             "immage",
             "kookapictura",
+            "quickimageviewer",
             "greycard",
             "imagemagick",
             "lightcraft",
             "napari",
-            "photosplice",
-            "procraft"
+            "photosplice"
         ],
         "seo_title": "Wynpix Free Download for Windows 10/11",
         "meta_description": "Download Wynpix free for Windows 10/11. A fast, GPU‑accelerated image viewer for Windows that supports modern formats, AI upscaling, HDR tone‑mapping and a bat…",
@@ -61372,6 +62118,7 @@
             "When setup finishes, start zClip from the Start menu or the desktop shortcut."
         ],
         "related_software": [
+            "animathio",
             "clipmint",
             "cutlass",
             "reelterminal",
@@ -61382,8 +62129,7 @@
             "agentshot",
             "altered-audio-editor",
             "auto-editor",
-            "ffmpeg-gui-editor-windows",
-            "lossless-cut"
+            "ffmpeg-gui-editor-windows"
         ],
         "seo_title": "zClip Free Download for Windows 10/11",
         "meta_description": "Download zClip free for Windows 10/11. A local, offline Windows video editor that lets you cut, join and export videos without subscriptions or uploading files.",
