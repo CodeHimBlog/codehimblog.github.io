@@ -123,10 +123,62 @@
           '</article>';
       };
 
-      var run = function () {
+      // 30 results per page; the page number is kept in the address (?page=2) so Back and shared links work.
+      var PER = 30;
+      var page = Math.max(1, parseInt(params.get('page'), 10) || 1);
+      var list = [];
+      var pagerEl = document.createElement('nav');
+      pagerEl.className = 'pager';
+      pagerEl.setAttribute('aria-label', 'Search results pages');
+      results.parentNode.insertBefore(pagerEl, results.nextSibling);
+      var PREV = '<svg class="icon icon-xs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg>';
+      var NEXT = '<svg class="icon icon-xs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>';
+
+      var query = function (n) {
+        var next = new URLSearchParams();
+        Object.keys(fields).forEach(function (k) { if (fields[k].value) next.set(k, fields[k].value); });
+        if (n > 1) next.set('page', String(n));
+        var qs = next.toString();
+        return location.pathname + (qs ? '?' + qs : '');
+      };
+
+      var pagerHtml = function (total) {
+        if (total < 2) return '';
+        var link = function (n, html, attrs) { return '<a href="' + esc(query(n)) + '" data-page="' + n + '"' + (attrs || '') + '>' + html + '</a>'; };
+        var h = page > 1 ? link(page - 1, PREV + 'Previous', ' rel="prev"') : '<span class="pager-off" aria-hidden="true">' + PREV + 'Previous</span>';
+        var show = [1, page - 1, page, page + 1, total].filter(function (n, i, a) { return n >= 1 && n <= total && a.indexOf(n) === i; }).sort(function (a, b) { return a - b; });
+        var last = 0;
+        show.forEach(function (n) {
+          if (n - last > 1) h += '<span class="pager-gap" aria-hidden="true">…</span>';
+          h += n === page ? '<span aria-current="page"><span class="sr-only">Page </span>' + n + '</span>' : link(n, String(n), ' aria-label="Page ' + n + '"');
+          last = n;
+        });
+        h += page < total ? link(page + 1, 'Next' + NEXT, ' rel="next"') : '<span class="pager-off" aria-hidden="true">Next' + NEXT + '</span>';
+        return h;
+      };
+
+      var render = function () {
+        var total = Math.max(1, Math.ceil(list.length / PER));
+        if (page > total) page = total;
+        var from = (page - 1) * PER;
+        var shown = list.slice(from, from + PER);
+        results.innerHTML = shown.map(function (r) { return card(r.s); }).join('');
+        pagerEl.innerHTML = pagerHtml(total);
+        pagerEl.hidden = total < 2;
+        var q = fields.q.value.trim();
+        if (list.length) {
+          status.textContent = list.length + (list.length === 1 ? ' application' : ' applications') + (q ? ' found for “' + q + '”' : ' match your filters')
+            + (total > 1 ? ' · showing ' + (from + 1) + '–' + (from + shown.length) + ' (page ' + page + ' of ' + total + ')' : '');
+        } else {
+          status.innerHTML = 'No applications found' + (q ? ' for “' + esc(q) + '”' : '') + '. Try fewer words, or <a href="/software/" class="font-semibold text-blue-700 hover:underline">browse all software</a>.';
+        }
+        history.replaceState(null, '', query(page));
+      };
+
+      var run = function (keepPage) {
         var words = tokens(fields.q.value);
         var os = fields.os.value, cat = fields.category.value, lic = fields.license.value, type = fields.type.value;
-        var list = software.map(function (s) { return { s: s, score: score(s, words) }; })
+        list = software.map(function (s) { return { s: s, score: score(s, words) }; })
           .filter(function (r) {
             var s = r.s;
             if (!r.score) return false;
@@ -137,25 +189,24 @@
             return true;
           })
           .sort(function (a, b) { return b.score - a.score || a.s.name.localeCompare(b.s.name); });
-
-        results.innerHTML = list.map(function (r) { return card(r.s); }).join('');
-        var q = fields.q.value.trim();
-        if (list.length) {
-          status.textContent = list.length + (list.length === 1 ? ' application' : ' applications') + (q ? ' found for “' + q + '”' : ' match your filters');
-        } else {
-          status.innerHTML = 'No applications found' + (q ? ' for “' + esc(q) + '”' : '') + '. Try fewer words, or <a href="/software/" class="font-semibold text-blue-700 hover:underline">browse all software</a>.';
-        }
-        var next = new URLSearchParams();
-        Object.keys(fields).forEach(function (k) { if (fields[k].value) next.set(k, fields[k].value); });
-        var qs = next.toString();
-        history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
+        if (keepPage !== true) page = 1;   // new search or filter: back to the first page
+        render();
       };
+
+      pagerEl.addEventListener('click', function (e) {
+        var a = e.target.closest('a[data-page]');
+        if (!a) return;
+        e.preventDefault();
+        page = parseInt(a.getAttribute('data-page'), 10) || 1;
+        render();
+        status.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
 
       searchForm.addEventListener('submit', function (e) { e.preventDefault(); run(); });
       searchForm.addEventListener('change', run);
       var timer;
       fields.q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 150); });
-      run();
+      run(true);
     }).catch(function () {
       status.innerHTML = 'Search is unavailable right now. <a href="/software/" class="font-semibold text-blue-700 hover:underline">Browse all software</a> instead.';
     });
