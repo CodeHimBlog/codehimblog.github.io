@@ -548,14 +548,14 @@
             "winutil-cn",
             "fluentcleaner",
             "peripheralbatterymonitor",
+            "cairoshell",
             "kws-x1-standalone-rs",
             "winrust",
             "pmca-re-reloaded",
             "cleanpano",
             "ai-boot-animations",
             "luciddesk",
-            "rid-uninstaller",
-            "kiro"
+            "rid-uninstaller"
         ],
         "seo_title": "Adobe AVX2 Patch Free Download for Windows 10/11",
         "meta_description": "Download Adobe AVX2 Patch free for Windows 10/11. A lightweight tool that modifies Adobe installer files so they can be installed on computers whose CPUs lack…",
@@ -1188,8 +1188,8 @@
             "autorunmanager",
             "sucrose",
             "per-monitor-taskbar",
-            "astraeus",
             "mousex-absolute-mouse-control",
+            "astraeus",
             "ampup",
             "minidock",
             "winutil-cn",
@@ -1314,8 +1314,8 @@
             "phonebox",
             "turbollm",
             "youboard",
-            "codex-desktop-usage-monitor-windows",
             "scriber",
+            "codex-desktop-usage-monitor-windows",
             "deskbox",
             "tizumark-markdown-editor",
             "models",
@@ -1957,7 +1957,7 @@
             "hsmuse",
             "photocraft-companion",
             "jxrconverter",
-            "ferrumpix"
+            "woohaa3"
         ],
         "seo_title": "AliceVision Free Download for Windows 10/11",
         "meta_description": "Download AliceVision free for Windows 10/11. A photogrammetric computer vision framework that provides algorithms for 3D reconstruction and camera tracking.",
@@ -5017,16 +5017,16 @@
         "related_software": [
             "imemodepersistence",
             "keyswitch",
-            "lastwallpaper",
             "claude-account-switcher",
+            "lastwallpaper",
             "batterydock",
             "ampup",
             "fluentcontrol",
             "azr",
             "rid-uninstaller",
+            "cairoshell",
             "cuktech-ultra-tray",
-            "per-monitor-taskbar",
-            "yukios"
+            "per-monitor-taskbar"
         ],
         "seo_title": "Auto Dark Mode Free Download for Windows 10/11",
         "meta_description": "Download Auto Dark Mode free for Windows 10/11. Automatically switches Windows between light and dark themes based on time, sunrise/sunset, ambient light and o…",
@@ -6011,6 +6011,7 @@
         "related_software": [
             "astraeus",
             "batterydock",
+            "cairoshell",
             "fly-island",
             "islet",
             "kiro",
@@ -6019,8 +6020,7 @@
             "winutil-cn",
             "wireless-device-battery-monitor",
             "yukios",
-            "aerozoom",
-            "deskx-wallpaper-engine"
+            "aerozoom"
         ],
         "seo_title": "Azr Free Download for Windows 10/11",
         "meta_description": "Download Azr free for Windows 10/11. Azr adds a glass‑style Dock, Dynamic Island, menu bar, quick controls and desktop widgets to customize the Windows desktop.",
@@ -8451,8 +8451,8 @@
             "otel-desktop-viewer",
             "condr",
             "hudo",
-            "pgedge-postgres-mcp",
             "detent",
+            "pgedge-postgres-mcp",
             "tiny-rf-simulator",
             "jenv",
             "posthog",
@@ -8467,6 +8467,144 @@
         "date_added": "2026-12-04",
         "last_verified_at": null,
         "verification_status": "partial"
+    },
+    {
+        "id": "cairoshell",
+        "name": "Cairo",
+        "slug": "cairoshell",
+        "summary": "A customizable, intuitive desktop environment that replaces the standard Windows interface.",
+        "description": [
+            "Cairo provides a new desktop experience for Windows users. It replaces the default taskbar and start menu with a more flexible layout, aiming to improve productivity and visual appeal.",
+            "Cairo is an open‑source desktop environment designed to give Windows a fresh look and more control over how windows, taskbars, and menus behave. It offers a modern taskbar, a searchable start menu, and options to arrange icons and windows in ways that suit individual workflows. The project focuses on stability and performance while allowing users to personalize the desktop without needing additional software.",
+            "The environment includes features such as a dynamic taskbar that can hide or show labels, a customizable start menu with search, and support for multiple monitors. Users can adjust hotkeys, change the appearance of icons, and configure how windows are grouped. Cairo aims to be a lightweight alternative that integrates smoothly with the existing Windows system."
+        ],
+        "icon": {
+            "text": "C",
+            "color": "#B45309",
+            "logo": "/assets/icons/cairoshell.png?v=0be51a7d"
+        },
+        "category": "system-utilities",
+        "categories": [
+            "system-utilities"
+        ],
+        "keywords": [],
+        "is_free": true,
+        "is_open_source": true,
+        "license": "Apache License 2.0",
+        "license_family": "permissive",
+        "license_url": "https://github.com/cairoshell/cairoshell#license",
+        "official_website": "http://cairodesktop.com/",
+        "download_page": "https://github.com/cairoshell/cairoshell/releases/tag/v0.4.434",
+        "repository_url": "https://github.com/cairoshell/cairoshell",
+        "supported_operating_systems": {
+            "windows-11": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/cairoshell/cairoshell#readme",
+                "note": "Stated in the project README: “Windows 7 SP1, Windows 8.1, Windows 10, or Windows 11”"
+            },
+            "windows-10": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/cairoshell/cairoshell#readme",
+                "note": "Stated in the project README: “Windows 7 SP1, Windows 8.1, Windows 10, or Windows 11”"
+            },
+            "windows-8-1": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/cairoshell/cairoshell#readme",
+                "note": "Stated in the project README: “Windows 7 SP1, Windows 8.1, Windows 10, or Windows 11”"
+            },
+            "windows-8": {
+                "status": "not_supported",
+                "verified": true,
+                "source": "https://github.com/cairoshell/cairoshell/blob/master/Cairo%20Desktop/Cairo%20Desktop/Cairo%20Desktop.csproj",
+                "note": ".NET 10 needs Windows 10 or later."
+            },
+            "windows-7": {
+                "status": "supported",
+                "verified": true,
+                "source": "https://github.com/cairoshell/cairoshell#readme",
+                "note": "Stated in the project README: “Windows 7 SP1, Windows 8.1, Windows 10, or Windows 11”"
+            }
+        },
+        "supported_architectures": [],
+        "latest_version": "0.4.434",
+        "release_date": "2025-11-12",
+        "release_url": "https://github.com/cairoshell/cairoshell/releases/tag/v0.4.434",
+        "primary_download": {
+            "url": "https://github.com/cairoshell/cairoshell/releases/download/v0.4.434/CairoSetup_64bit.exe",
+            "filename": "CairoSetup_64bit.exe",
+            "size": 83031074,
+            "architecture": null,
+            "format": "EXE installer"
+        },
+        "download_assets": [
+            {
+                "label": "CairoSetup_32bit.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": "x86",
+                "url": "https://github.com/cairoshell/cairoshell/releases/download/v0.4.434/CairoSetup_32bit.exe",
+                "size": 75949738,
+                "sha256": "483ac0d69dbae4d96c6a74a27b6b9faa1e40e3c1c016fd9022edfa4509b9d94c"
+            },
+            {
+                "label": "CairoSetup_64bit.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": null,
+                "url": "https://github.com/cairoshell/cairoshell/releases/download/v0.4.434/CairoSetup_64bit.exe",
+                "size": 83031074,
+                "sha256": "dc22970c3b80af4298aab1a664f0785fcef906adb0eb897a14d814916d0625c5"
+            },
+            {
+                "label": "CairoSetup_ARM64.exe",
+                "format": "EXE installer",
+                "kind": "installer",
+                "architecture": "ARM64",
+                "url": "https://github.com/cairoshell/cairoshell/releases/download/v0.4.434/CairoSetup_ARM64.exe",
+                "size": 76313427,
+                "sha256": "aa5675d6cb94d84e5777daf24705572479c7812ff4fb319f8325799143165e5d"
+            }
+        ],
+        "features": [
+            "Replaces the default taskbar with a configurable one",
+            "Provides a searchable start menu with customizable shortcuts",
+            "Supports multiple monitors and places menus on the monitor where the mouse is",
+            "Allows hotkeys to open menus on the current screen",
+            "Offers options to hide task labels, adjust button sizes, and change taskbar modes",
+            "Includes settings to control desktop icon placement and DPI handling",
+            "Lets users personalize the look and behavior of the desktop environment"
+        ],
+        "requirements": [
+            "Windows 7 SP1, Windows 8.1, Windows 10, or Windows 11"
+        ],
+        "installation_instructions": [
+            "Click the \"Download Cairo\" button on this page. Your browser saves CairoSetup_64bit.exe (79.2 MB), usually to your Downloads folder.",
+            "Open the downloaded file and follow the setup steps. Windows may ask for permission to make changes; click Yes.",
+            "When setup finishes, start Cairo from the Start menu or the desktop shortcut."
+        ],
+        "related_software": [
+            "azr",
+            "kiro",
+            "paradesk",
+            "fluentcontrol",
+            "yukios",
+            "winrust",
+            "virtualdesktopswitcher",
+            "paths-a-command-line-app-to-manage-path-environment",
+            "whatsmyspeed",
+            "properdim",
+            "kws-x1-standalone-rs",
+            "battery-hub"
+        ],
+        "seo_title": "Cairo Free Download for Windows 7/8.1/10/11",
+        "meta_description": "Download Cairo free for Windows 7/8.1/10/11. A customizable, intuitive desktop environment that replaces the standard Windows interface.",
+        "canonical_url": "https://codehimblog.github.io/software/cairoshell/",
+        "date_added": "2026-12-07",
+        "last_verified_at": "2026-12-07",
+        "verification_status": "verified"
     },
     {
         "id": "calibremcp",
@@ -9335,7 +9473,7 @@
             "vlc-win10smtc",
             "waves",
             "clipmint",
-            "varda"
+            "af-media-bar"
         ],
         "seo_title": "CineFlow Free Download for Windows 10/11",
         "meta_description": "Download CineFlow free for Windows 10/11. CineFlow is a desktop application that recommends movies and TV shows, lets you search and browse content, and plays…",
@@ -10940,8 +11078,8 @@
             "muslimtify",
             "schreibzeug",
             "timetrack",
-            "vibe-seller",
             "winshun",
+            "vibe-seller",
             "phonebox",
             "ornata",
             "pdfshow",
@@ -12725,14 +12863,14 @@
             "phonebox",
             "yomitomo",
             "ailimits",
-            "gamma",
             "prysm-folder",
+            "gamma",
             "ornata",
             "pdf-manage",
             "sleek",
             "lime",
             "clipline",
-            "horosa-web-app-comprehensively-improved-windows"
+            "spacewave"
         ],
         "seo_title": "DeskBox Free Download for Windows 10/11",
         "meta_description": "Download DeskBox free for Windows 10/11. DeskBox is a free, open‑source Windows desktop organizer that lets you place file, folder, todo, note, weather and mus…",
@@ -12996,8 +13134,8 @@
             "ima-menu",
             "battery-hub",
             "rust-hover-preview",
-            "deeptools",
-            "mousex-absolute-mouse-control"
+            "mousex-absolute-mouse-control",
+            "deeptools"
         ],
         "seo_title": "DeskX Wallpaper Engine Free Download for Windows 10",
         "meta_description": "Download DeskX Wallpaper Engine free for Windows 10. A lightweight Windows utility that lets you set images, GIFs, videos, or HTML pages as live wallpapers and…",
@@ -14000,10 +14138,10 @@
             "youboard",
             "markleaf",
             "winshun",
+            "hms-cpap",
             "aiworkdeck",
             "clipboard-history-manager-windows",
-            "kanzonaspdf",
-            "macro"
+            "kanzonaspdf"
         ],
         "seo_title": "Docbank Free Download for Windows 10/11",
         "meta_description": "Download Docbank free for Windows 10/11. Docbank is an open‑source local document vault that stores PDFs, images, text files and other records, makes their tex…",
@@ -17491,6 +17629,7 @@
         "related_software": [
             "ampup",
             "astraeus",
+            "cairoshell",
             "fly-island",
             "properdim",
             "aerozoom",
@@ -17499,8 +17638,7 @@
             "yukios",
             "oled-engine",
             "virtualdesktopswitcher",
-            "azr",
-            "deeptools"
+            "azr"
         ],
         "seo_title": "FluentControl Free Download for Windows 10/11",
         "meta_description": "Download FluentControl free for Windows 10/11. A Windows tool that lets you control monitor brightness, contrast, color settings, input source, system volume,…",
@@ -17897,10 +18035,10 @@
             "quickimageviewer",
             "hsmuse",
             "wynpix",
-            "chroma-app",
             "compositor-windows",
             "jxrconverter",
             "lightzone",
+            "chroma-app",
             "eyecansee",
             "vtracer"
         ],
@@ -18029,8 +18167,8 @@
             "smoovplay",
             "re-b-u-n-s",
             "raceiq",
-            "dkr-r",
             "steamtools",
+            "dkr-r",
             "optiscaler",
             "rust-dos",
             "3ds2apple",
@@ -18954,11 +19092,11 @@
             "schreibzeug",
             "codecast",
             "dart-pdf",
-            "multica",
             "paperduet",
             "papilot",
             "plannotator-tui",
             "yomitomo",
+            "multica",
             "spacewave",
             "markeron"
         ],
@@ -20688,8 +20826,8 @@
             "pc-toolkit-pro",
             "deeptools",
             "win-top",
-            "battery-hub",
             "cleanzo",
+            "battery-hub",
             "cleanwin",
             "rid-uninstaller",
             "quiesce",
@@ -21193,9 +21331,9 @@
         "related_software": [
             "winshun",
             "yomitomo",
+            "docbank",
             "quadband-card-studio",
             "vibe-seller",
-            "docbank",
             "opinionlens",
             "mcat",
             "scriber",
@@ -22173,8 +22311,8 @@
             "draw",
             "open-design",
             "woohaa3",
-            "compositor-windows",
             "pancakeslicer",
+            "compositor-windows",
             "immich-kiosk"
         ],
         "seo_title": "HyCanvas Free Download for Windows 10/11",
@@ -24228,8 +24366,8 @@
             "freedevtools",
             "gandi3",
             "axe",
-            "buildbuddy",
             "aemc",
+            "buildbuddy",
             "detent"
         ],
         "seo_title": "Jenv Free Download for Windows",
@@ -25803,6 +25941,7 @@
         "related_software": [
             "fly-island",
             "azr",
+            "cairoshell",
             "islet",
             "minidock",
             "whatsmyspeed",
@@ -25811,8 +25950,7 @@
             "per-monitor-taskbar",
             "winrust",
             "ai-boot-animations",
-            "imemodepersistence",
-            "cuktech-ultra-tray"
+            "imemodepersistence"
         ],
         "seo_title": "Kiro Free Download for Windows 10/11",
         "meta_description": "Download Kiro free for Windows 10/11. Kiro replaces the Windows taskbar with a customizable notch and dock, adds seasonal themes, an AI assistant, calendar int…",
@@ -26432,11 +26570,11 @@
             "chameleonultragui",
             "winrust",
             "havne",
-            "kiro",
+            "cairoshell",
             "astraeus",
+            "kiro",
             "mouse-point-viewer",
-            "rust-hover-preview",
-            "capsblock"
+            "rust-hover-preview"
         ],
         "seo_title": "Kws X1 Standalone Rs Free Download for Windows 10/11",
         "meta_description": "Download Kws X1 Standalone Rs free for Windows 10/11. Open‑source firmware and flashing tool for the KOWSI KWS‑X1 and UT01C USB‑C power meters, allowing you to…",
@@ -29761,8 +29899,8 @@
             "weftcut",
             "iptvnator",
             "videoskillet",
-            "meeting-media-manager",
-            "cineflow"
+            "cineflow",
+            "meeting-media-manager"
         ],
         "seo_title": "Magical Mixing Console Free Download for Windows 10/11",
         "meta_description": "Download Magical Mixing Console free for Windows 10/11. Free open‑source application that lets you control Behringer X Air, Midas M Air, X32 and M32 digital mi…",
@@ -33298,16 +33436,16 @@
         "related_software": [
             "virtualdesktopswitcher",
             "astraeus",
-            "aerozoom",
             "per-monitor-taskbar",
+            "aerozoom",
             "cuktech-ultra-tray",
             "imemodepersistence",
             "kws-x1-standalone-rs",
             "mousex-absolute-mouse-control",
             "fluentcontrol",
-            "paradesk",
             "islet",
-            "deskx-wallpaper-engine"
+            "deskx-wallpaper-engine",
+            "paradesk"
         ],
         "seo_title": "Mouse Point Viewer Free Download for Windows",
         "meta_description": "Download Mouse Point Viewer free for Windows. A desktop application that displays mouse coordinates relative to any window visible on the screen.",
@@ -33414,8 +33552,8 @@
             "virtualdesktopswitcher",
             "per-monitor-taskbar",
             "smoothscroll",
-            "aerozoom",
             "imemodepersistence",
+            "aerozoom",
             "cleanwin",
             "rust-hover-preview",
             "tweakhub",
@@ -33832,7 +33970,6 @@
         "related_software": [
             "codecast",
             "enzo",
-            "gamma",
             "lime",
             "logisheets",
             "macro",
@@ -33840,6 +33977,7 @@
             "orca",
             "plannotator",
             "plannotator-tui",
+            "gamma",
             "noobot",
             "pi-desktop"
         ],
@@ -35537,8 +35675,8 @@
             "linkunzip",
             "nanazip",
             "7-zip",
-            "ai-psd-thumbnails",
             "filee",
+            "ai-psd-thumbnails",
             "curio",
             "file-converter-pro",
             "shellbat",
@@ -36671,9 +36809,9 @@
             "astraeus",
             "deskx-wallpaper-engine",
             "paradesk",
-            "properdim",
             "smoothscroll",
             "vantagedisplaymanager",
+            "properdim",
             "per-monitor-taskbar",
             "fluentcontrol",
             "kiro",
@@ -38213,8 +38351,8 @@
             "Open that folder and double-click the OpenSourceToolkit.NET program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
         ],
         "related_software": [
-            "vibe-seller",
             "scriber",
+            "vibe-seller",
             "clipline",
             "kantor",
             "lightroom-mcp",
@@ -39593,8 +39731,8 @@
             "Prefer not to install anything? Download the portable version from the download table above, extract it and run the program from that folder."
         ],
         "related_software": [
-            "rawmakase",
             "hycanvas",
+            "rawmakase",
             "solidcraft",
             "vitrine",
             "greycard",
@@ -39997,6 +40135,7 @@
             "Use **Reattach** to bring back a hidden desktop, or **Hide / Quit** to preserve its apps."
         ],
         "related_software": [
+            "cairoshell",
             "havne",
             "deeptools",
             "oled-engine",
@@ -40007,8 +40146,7 @@
             "mousex-absolute-mouse-control",
             "virtualdesktopswitcher",
             "peripheralbatterymonitor",
-            "nut",
-            "pc-toolkit-pro"
+            "nut"
         ],
         "seo_title": "ParaDesk Free Download for Windows 7/8/8.1/10/11",
         "meta_description": "Download ParaDesk free for Windows 7/8/8.1/10/11. ParaDesk lets you run a second Windows desktop on another monitor with its own mouse, keyboard and optional i…",
@@ -40566,11 +40704,11 @@
             "quiesce",
             "cleanwin",
             "dmm-tools",
+            "cairoshell",
             "installerclean",
             "cleanpano",
             "grclean",
-            "windows-optimize-harden-debloat-gui",
-            "multronwcleaner"
+            "windows-optimize-harden-debloat-gui"
         ],
         "seo_title": "PATHS Free Download for Windows 7/8/8.1/10/11",
         "meta_description": "Download PATHS free for Windows 7/8/8.1/10/11. Command-line app to add, remove or clean the PATH and PATHEXT environment variables on Windows.",
@@ -40923,9 +41061,9 @@
             "mousex-absolute-mouse-control",
             "smoothscroll",
             "mouse-point-viewer",
+            "deeptools",
             "wireless-device-battery-monitor",
             "oled-engine",
-            "deeptools",
             "cleanwin",
             "rust-desktop-icons"
         ],
@@ -41031,8 +41169,8 @@
         ],
         "related_software": [
             "rust-desktop-icons",
-            "ampup",
             "appgroup",
+            "ampup",
             "winrust",
             "fly-island",
             "rust-hover-preview",
@@ -41409,8 +41547,8 @@
             "axe",
             "gptme",
             "buildbuddy",
-            "jenv",
-            "llamacpp-model-launcher"
+            "llamacpp-model-launcher",
+            "jenv"
         ],
         "seo_title": "pgEdge Postgres MCP Server Free Download for Windows 10/11",
         "meta_description": "Download pgEdge Postgres MCP Server free for Windows 10/11. A PostgreSQL MCP server with a natural language agent CLI and web UI for querying databases using n…",
@@ -43654,7 +43792,7 @@
             "installerclean",
             "cleanpano",
             "ima-menu",
-            "xr-gate"
+            "apkstart"
         ],
         "seo_title": "PMCA-RE RELOADED Free Download for Windows 10/11",
         "meta_description": "Download PMCA-RE RELOADED free for Windows 10/11. A desktop toolkit that lets you view information, install apps, update firmware and edit settings on Sony cam…",
@@ -44709,14 +44847,14 @@
             "autoos",
             "aerozoom",
             "fluentcontrol",
-            "oled-engine",
             "paradesk",
             "vantagedisplaymanager",
+            "oled-engine",
             "zyro-optimizer",
+            "cairoshell",
             "mousex-absolute-mouse-control",
             "smoothscroll",
-            "wireless-device-battery-monitor",
-            "peripheralbatterymonitor"
+            "wireless-device-battery-monitor"
         ],
         "seo_title": "ProperDim Free Download for Windows 10/11",
         "meta_description": "Download ProperDim free for Windows 10/11. A lightweight screen dimmer for Windows that lets you set custom brightness levels, schedule changes, and use hotkey…",
@@ -45291,8 +45429,8 @@
             "pylon-player",
             "skrin",
             "traydio",
-            "yue2-studio",
             "vlc-portable",
+            "yue2-studio",
             "ai-music-studio",
             "altered-audio-editor",
             "aurora",
@@ -45586,8 +45724,8 @@
             "shellbat",
             "icloud-photos-downloader",
             "parquetviewer",
-            "jvedionext",
             "curio",
+            "jvedionext",
             "filee",
             "nanazip",
             "7-zip",
@@ -46468,7 +46606,6 @@
             "Open that folder and double-click the raea program file (.exe) to start it. Nothing is installed, so you can also run it from a USB drive."
         ],
         "related_software": [
-            "altered-audio-editor",
             "animathio",
             "cutlass",
             "dmrstudio",
@@ -46477,9 +46614,10 @@
             "openfilm",
             "reelterminal",
             "varda",
+            "altered-audio-editor",
+            "obs-studio",
             "amber",
-            "auto-editor",
-            "obs-studio"
+            "auto-editor"
         ],
         "seo_title": "raea Free Download for Windows 10/11",
         "meta_description": "Download raea free for Windows 10/11. raea lets you create videos, motion graphics, 3D scenes and games by chatting with your own AI, which writes the renderin…",
@@ -47329,10 +47467,10 @@
             "agentshot",
             "altered-audio-editor",
             "auto-editor",
-            "dmrstudio",
             "ffmpeg-gui-editor-windows",
             "frame-player",
-            "hotclip"
+            "hotclip",
+            "lossless-cut"
         ],
         "seo_title": "ReelTerminal Free Download for Windows 10/11",
         "meta_description": "Download ReelTerminal free for Windows 10/11. ReelTerminal is a video editing tool designed for collaborative workflows with AI assistants, letting users edit…",
@@ -52087,8 +52225,8 @@
             "optiscaler",
             "rubylight",
             "rtx-fg-manager",
-            "moonlight-web",
             "raceiq",
+            "moonlight-web",
             "moonward",
             "foundation-sunshine",
             "steamtools",
@@ -52332,8 +52470,8 @@
             "hycanvas",
             "virtualpaper",
             "eyecansee",
-            "vtracer",
             "photoslide",
+            "vtracer",
             "tooncraft"
         ],
         "seo_title": "SnapSharp Free Download for Windows 10/11",
@@ -53379,8 +53517,8 @@
             "Optional: move the file to a folder of its own (for example Documents\\SSL Status Board) so it is easy to find next time."
         ],
         "related_software": [
-            "oxidizebot",
             "smoovplay",
+            "oxidizebot",
             "raceiq",
             "ed-unofficial-patch",
             "foundation-sunshine",
@@ -55937,8 +56075,8 @@
             "azr",
             "sifty",
             "tweakhub",
-            "cliptyper",
-            "mouse-point-viewer"
+            "mouse-point-viewer",
+            "cliptyper"
         ],
         "seo_title": "Ultimate Settings Panel Free Download for Windows 10/11",
         "meta_description": "Download Ultimate Settings Panel free for Windows 10/11. A searchable panel that gives quick access to over 250 Windows settings, tools, diagnostics and comman…",
@@ -57483,12 +57621,12 @@
             "paradesk",
             "fluentcontrol",
             "imemodepersistence",
+            "cairoshell",
             "islet",
             "batterydock",
             "vantagedisplaymanager",
             "winutil-cn",
-            "fluentcleaner",
-            "mayfly-go"
+            "fluentcleaner"
         ],
         "seo_title": "VirtualDesktopSwitcher Free Download for Windows 10/11",
         "meta_description": "Download VirtualDesktopSwitcher free for Windows 10/11. A lightweight tool that lets you switch and manage virtual desktops with keyboard shortcuts, mouse acti…",
@@ -58274,8 +58412,8 @@
             "cineflow",
             "onlym",
             "pylon-player",
-            "skrin",
             "pymusicplayer",
+            "skrin",
             "aurora",
             "dj-usb-tkit",
             "fooyin",
@@ -59928,13 +60066,13 @@
             "cuktech-ultra-tray",
             "per-monitor-taskbar",
             "pc-toolkit-pro",
+            "cairoshell",
             "battery-hub",
             "fluentcontrol",
             "batterydock",
             "diskshaper",
             "wireless-device-battery-monitor",
-            "havne",
-            "cleanwin"
+            "havne"
         ],
         "seo_title": "WhatsMySpeed Free Download for Windows 11",
         "meta_description": "Download WhatsMySpeed free for Windows 11. A lightweight app that shows live upload and download speeds on the taskbar and includes a built‑in speed test.",
@@ -61033,8 +61171,8 @@
             "kiro",
             "bleachbit",
             "winutil-cn",
-            "azr",
-            "cleanzo"
+            "cleanzo",
+            "azr"
         ],
         "seo_title": "WinRust Free Download for Windows 10/11",
         "meta_description": "Download WinRust free for Windows 10/11. A lightweight Windows shell replacement written in Rust that provides an alternative taskbar, file explorer, search, t…",
@@ -61803,8 +61941,8 @@
             "Open the downloaded file and follow the setup steps, or extract it first if it is a ZIP file."
         ],
         "related_software": [
-            "mcp-windows",
             "gandi3",
+            "mcp-windows",
             "sheprd",
             "openagentd",
             "pxa",
@@ -61812,8 +61950,8 @@
             "nik-rev-patchy",
             "llamacpp-model-launcher",
             "basemind",
-            "servo",
             "tokentracker",
+            "servo",
             "ignis"
         ],
         "seo_title": "Wooting RGB SDK Free Download for Windows 10/11",
@@ -62752,8 +62890,8 @@
             "dcc-mcp-core",
             "hangar",
             "ignis",
-            "hudo",
             "kintsugi-27b",
+            "hudo",
             "estella",
             "detent",
             "pxa",
@@ -63378,9 +63516,9 @@
             "minidock",
             "cliptyper",
             "fluentcontrol",
+            "cairoshell",
             "astraeus",
-            "oled-engine",
-            "vantagedisplaymanager"
+            "oled-engine"
         ],
         "seo_title": "YukiOS Free Download for Windows 7/10/11",
         "meta_description": "Download YukiOS free for Windows 7/10/11. A web‑based desktop environment that runs in a single browser tab, offering multiple switchable desktop modes such as…",
