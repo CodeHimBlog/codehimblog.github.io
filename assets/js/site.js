@@ -71,7 +71,7 @@
       return '<span class="inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-medium ' + tones[tone] + '">' + (ic || '') + esc(text) + '</span>';
     };
 
-    Promise.all(['/data/software.json', '/data/categories.json', '/data/os.json'].map(function (u) {
+    Promise.all(['/data/search.json', '/data/categories.json', '/data/os.json'].map(function (u) {
       return fetch(u).then(function (r) { if (!r.ok) throw new Error(u); return r.json(); });
     })).then(function (data) {
       var software = data[0];
@@ -79,19 +79,16 @@
       data[1].forEach(function (c) { cats[c.slug] = c; });
       var osList = data[2];
       var verifiedOs = function (s) {
-        return osList.filter(function (o) {
-          var e = s.supported_operating_systems[o.slug];
-          return e && e.status === 'supported' && e.verified === true;
-        });
+        return osList.filter(function (o) { return s.os.indexOf(o.slug) !== -1; });
       };
 
       var score = function (s, words) {
         if (!words.length) return 1;
         var name = norm(s.name);
-        var kw = norm(s.keywords.join(' '));
+        var kw = norm(s.keywords);
         var cat = norm(s.categories.map(function (c) { return cats[c] ? cats[c].name : c; }).join(' '));
         var summary = norm(s.summary);
-        var desc = norm(s.description.join(' ') + ' ' + s.features.join(' '));
+        var desc = norm(s.text);
         var total = 0;
         for (var i = 0; i < words.length; i++) {
           var w = words[i];
@@ -118,11 +115,11 @@
         return '<article class="card-link group relative flex flex-col rounded-xl border border-slate-200 bg-white p-5 transition hover:border-blue-300 hover:shadow-md">' +
           '<div class="flex items-start gap-3">' +
           (s.icon.logo ? '<img src="' + esc(s.icon.logo) + '" width="44" height="44" alt="' + esc(s.name) + ' logo" class="h-11 w-11" style="object-fit:contain;flex-shrink:0;border-radius:10px" loading="lazy" decoding="async">'
-            : '<span class="app-icon h-11 w-11 text-base" style="--app-color:' + esc(s.icon.color) + '" role="img" aria-label="' + esc(s.name) + ' icon (letter placeholder)">' + esc(s.icon.text) + '</span>') +
+            : '<span class="app-icon h-11 w-11 text-base" style="--app-color:' + esc(s.icon.color || '#2563EB') + '" role="img" aria-label="' + esc(s.name) + ' icon (letter placeholder)">' + esc(s.icon.text || s.name.charAt(0)) + '</span>') +
           '<div class="min-w-0"><h2 class="card-title font-semibold text-slate-900 transition-colors"><a href="/software/' + esc(s.slug) + '/" class="stretched-link">' + esc(s.name) + '</a></h2>' +
           '<p class="text-xs text-slate-500">' + esc(c ? c.name : '') + '</p></div></div>' +
           '<p class="mt-3 text-sm leading-6 text-slate-600 line-clamp-3">' + esc(s.summary) + '</p>' +
-          '<div class="mt-auto flex flex-wrap gap-1.5 pt-4">' + (s.is_open_source ? badge('Open source', 'blue') : '') + osHtml + '</div>' +
+          '<div class="mt-auto flex flex-wrap gap-1.5 pt-4">' + (s.open_source ? badge('Open source', 'blue') : '') + osHtml + '</div>' +
           '</article>';
       };
 
@@ -135,8 +132,8 @@
             if (!r.score) return false;
             if (os && !verifiedOs(s).some(function (o) { return o.slug === os; })) return false;
             if (cat && s.categories.indexOf(cat) === -1) return false;
-            if (lic && s.license_family !== lic) return false;
-            if (type && !s.download_assets.some(function (a) { return a.kind === type; })) return false;
+            if (lic && s.license !== lic) return false;
+            if (type && s.kinds.indexOf(type) === -1) return false;
             return true;
           })
           .sort(function (a, b) { return b.score - a.score || a.s.name.localeCompare(b.s.name); });
