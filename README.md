@@ -1,12 +1,12 @@
-# Codehimblog – Free Software & Games for Windows
+# Codehimblog – Free & Open-Source Software for Windows
 
 **Website: https://codehimblog.github.io/**
 
-Codehimblog is a free directory of open-source and free Windows applications and games. Find a program, see what it does and which Windows versions it works on, and download it straight from its official source.
+Codehimblog is a free directory of open-source and free Windows applications. Find a program, see what it does and which Windows versions it works on, and download it straight from its official source.
 
 ## What you can do on Codehimblog
 
-- **Browse software by category** – audio and video, graphics, productivity, developer tools, system utilities, games and more.
+- **Browse software by category** – audio and video, graphics, productivity, developer tools, system utilities, gaming tools and more.
 - **Check Windows compatibility** – see at a glance whether a program works on Windows 11, 10, 8.1, 8 or 7.
 - **Download from the official source** – every download button points to the file published by the program’s own developers. We never host, repackage or modify software.
 - **Choose the right package** – installers (EXE and MSI) and portable versions are clearly labelled.
